@@ -1,0 +1,555 @@
+IQ-TREE version 3.1.2 for Linux x86 64-bit built May 17 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    cdcserver (AVX2, FMA3, 94 GB RAM)
+Command: iqtree3 -s B_set.fasta -B 10000 -alrt 1000 --safe -o KT992094 --threads 8
+Seed:    782039 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Dec  8 15:47:00 2026
+Kernel:  Safe AVX+FMA - 8 threads (36 CPU cores detected)
+
+Reading alignment file B_set.fasta ... Fasta format detected
+Reading fasta file: done in 0.0711749 secs using 65.11% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.0794799 secs using 256% CPU
+Alignment has 264 sequences with 15376 columns, 4067 distinct patterns
+2930 parsimony-informative, 2320 singleton sites, 10126 constant sites
+                                        Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00396895 secs using 373.8% CPU
+   1  23-2-415_B                                1.05%    passed     98.67%
+   2  23-2-423_B                                1.08%    passed     99.84%
+   3  23-S-204_B                                1.26%    passed     99.84%
+   4  23-2-431_B                                1.05%    passed     98.09%
+   5  23-2-514_B                                1.06%    passed     96.45%
+   6  23-S-257_B                                2.09%    passed     99.53%
+   7  23-2-554_B                                1.05%    passed     97.68%
+   8  23-2-571_B                                1.05%    passed     98.85%
+   9  23-S-314_B                                2.19%    passed     99.97%
+  10  23-2-677_B                                1.05%    passed     98.59%
+  11  23-2-685_B                                1.06%    passed     99.36%
+  12  23-2-744_B                                1.06%    passed     99.68%
+  13  23-2-748_B                                1.07%    passed     95.35%
+  14  23-2-759_B                                1.05%    passed     98.91%
+  15  23-2-793_B                                1.06%    passed     98.30%
+  16  23-2-794_B                                1.05%    passed     99.77%
+  17  23-2-802_B                                1.06%    passed     98.52%
+  18  23-2-805_B                                1.05%    passed     99.21%
+  19  23-AS-348_B                               1.07%    passed     99.97%
+  20  23-2-840_B                                1.05%    passed     99.51%
+  21  23-2-859_B                                1.25%    passed     98.77%
+  22  23-2-868_B                                1.18%    passed     99.32%
+  23  23-2-891_B                                1.06%    passed     99.71%
+  24  23-2-906_B                                1.07%    passed     99.86%
+  25  23-2-908_B                                1.06%    passed     96.90%
+  26  23-2-900_B                                1.06%    passed     95.14%
+  27  23-1-1040_B                               1.06%    passed     99.68%
+  28  23-2-940_B                                1.06%    passed     99.74%
+  29  23-S-460_B                                2.27%    passed     99.98%
+  30  23-S-464_B                                2.09%    passed     99.67%
+  31  23-S-469_B                                1.41%    passed     99.87%
+  32  23-1-1105_B                               1.06%    passed     99.78%
+  33  23-2-1013_B                               1.05%    passed     99.47%
+  34  23-2-1014_B                               1.05%    passed     96.90%
+  35  23-2-1212_B                               1.06%    passed     99.19%
+  36  24-2-47_B                                 1.07%    passed     96.26%
+  37  24-S-31_B                                 3.90%    passed     97.01%
+  38  24-1-59_B                                 1.07%    passed     99.95%
+  39  24-S-36_B                                 1.06%    passed     99.44%
+  40  24-1-100_B                                1.06%    passed     99.82%
+  41  24-2-118_B                                1.05%    passed     98.69%
+  42  24-S-63_B                                 1.06%    passed     96.38%
+  43  24-2-161_B                                1.42%    passed     99.69%
+  44  24-2-164_B                                1.06%    passed     99.66%
+  45  24-2-167_B                                1.06%    passed     99.97%
+  46  24-2-175_B                                1.05%    passed     99.76%
+  47  24-S-68_B                                 1.05%    passed     99.21%
+  48  24-S-78_B                                 1.08%    passed     99.65%
+  49  24-S-92_B                                 1.06%    passed     99.65%
+  50  24-2-222_B                                1.06%    passed     99.74%
+  51  24-2-234_B                                1.11%    passed     99.88%
+  52  24-S-74_B                                 1.06%    passed     99.92%
+  53  24-S-86_B                                 1.06%    passed     99.50%
+  54  24-S-100_B                                1.05%    passed     98.53%
+  55  24-AS-120_B                               1.06%    passed     99.78%
+  56  24-2-274_B                                1.07%    passed     99.44%
+  57  24-1-282_B                                1.07%    passed     98.38%
+  58  24-1-286_B                                1.07%    passed     99.95%
+  59  24-1-290_B                                1.07%    passed     99.30%
+  60  24-AS-130_B                               1.06%    passed     99.88%
+  61  24-1-309_B                                1.07%    passed     99.81%
+  62  24-AS-149_B                               1.06%    passed     99.75%
+  63  24-1-337_B                                1.07%    passed     99.79%
+  64  24-1-355_B                                1.07%    passed     99.87%
+  65  24-S-138_B                                1.05%    passed     99.43%
+  66  24-2-338_B                                1.05%    passed     99.29%
+  67  24-2-373_B                                1.07%    passed     99.94%
+  68  24-S-145_B                                1.07%    passed     99.50%
+  69  24-S-148_B                                1.04%    passed     98.97%
+  70  24-S-154_B                                1.05%    passed     99.87%
+  71  24-1-394_B                                1.07%    passed     99.79%
+  72  24-2-392_B                                1.07%    passed     99.09%
+  73  24-1-450_B                                1.05%    passed     99.39%
+  74  24-2-433_B                                1.07%    passed     99.74%
+  75  24-S-192_B                                1.05%    passed     99.67%
+  76  24-2-761_B                                1.06%    passed     99.32%
+  77  24-2-811_B                                1.06%    passed     99.51%
+  78  24-S-338_B                                1.07%    passed     98.15%
+  79  24-S-359_B                                1.09%    passed     99.44%
+  80  24-S-384_B                                1.06%    passed     99.37%
+  81  24-S-460_B                                1.06%    passed     99.32%
+  82  24-2-1177_B                               1.06%    passed     99.57%
+  83  24-2-1208_B                               1.06%    passed     99.88%
+  84  24-2-1238_B                               1.05%    passed     99.63%
+  85  24-2-1243_B                               1.05%    passed     99.83%
+  86  24-2-1253_B                               1.07%    passed     99.67%
+  87  24-2-1272_B                               1.05%    passed     99.67%
+  88  24-2-1284_B                               1.05%    passed     99.71%
+  89  24-2-1285_B                               1.05%    passed     99.65%
+  90  24-2-1299_B                               1.07%    passed     99.83%
+  91  25-1-62_B                                 3.92%    passed     97.37%
+  92  25-2-64_B                                 1.07%    passed     99.53%
+  93  25-2-69_B                                 1.07%    passed     96.72%
+  94  25-2-88_B                                 1.07%    passed     99.70%
+  95  25-2-94_B                                 1.05%    passed     99.47%
+  96  25-2-136_B                                1.07%    passed     99.91%
+  97  25-S-61_B                                 1.05%    passed     99.68%
+  98  25-1-225_B                                2.57%    passed     99.56%
+  99  25-2-205_B                                1.05%    passed     99.77%
+ 100  25-2-217_B                                1.05%    passed     98.24%
+ 101  25-S-97_B                                 1.26%    passed     99.48%
+ 102  25-2-237_B                                1.04%    passed     99.69%
+ 103  25-S-123_B                                1.07%    passed     98.72%
+ 104  25-AS-126_B                               1.05%    passed     99.44%
+ 105  25-S-135_B                                1.26%    passed     99.24%
+ 106  25-2-316_B                                1.05%    passed     99.73%
+ 107  25-2-322_B                                1.05%    passed     99.87%
+ 108  25-2-332_B                                1.05%    passed     99.62%
+ 109  25-S-145_B                                1.06%    passed     99.89%
+ 110  25-2-360_B                                1.05%    passed     99.80%
+ 111  25-S-150_B                                1.08%    passed     99.77%
+ 112  25-S-158_B                                1.07%    passed     99.36%
+ 113  25-2-456_B                                1.06%    passed     99.59%
+ 114  25-S-211_B                                1.07%    passed     99.96%
+ 115  25-S-282_B                                1.07%    passed     99.79%
+ 116  25-S-324_B                                1.07%    passed     99.82%
+ 117  25-2-791_B                                1.05%    passed     99.31%
+ 118  25-2-817_B                                1.05%    passed     99.46%
+ 119  25-2-866_B                                1.05%    passed     99.11%
+ 120  25-2-873_B                                1.07%    passed     99.36%
+ 121  25-S-382_B                                1.07%    passed     99.68%
+ 122  25-S-400_B                                1.07%    passed     98.94%
+ 123  25-2-973_B                                1.05%    passed     99.85%
+ 124  25-S-410_B                                1.05%    passed     99.52%
+ 125  25-2-1006_B                               1.06%    passed     99.96%
+ 126  25-2-1018_B                               1.05%    passed     99.74%
+ 127  25-1-1067_B                               1.07%    passed     99.42%
+ 128  25-1-1074_B                               1.05%    passed     99.59%
+ 129  25-2-1038_B                               1.05%    passed     99.63%
+ 130  25-2-1039_B                               1.05%    passed     98.76%
+ 131  25-S-423_B                                1.22%    passed     99.48%
+ 132  25-S-425_B                                1.07%    passed     99.57%
+ 133  25-2-1045_B                               1.07%    passed     99.81%
+ 134  25-1-1082_B                               1.07%    passed     99.68%
+ 135  25-S-436_B                                1.07%    passed     99.97%
+ 136  25-2-1054_B                               1.05%    passed     99.58%
+ 137  25-2-1064_B                               1.05%    passed     99.64%
+ 138  25-2-1074_B                               1.07%    passed     99.97%
+ 139  25-S-448_B                                1.07%    passed     99.74%
+ 140  25-S-449_B                                1.07%    passed     99.91%
+ 141  25-1-1130_B                               1.42%    passed     98.72%
+ 142  25-AS-482_B                               1.22%    passed     99.94%
+ 143  25-2-1095_B                               1.42%    passed     99.18%
+ 144  25-2-1106_B                               1.06%    passed     99.37%
+ 145  25-2-1108_B                               1.07%    passed     99.84%
+ 146  25-2-1109_B                               1.07%    passed     99.86%
+ 147  25-AS-496_B                               1.22%    passed     99.13%
+ 148  25-S-459_B                                1.07%    passed     99.98%
+ 149  25-2-1120_B                               1.07%    passed     99.82%
+ 150  25-S-463_B                                1.06%    passed     99.46%
+ 151  25-2-1148_B                               1.22%    passed     99.46%
+ 152  25-S-476_B                                1.07%    passed     98.71%
+ 153  25-2-1191_B                               1.07%    passed     98.62%
+ 154  25-S-517_B                                1.07%    passed     99.74%
+ 155  25-S-527_B                                1.41%    passed     99.80%
+ 156  25-2-1335_B                               1.07%    passed     99.72%
+ 157  B.1_MG642037_USA_1980                     3.09%    passed     72.59%
+ 158  B.1_MG642044_USA_1982                     3.09%    passed     60.45%
+ 159  B.1_MG642045_USA_1979                     3.09%    passed     71.85%
+ 160  B.1_MG642065_USA_1981                     3.08%    passed     61.66%
+ 161  B.2_MG642036_USA_1989                     3.09%    passed     98.44%
+ 162  B.2_MG642054_USA_1991                     3.09%    passed     95.72%
+ 163  B.2_MG642057_USA_1984                     3.09%    passed     99.71%
+ 164  B.2_MG642076_USA_1987                     3.08%    passed     97.56%
+ 165  B.3_MG642049_USA_1993                     3.10%    passed     99.85%
+ 166  B.3_MG642064_USA_1995                     3.10%    passed     94.81%
+ 167  B.4_JX198144_USA_1994                     3.09%    passed     99.58%
+ 168  B.4_OK649748_USA_1992                     3.09%    passed     99.53%
+ 169  B.D.1.1_KY249666_United-Kingdom_2013      2.69%    passed     98.61%
+ 170  B.D.1.1_ON237110_Argentina_2014           2.69%    passed     97.55%
+ 171  B.D.1.1_ON237115_Argentina_2014           2.69%    passed     98.97%
+ 172  B.D.1_KY249662_United-Kingdom_2013        2.69%    passed     98.00%
+ 173  B.D.1_MH594430_Kenya_2010                 2.84%    passed     98.87%
+ 174  B.D.1_OK649699_Brazil_2009                2.69%    passed     97.47%
+ 175  B.D.2_MH594352_Kenya_2010                 2.84%    passed     96.36%
+ 176  B.D.2_MH594457_Kenya_2010                 2.84%    passed     97.01%
+ 177  B.D.2_MH594461_Kenya_2010                 2.84%    passed     97.43%
+ 178  B.D.3_MH594402_Kenya_2010                 2.84%    passed     96.33%
+ 179  B.D.3_MH594410.1_Kenya_2010               2.84%    passed     96.20%
+ 180  B.D.3_MH594415_Kenya_2010                 2.84%    passed     96.78%
+ 181  B.D.4.1.1_MZ151850_Russia_2019            2.70%    passed     99.56%
+ 182  B.D.4.1.1_MZ515656_Spain_2019             2.70%    passed     99.50%
+ 183  B.D.4.1.1_MZ515665_Netherlands_2017       2.71%    passed     98.62%
+ 184  B.D.4.1.1_MZ515904_United-Kingdom_2020    2.69%    passed     99.51%
+ 185  B.D.4.1.1_MZ516054_Spain_2019             2.69%    passed     95.03%
+ 186  B.D.4.1.1_OM857375_Australia_2020         2.70%    passed     99.67%
+ 187  B.D.4.1.1_OP975389_Australia_2019         2.69%    passed     98.19%
+ 188  B.D.4.1.2_MN365320_Kenya_2017             2.69%    passed     99.98%
+ 189  B.D.4.1.2_MN365519_Kenya_2017             2.69%    passed     99.98%
+ 190  B.D.4.1.2_MN365557_Kenya_2017             2.69%    passed     99.98%
+ 191  B.D.4.1.3_OK500261_France_2021            2.69%    passed     99.90%
+ 192  B.D.4.1.3_OK500263_France_2021            2.69%    passed     99.81%
+ 193  B.D.4.1.3_PP970097_Ireland_2022           2.69%    passed     99.46%
+ 194  B.D.4.1_KY249660_United-Kingdom_2013      2.69%    passed     99.83%
+ 195  B.D.4.1_LC385008_Philippines_2016         2.69%    passed     99.84%
+ 196  B.D.4.1_LR699740_Spain_2018               2.70%    passed     98.84%
+ 197  B.D.4.1_MH327947_India_2017               2.69%    passed     98.17%
+ 198  B.D.4.1_MK749877_Nicaragua_2015           2.69%    passed     99.91%
+ 199  B.D.4.1_MZ515674_Netherlands_2018         2.70%    passed     99.76%
+ 200  B.D.4.1_ON237091_Argentina_2014           2.69%    passed     99.71%
+ 201  B.D.4.1_ON237168_Argentina_2015           2.69%    passed     99.86%
+ 202  B.D.4_KY249656_United-Kingdom_2014        2.69%    passed     96.10%
+ 203  B.D.4_LC385007_Philippines_2015           2.69%    passed     99.15%
+ 204  B.D.4_MK109786_Jordan_2012                2.69%    passed     99.40%
+ 205  B.D.4_MZ516025_Netherlands_2017           2.70%    passed     99.34%
+ 206  B.D.4_OK649704_Brazil_2009                2.69%    passed     96.27%
+ 207  B.D.4_ON237114_Argentina_2014             2.69%    passed     99.62%
+ 208  B.D.E.1.1_PQ492096.2_USA_2024             2.69%    passed     99.93%
+ 209  B.D.E.1.1_PQ492134.2_Argentina_2024       2.69%    passed     99.98%
+ 210  B.D.E.1.1_PV081112.1_USA_2025             3.51%    passed     98.45%
+ 211  B.D.E.1.2_PP084063.1_USA_2023             2.70%    passed     99.96%
+ 212  B.D.E.1.2_PP959048.1_USA_2024             2.71%    passed     99.89%
+ 213  B.D.E.1.2_PQ117672.1_USA_2024             2.71%    passed     99.97%
+ 214  B.D.E.1.3_PP910821.1_USA_2024             4.42%    passed     85.09%
+ 215  B.D.E.1.3_PP978495.1_USA_2024             2.76%    passed     94.37%
+ 216  B.D.E.1.4_PP530270.1_USA_2023             2.71%    passed     99.89%
+ 217  B.D.E.1.4_PP957803.1_USA_2024             6.15%    passed     78.82%
+ 218  B.D.E.1.4_PV081093.1_USA_2025             5.22%    passed     93.33%
+ 219  B.D.E.1.5_PQ798813.1_USA_2024             3.67%    passed     90.96%
+ 220  B.D.E.1.5_PV081118.1_USA_2025             3.49%    passed     92.11%
+ 221  B.D.E.1.5_PV081119.1_USA_2025             5.22%    passed     81.59%
+ 222  B.D.E.1.6_PQ798735.1_USA_2024             3.49%    passed     98.55%
+ 223  B.D.E.1.6_PQ798771.1_USA_2024             3.51%    passed     97.71%
+ 224  B.D.E.1.6_PQ849406.1_USA_2024             3.49%    passed     98.76%
+ 225  B.D.E.1.7_PP_002W9MM.1_USA_2024           2.71%    passed     99.88%
+ 226  B.D.E.1.7_PP_002W9NK.1_USA_2024           2.74%    passed     99.91%
+ 227  B.D.E.1.7_PP_002WMP5.1_USA_2024           2.71%    passed     99.95%
+ 228  B.D.E.1.7_PP_002WPL9.1_USA_2024           2.71%    passed     99.71%
+ 229  B.D.E.1.8_PP_002W53U.1_France_2023        3.99%    passed     99.35%
+ 230  B.D.E.1.8_PP_002W6UA.1_USA_2024           3.49%    passed     99.45%
+ 231  B.D.E.1.8_PP_002WJFR.1_USA_2025           5.16%    passed     98.69%
+ 232  B.D.E.1.8_PP_002WJT0.1_USA_2025           6.82%    passed     98.82%
+ 233  B.D.E.1_OP890343_USA_2022                 2.71%    passed     99.42%
+ 234  B.D.E.1_OP890347_USA_2022                 2.71%    passed     99.60%
+ 235  B.D.E.1_OP965698_USA_2021                 2.71%    passed     99.10%
+ 236  B.D.E.1_OP965703_USA_2021                 2.71%    passed     99.83%
+ 237  B.D.E.1_OQ357797_USA_2022                 2.71%    passed     99.37%
+ 238  B.D.E.2_MZ515997_Netherlands_2018         2.70%    passed     99.19%
+ 239  B.D.E.2_MZ516102_United-Kingdom_2019      2.70%    passed     99.40%
+ 240  B.D.E.2_MZ516135_Netherlands_2018         2.70%    passed     99.03%
+ 241  B.D.E.2_OM857390_Australia_2020           2.70%    passed     98.45%
+ 242  B.D.E.3_EPI-ISL-16533866_Austria_2022     2.71%    passed     99.29%
+ 243  B.D.E.3_EPI-ISL-16714385_England_2021     2.71%    passed     98.94%
+ 244  B.D.E.3_EPI-ISL-16714627_England_2021     2.71%    passed     99.62%
+ 245  B.D.E.4_OM857382_Australia_2021           2.71%    passed     99.82%
+ 246  B.D.E.4_OM857387_Australia_2021           2.70%    passed     99.87%
+ 247  B.D.E.4_OM857388_Australia_2020           2.71%    passed     99.69%
+ 248  B.D.E.5_OR162288.2_Kenya_2022             3.05%    passed     99.76%
+ 249  B.D.E.5_PQ638753.1_USA_2023               2.80%    passed     98.42%
+ 250  B.D.E.5_PQ762692.1_France_2023            2.73%    passed     99.28%
+ 251  B.D.E.6_PP_002T65V.1_USA_2023             2.70%    passed     97.61%
+ 252  B.D.E.6_PP_002TDX3.1_USA_2023             3.39%    passed     95.35%
+ 253  B.D.E.6_PP_002TEAB.1_USA_2023             2.72%    passed     97.42%
+ 254  B.D.E.6_PP_002TF4N.1_USA_2023             2.70%    passed     97.37%
+ 255  B.D.E.7_PP_002WBXZ.1_USA_2024             5.21%    passed     80.23%
+ 256  B.D.E.7_PP_002WXGA.1_USA_2025             8.73%    passed     72.28%
+ 257  B.D.E.7_PP_002WY4Z.1_USA_2024             4.75%    passed     79.59%
+ 258  B.D.E.7_PP_002XZMV.1_Ireland_2025        12.54%    passed     24.82%
+ 259  B.D_MH594451_Kenya_2010                   2.84%    passed     92.93%
+ 260  B.D_MW582529_Germany_2015                 2.69%    passed     88.69%
+ 261  B.D_OK649702_Brazil_2009                  2.69%    passed     99.20%
+ 262  B.D_ON237105_Argentina_2014               2.69%    passed     88.99%
+ 263  B.D_ON237165_Argentina_2015               2.74%    passed     98.66%
+ 264  KT992094                                  1.00%    passed     70.97%
+****  TOTAL                                     1.98%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 0.00707889 secs using 342.3% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.285 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -85087.329
+Optimal log-likelihood: -85086.994
+Rate parameters:  A-C: 1.77061  A-G: 10.76589  A-T: 1.23794  C-G: 0.08033  C-T: 23.63765  G-T: 1.00000
+Base frequencies:  A: 0.387  C: 0.179  G: 0.158  T: 0.276
+Proportion of invariable sites: 0.334
+Gamma shape alpha: 0.780
+Parameters optimization took 1 rounds (1.477 sec)
+Time for fast ML tree search: 26.542 seconds
+
+NOTE: ModelFinder requires 503 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 15376 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  JC            95386.386    525 191822.771   191859.963   195834.067
+  2  JC+I          92783.057    526 186618.114   186655.450   190637.050
+  3  JC+G4         92470.289    526 185992.578   186029.914   190011.514
+  4  JC+I+G4       92377.934    527 185809.868   185847.349   189836.445
+  5  JC+R2         92436.830    527 185927.660   185965.140   189954.236
+  6  JC+R3         92043.373    529 185144.745   185182.516   189186.603
+  7  JC+R4         92038.739    531 185139.477   185177.539   189196.616
+ 14  JC+I+R2       92114.702    528 185285.403   185323.029   189319.621
+ 15  JC+I+R3       92005.360    530 185070.719   185108.635   189120.218
+ 16  JC+I+R4       91987.975    532 185039.949   185078.157   189104.729
+ 17  JC+I+R5       91987.864    534 185043.728   185082.228   189123.789
+ 38  JC+I+R4       91987.975    532 185039.949   185078.157   189104.729
+ 60  F81+I+R4      91988.079    532 185040.159   185078.366   189104.938
+ 82  F81+F+I+R4    91274.517    535 183619.034   183657.681   187706.735
+104  K2P+I+R4      86601.294    533 174268.588   174306.941   178341.008
+126  K2P+I+R4      86601.294    533 174268.588   174306.941   178341.008
+148  HKY+I+R4      86601.244    533 174268.489   174306.842   178340.909
+170  HKY+F+I+R4    85108.096    536 171288.192   171326.986   175383.534
+192  TNe+I+R4      86373.331    534 173814.661   173853.161   177894.722
+214  TNe+I+R4      86373.331    534 173814.661   173853.161   177894.722
+236  TN+I+R4       86373.237    534 173814.473   173852.973   177894.534
+258  TN+F+I+R4     84905.050    537 170884.101   170923.042   174987.083
+280  K3P+I+R4      86598.841    534 174265.682   174304.182   178345.742
+302  K3P+I+R4      86598.841    534 174265.682   174304.182   178345.742
+324  K3Pu+I+R4     86598.825    534 174265.650   174304.150   178345.710
+346  K3Pu+F+I+R4   85090.880    537 171255.761   171294.702   175358.743
+368  TPM2+I+R4     86341.237    534 173750.475   173788.975   177830.536
+390  TPM2+I+R4     86341.237    534 173750.475   173788.975   177830.536
+412  TPM2u+I+R4    86341.193    534 173750.386   173788.886   177830.447
+434  TPM2u+F+I+R4  85055.845    537 171185.689   171224.631   175288.672
+456  TPM3+I+R4     86591.989    534 174251.978   174290.478   178332.039
+478  TPM3+I+R4     86591.989    534 174251.978   174290.478   178332.039
+500  TPM3u+I+R4    86591.973    534 174251.947   174290.447   178332.008
+522  TPM3u+F+I+R4  85107.311    537 171288.622   171327.563   175391.604
+544  TIMe+I+R4     86371.756    535 173813.513   173852.160   177901.214
+566  TIMe+I+R4     86371.756    535 173813.513   173852.160   177901.214
+588  TIM+I+R4      86371.668    535 173813.337   173851.984   177901.038
+610  TIM+F+I+R4    84887.965    538 170851.930   170891.019   174962.553
+632  TIM2e+I+R4    86119.871    535 173309.742   173348.389   177397.443
+654  TIM2e+I+R4    86119.871    535 173309.742   173348.389   177397.443
+676  TIM2+I+R4     86119.831    535 173309.663   173348.310   177397.364
+698  TIM2+F+I+R4   84844.481    538 170764.963   170804.052   174875.586
+720  TIM3e+I+R4    86363.078    535 173796.156   173834.803   177883.857
+742  TIM3e+I+R4    86363.078    535 173796.156   173834.803   177883.857
+764  TIM3+I+R4     86363.028    535 173796.056   173834.703   177883.758
+786  TIM3+F+I+R4   84903.712    538 170883.425   170922.514   174994.048
+808  TVMe+I+R4     86276.268    536 173624.535   173663.329   177719.877
+830  TVMe+I+R4     86276.268    536 173624.535   173663.329   177719.877
+852  TVM+I+R4      86276.237    536 173624.474   173663.268   177719.816
+874  TVM+F+I+R4    84996.678    539 171071.355   171110.592   175189.619
+896  SYM+I+R4      86053.181    537 173180.363   173219.304   177283.345
+918  SYM+I+R4      86053.181    537 173180.363   173219.304   177283.345
+940  GTR+I+R4      86053.151    537 173180.303   173219.244   177283.285
+962  GTR+F+I+R4    84784.901    540 170649.803   170689.188   174775.707
+Akaike Information Criterion:           GTR+F+I+R4
+Corrected Akaike Information Criterion: GTR+F+I+R4
+Bayesian Information Criterion:         GTR+F+I+R4
+Best-fit model: GTR+F+I+R4 chosen according to BIC
+
+All model information printed to B_set.fasta.model.gz
+CPU time for ModelFinder: 6517.698 seconds (1h:48m:37s)
+Wall-clock time for ModelFinder: 828.737 seconds (0h:13m:48s)
+Generating 10000 samples for ultrafast bootstrap (seed: 782039)...
+
+NOTE: 294 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -84784.901
+Optimal log-likelihood: -84784.809
+Rate parameters:  A-C: 1.78357  A-G: 11.12753  A-T: 1.24700  C-G: 0.08232  C-T: 22.51764  G-T: 1.00000
+Base frequencies:  A: 0.387  C: 0.179  G: 0.158  T: 0.276
+Proportion of invariable sites: 0.475
+Site proportion and rates:  (0.361,1.024) (0.157,3.363) (0.006,13.403) (0.001,34.793)
+Parameters optimization took 1 rounds (2.171 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.108139 secs using 781.8% CPU
+Computing ML distances took 0.111143 sec (of wall-clock time) 0.867526 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000625849 secs using 776.1% CPU
+Constructing RapidNJ tree: done in 0.059726 secs using 847.7% CPU
+Computing RapidNJ tree took 0.060622 sec (of wall-clock time) 0.513543 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -85201.535
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 34.913 second
+Computing log-likelihood of 98 initial trees ... 21.160 seconds
+Current best score: -84774.780
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -84755.342
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -84751.108
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -84747.957
+Iteration 10 / LogL: -84763.950 / Time: 0h:21m:21s
+Iteration 20 / LogL: -84780.615 / Time: 0h:27m:39s
+Finish initializing candidate tree set (20)
+Current best tree score: -84747.957 / CPU time: 823.329
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 26: -84743.545
+Iteration 30 / LogL: -84747.929 / Time: 0h:30m:5s (0h:53m:53s left)
+Iteration 40 / LogL: -84743.680 / Time: 0h:33m:15s (0h:42m:52s left)
+Iteration 50 / LogL: -84743.693 / Time: 0h:36m:10s (0h:34m:41s left)
+Log-likelihood cutoff on original alignment: -84832.729
+Iteration 60 / LogL: -84746.698 / Time: 0h:39m:7s (0h:28m:19s left)
+Iteration 70 / LogL: -84770.642 / Time: 0h:42m:6s (0h:22m:57s left)
+Iteration 80 / LogL: -84743.718 / Time: 0h:45m:21s (0h:18m:22s left)
+Iteration 90 / LogL: -84746.616 / Time: 0h:48m:5s (0h:13m:52s left)
+Iteration 100 / LogL: -84743.747 / Time: 0h:50m:49s (0h:9m:43s left)
+Log-likelihood cutoff on original alignment: -84832.729
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+Iteration 110 / LogL: -84751.179 / Time: 0h:54m:40s (0h:33m:44s left)
+Iteration 120 / LogL: -84743.765 / Time: 0h:57m:51s (0h:29m:36s left)
+TREE SEARCH COMPLETED AFTER 127 ITERATIONS / Time: 1h:0m:5s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -84743.545
+2. Current log-likelihood: -84743.493
+3. Current log-likelihood: -84743.430
+4. Current log-likelihood: -84743.375
+5. Current log-likelihood: -84743.315
+6. Current log-likelihood: -84743.263
+7. Current log-likelihood: -84743.207
+8. Current log-likelihood: -84743.158
+9. Current log-likelihood: -84743.102
+10. Current log-likelihood: -84743.054
+11. Current log-likelihood: -84743.007
+12. Current log-likelihood: -84742.960
+13. Current log-likelihood: -84742.914
+14. Current log-likelihood: -84742.871
+15. Current log-likelihood: -84742.821
+16. Current log-likelihood: -84742.781
+17. Current log-likelihood: -84742.736
+18. Current log-likelihood: -84742.693
+19. Current log-likelihood: -84742.653
+20. Current log-likelihood: -84742.614
+21. Current log-likelihood: -84742.573
+22. Current log-likelihood: -84742.531
+23. Current log-likelihood: -84742.492
+24. Current log-likelihood: -84742.455
+25. Current log-likelihood: -84742.419
+26. Current log-likelihood: -84742.384
+27. Current log-likelihood: -84742.349
+28. Current log-likelihood: -84742.315
+29. Current log-likelihood: -84742.282
+30. Current log-likelihood: -84742.250
+31. Current log-likelihood: -84742.217
+32. Current log-likelihood: -84742.185
+33. Current log-likelihood: -84742.153
+34. Current log-likelihood: -84742.122
+35. Current log-likelihood: -84742.090
+36. Current log-likelihood: -84742.060
+37. Current log-likelihood: -84742.030
+38. Current log-likelihood: -84742.001
+39. Current log-likelihood: -84741.973
+40. Current log-likelihood: -84741.942
+41. Current log-likelihood: -84741.913
+42. Current log-likelihood: -84741.886
+43. Current log-likelihood: -84741.859
+44. Current log-likelihood: -84741.832
+45. Current log-likelihood: -84741.805
+46. Current log-likelihood: -84741.780
+47. Current log-likelihood: -84741.755
+48. Current log-likelihood: -84741.730
+49. Current log-likelihood: -84741.707
+50. Current log-likelihood: -84741.682
+51. Current log-likelihood: -84741.658
+52. Current log-likelihood: -84741.633
+53. Current log-likelihood: -84741.609
+54. Current log-likelihood: -84741.586
+55. Current log-likelihood: -84741.562
+56. Current log-likelihood: -84741.539
+57. Current log-likelihood: -84741.515
+58. Current log-likelihood: -84741.492
+59. Current log-likelihood: -84741.469
+60. Current log-likelihood: -84741.447
+61. Current log-likelihood: -84741.425
+62. Current log-likelihood: -84741.402
+63. Current log-likelihood: -84741.380
+64. Current log-likelihood: -84741.359
+65. Current log-likelihood: -84741.335
+66. Current log-likelihood: -84741.316
+67. Current log-likelihood: -84741.299
+68. Current log-likelihood: -84741.278
+69. Current log-likelihood: -84741.256
+70. Current log-likelihood: -84741.237
+71. Current log-likelihood: -84741.221
+72. Current log-likelihood: -84741.202
+73. Current log-likelihood: -84741.186
+74. Current log-likelihood: -84741.168
+75. Current log-likelihood: -84741.153
+76. Current log-likelihood: -84741.138
+77. Current log-likelihood: -84741.127
+78. Current log-likelihood: -84741.114
+79. Current log-likelihood: -84741.097
+80. Current log-likelihood: -84741.083
+81. Current log-likelihood: -84741.066
+82. Current log-likelihood: -84741.052
+83. Current log-likelihood: -84741.035
+84. Current log-likelihood: -84741.022
+85. Current log-likelihood: -84741.007
+86. Current log-likelihood: -84740.995
+87. Current log-likelihood: -84740.985
+88. Current log-likelihood: -84740.974
+Optimal log-likelihood: -84740.961
+Rate parameters:  A-C: 1.77725  A-G: 11.10898  A-T: 1.23424  C-G: 0.08231  C-T: 22.55077  G-T: 1.00000
+Base frequencies:  A: 0.387  C: 0.179  G: 0.158  T: 0.276
+Proportion of invariable sites: 0.451
+Site proportion and rates:  (0.333,0.800) (0.209,2.991) (0.007,13.911) (0.000,38.015)
+Parameters optimization took 88 rounds (185.868 sec)
+BEST SCORE FOUND : -84740.961
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+9.591 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file B_set.fasta.splits.nex
+Total tree length: 0.925
+
+Total number of iterations: 127
+CPU time used for tree search: 21379.669 sec (5h:56m:19s)
+Wall-clock time used for tree search: 2769.200 sec (0h:46m:9s)
+Total CPU time used: 29501.800 sec (8h:11m:41s)
+Total wall-clock time used: 3817.655 sec (1h:3m:37s)
+
+Computing bootstrap consensus tree...
+Reading input file B_set.fasta.splits.nex...
+264 taxa and 2250 splits.
+Consensus tree written to B_set.fasta.contree
+Reading input trees file B_set.fasta.contree
+Log-likelihood of consensus tree: -84741.493
+
+Analysis results written to: 
+  IQ-TREE report:                B_set.fasta.iqtree
+  Maximum-likelihood tree:       B_set.fasta.treefile
+  Likelihood distances:          B_set.fasta.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          B_set.fasta.splits.nex
+  Consensus tree:                B_set.fasta.contree
+  Screen log file:               B_set.fasta.log
+
+Date and Time: Tue Dec  8 16:50:44 2026

@@ -1,0 +1,69 @@
+subtype	scope	group_id	clade	season	gene	method	selection_direction	raw_p_le_0_1	q_le_0_1	q_le_0_05
+A	all	A__ALL			F	FEL	negative	97	0	0
+A	all	A__ALL			F	FEL	positive	2	0	0
+A	all	A__ALL			F	MEME	episodic_positive	1	0	0
+A	all	A__ALL			G	FEL	negative	52	1	1
+A	all	A__ALL			G	FEL	positive	9	0	0
+A	all	A__ALL			G	MEME	episodic_positive	11	0	0
+A	all	A__ALL			L	FEL	negative	421	3	3
+A	all	A__ALL			L	FEL	positive	1	0	0
+A	all	A__ALL			L	MEME	episodic_positive	3	0	0
+A	all	A__ALL			M	FEL	negative	50	1	1
+A	all	A__ALL			M2-1	FEL	negative	32	1	0
+A	all	A__ALL			M2-2	FEL	negative	10	0	0
+A	all	A__ALL			M2-2	MEME	episodic_positive	1	0	0
+A	all	A__ALL			N	FEL	negative	84	0	0
+A	all	A__ALL			N	FEL	positive	1	0	0
+A	all	A__ALL			N	MEME	episodic_positive	1	0	0
+A	all	A__ALL			NS1	FEL	negative	23	1	0
+A	all	A__ALL			NS1	FEL	positive	1	0	0
+A	all	A__ALL			NS1	MEME	episodic_positive	1	0	0
+A	all	A__ALL			NS2	FEL	negative	30	1	1
+A	all	A__ALL			P	FEL	negative	42	1	1
+A	all	A__ALL			P	FEL	positive	1	0	0
+A	all	A__ALL			P	MEME	episodic_positive	2	0	0
+A	all	A__ALL			SH	FEL	negative	11	1	1
+A	all	A__ALL			SH	MEME	episodic_positive	1	0	0
+A	clade_timecourse	A__A.D.3__ALL	A.D.3		F	FEL	negative	55	0	0
+A	clade_timecourse	A__A.D.3__ALL	A.D.3		G	FEL	negative	32	0	0
+A	clade_timecourse	A__A.D.3__ALL	A.D.3		G	FEL	positive	7	0	0
+A	season_clade	A__A.D.3__2023-24	A.D.3	2023/24	F	FEL	negative	21	0	0
+A	season_clade	A__A.D.3__2023-24	A.D.3	2023/24	G	FEL	negative	13	0	0
+A	season_clade	A__A.D.3__2023-24	A.D.3	2023/24	G	FEL	positive	3	0	0
+A	season_clade	A__A.D.3__2025-26	A.D.3	2025/26	F	FEL	negative	23	0	0
+A	season_clade	A__A.D.3__2025-26	A.D.3	2025/26	G	FEL	negative	20	0	0
+A	season_clade	A__A.D.3__2025-26	A.D.3	2025/26	G	FEL	positive	2	0	0
+A	season_clade	A__A.D.5.2__2025-26	A.D.5.2	2025/26	F	FEL	negative	14	0	0
+A	season_clade	A__A.D.5.2__2025-26	A.D.5.2	2025/26	G	FEL	negative	9	0	0
+A	season_clade	A__A.D.5.2__2025-26	A.D.5.2	2025/26	G	FEL	positive	3	0	0
+B	all	B__ALL			F	FEL	negative	75	0	0
+B	all	B__ALL			F	FEL	positive	1	0	0
+B	all	B__ALL			F	MEME	episodic_positive	1	0	0
+B	all	B__ALL			G	FEL	negative	61	4	1
+B	all	B__ALL			G	FEL	positive	5	0	0
+B	all	B__ALL			G	MEME	episodic_positive	5	0	0
+B	all	B__ALL			L	FEL	negative	345	2	2
+B	all	B__ALL			L	FEL	positive	2	0	0
+B	all	B__ALL			L	MEME	episodic_positive	3	0	0
+B	all	B__ALL			M	FEL	negative	30	2	1
+B	all	B__ALL			M2-1	FEL	negative	23	0	0
+B	all	B__ALL			M2-1	FEL	positive	1	0	0
+B	all	B__ALL			M2-2	FEL	negative	10	0	0
+B	all	B__ALL			M2-2	MEME	episodic_positive	1	0	0
+B	all	B__ALL			N	FEL	negative	60	0	0
+B	all	B__ALL			NS1	FEL	negative	20	0	0
+B	all	B__ALL			NS2	FEL	negative	19	0	0
+B	all	B__ALL			P	FEL	negative	47	2	2
+B	all	B__ALL			SH	FEL	negative	4	0	0
+B	all	B__ALL			SH	FEL	positive	1	0	0
+B	clade_timecourse	B__B.D.E.1__ALL	B.D.E.1		F	FEL	negative	47	0	0
+B	clade_timecourse	B__B.D.E.1__ALL	B.D.E.1		G	FEL	negative	50	3	1
+B	clade_timecourse	B__B.D.E.1__ALL	B.D.E.1		G	FEL	positive	4	0	0
+B	season_clade	B__B.D.E.1__2023-24	B.D.E.1	2023/24	F	FEL	negative	16	0	0
+B	season_clade	B__B.D.E.1__2023-24	B.D.E.1	2023/24	G	FEL	negative	15	1	0
+B	season_clade	B__B.D.E.1__2024-25	B.D.E.1	2024/25	F	FEL	negative	15	0	0
+B	season_clade	B__B.D.E.1__2024-25	B.D.E.1	2024/25	G	FEL	negative	23	1	1
+B	season_clade	B__B.D.E.1__2024-25	B.D.E.1	2024/25	G	FEL	positive	2	0	0
+B	season_clade	B__B.D.E.1__2025-26	B.D.E.1	2025/26	F	FEL	negative	19	0	0
+B	season_clade	B__B.D.E.1__2025-26	B.D.E.1	2025/26	G	FEL	negative	29	1	0
+B	season_clade	B__B.D.E.1__2025-26	B.D.E.1	2025/26	G	FEL	positive	1	0	0

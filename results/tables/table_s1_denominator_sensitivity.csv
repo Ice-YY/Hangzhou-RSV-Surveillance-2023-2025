@@ -1,0 +1,11 @@
+half_year,restriction_rule,y2023,y2024,y2025,ordering
+Jul-Dec,Primary (all July-December weeks),"104/1,966 (5.29%)","35/2,005 (1.75%)","167/2,024 (8.25%)",2024 < 2023 < 2025
+Jul-Dec,Weekly tested volume 55-95 cases,"103/1,914 (5.38%)","35/2,005 (1.75%)","167/2,024 (8.25%)",2024 < 2023 < 2025
+Jul-Dec,Weekly tested volume 60-85 cases,"94/1,819 (5.17%)","34/1,858 (1.83%)","161/1,935 (8.32%)",2024 < 2023 < 2025
+Jul-Dec,Excluding top 5 highest-volume ISO weeks per ISO week-year,"87/1,786 (4.87%)","35/1,913 (1.83%)","157/1,851 (8.48%)",2024 < 2023 < 2025
+Jul-Dec,Excluding top 5 highest-volume ISO weeks within Jul-Dec (symmetric),"62/1,542 (4.02%)","31/1,590 (1.95%)","140/1,607 (8.71%)",2024 < 2023 < 2025
+Jan-Jun,January-June (all weeks),"40/1,916 (2.09%)","84/1,966 (4.27%)","64/1,908 (3.35%)",2023 < 2025 < 2024
+Jan-Jun,January-June (55-95 cases/week),"38/1,585 (2.40%)","80/1,633 (4.90%)","63/1,763 (3.57%)",2023 < 2025 < 2024
+Jan-Jun,January-June (60-85 cases/week),"38/1,585 (2.40%)","65/1,366 (4.76%)","62/1,704 (3.64%)",2023 < 2025 < 2024
+Jan-Jun,January-June (excluding top 5 highest-volume ISO weeks per ISO week-year),"40/1,574 (2.54%)","76/1,527 (4.98%)","62/1,647 (3.76%)",2023 < 2025 < 2024
+Jan-Jun,"January-June (excluding top 5 highest-volume ISO weeks within Jan-Jun, symmetric)","37/1,414 (2.62%)","68/1,439 (4.73%)","57/1,487 (3.83%)",2023 < 2025 < 2024

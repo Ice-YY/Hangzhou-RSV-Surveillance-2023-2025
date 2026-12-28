@@ -1,0 +1,19 @@
+metric,ma3_threshold,merge_window_weeks,n_peaks,peak_weeks,notes
+weekly_count,4.0,8,5,2023-W33 (ma3=10.00); 2024-W10 (ma3=8.00); 2024-W52 (ma3=6.33); 2025-W10 (ma3=5.33); 2025-W40 (ma3=14.00),5 local peaks (includes secondary shoulder/early peak)
+weekly_count,4.0,12,4,2023-W33 (ma3=10.00); 2024-W10 (ma3=8.00); 2024-W52 (ma3=6.33); 2025-W40 (ma3=14.00),Identical 4 main waves
+weekly_count,4.0,16,4,2023-W33 (ma3=10.00); 2024-W10 (ma3=8.00); 2024-W52 (ma3=6.33); 2025-W40 (ma3=14.00),Identical 4 main waves
+weekly_count,4.5,8,5,2023-W33 (ma3=10.00); 2024-W10 (ma3=8.00); 2024-W52 (ma3=6.33); 2025-W10 (ma3=5.33); 2025-W40 (ma3=14.00),5 local peaks (includes secondary shoulder/early peak)
+weekly_count,4.5,12,4,2023-W33 (ma3=10.00); 2024-W10 (ma3=8.00); 2024-W52 (ma3=6.33); 2025-W40 (ma3=14.00),Primary specification (4 waves)
+weekly_count,4.5,16,4,2023-W33 (ma3=10.00); 2024-W10 (ma3=8.00); 2024-W52 (ma3=6.33); 2025-W40 (ma3=14.00),Identical 4 main waves
+weekly_count,5.0,8,5,2023-W33 (ma3=10.00); 2024-W10 (ma3=8.00); 2024-W52 (ma3=6.33); 2025-W10 (ma3=5.33); 2025-W40 (ma3=14.00),5 local peaks (includes secondary shoulder/early peak)
+weekly_count,5.0,12,4,2023-W33 (ma3=10.00); 2024-W10 (ma3=8.00); 2024-W52 (ma3=6.33); 2025-W40 (ma3=14.00),Identical 4 main waves
+weekly_count,5.0,16,4,2023-W33 (ma3=10.00); 2024-W10 (ma3=8.00); 2024-W52 (ma3=6.33); 2025-W40 (ma3=14.00),Identical 4 main waves
+weekly_positivity_pct,4.0,8,5,2023-W17 (ma3=4.79); 2023-W33 (ma3=12.90); 2024-W10 (ma3=10.53); 2024-W52 (ma3=8.20); 2025-W40 (ma3=17.97),5 local peaks (includes secondary shoulder/early peak)
+weekly_positivity_pct,4.0,12,5,2023-W17 (ma3=4.79); 2023-W33 (ma3=12.90); 2024-W10 (ma3=10.53); 2024-W52 (ma3=8.20); 2025-W40 (ma3=17.97),5 local peaks (includes secondary shoulder/early peak)
+weekly_positivity_pct,4.0,16,5,2023-W17 (ma3=4.79); 2023-W33 (ma3=12.90); 2024-W10 (ma3=10.53); 2024-W52 (ma3=8.20); 2025-W40 (ma3=17.97),5 local peaks (includes secondary shoulder/early peak)
+weekly_positivity_pct,4.5,8,5,2023-W17 (ma3=4.79); 2023-W33 (ma3=12.90); 2024-W10 (ma3=10.53); 2024-W52 (ma3=8.20); 2025-W40 (ma3=17.97),5 local peaks (includes secondary shoulder/early peak)
+weekly_positivity_pct,4.5,12,5,2023-W17 (ma3=4.79); 2023-W33 (ma3=12.90); 2024-W10 (ma3=10.53); 2024-W52 (ma3=8.20); 2025-W40 (ma3=17.97),5 local peaks (includes secondary shoulder/early peak)
+weekly_positivity_pct,4.5,16,5,2023-W17 (ma3=4.79); 2023-W33 (ma3=12.90); 2024-W10 (ma3=10.53); 2024-W52 (ma3=8.20); 2025-W40 (ma3=17.97),5 local peaks (includes secondary shoulder/early peak)
+weekly_positivity_pct,5.0,8,4,2023-W33 (ma3=12.90); 2024-W10 (ma3=10.53); 2024-W52 (ma3=8.20); 2025-W40 (ma3=17.97),Identical 4 main waves
+weekly_positivity_pct,5.0,12,4,2023-W33 (ma3=12.90); 2024-W10 (ma3=10.53); 2024-W52 (ma3=8.20); 2025-W40 (ma3=17.97),Identical 4 main waves
+weekly_positivity_pct,5.0,16,4,2023-W33 (ma3=12.90); 2024-W10 (ma3=10.53); 2024-W52 (ma3=8.20); 2025-W40 (ma3=17.97),Identical 4 main waves

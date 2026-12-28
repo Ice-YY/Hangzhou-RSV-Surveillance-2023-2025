@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository or dataset, please cite the accompanying manuscript."
+title: "Post-Pandemic Multi-Wave Respiratory Syncytial Virus Dynamics, Genomic Evolution, and Wastewater Surveillance Boundaries in Hangzhou, China, 2023-2025"
+type: software
+authors:
+  - name: "Hangzhou Integrated RSV Surveillance Study Group"
+    affiliation: "Hangzhou Center for Disease Control and Prevention, Hangzhou, China"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: "MIT"
+keywords:
+  - respiratory syncytial virus
+  - RSV
+  - sentinel surveillance
+  - whole-genome sequencing
+  - wastewater-based epidemiology
+  - nirsevimab
+  - time-series forecasting

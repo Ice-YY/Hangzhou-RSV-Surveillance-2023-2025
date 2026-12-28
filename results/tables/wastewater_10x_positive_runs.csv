@@ -1,0 +1,15 @@
+run_id,start_iso_week,end_iso_week,length_weeks,associated_clinical_peak,lead_weeks_before_peak,spans_peak
+1,2023-W24,2023-W25,2,Wave 1 (2023-W33),9.0,False
+2,2023-W51,2023-W52,2,Wave 2 (2024-W10),11.0,False
+3,2024-W04,2024-W12,9,Wave 2 (2024-W10),6.0,True
+4,2024-W18,2024-W19,2,None (inter-epidemic or post-peak),,False
+5,2024-W23,2024-W24,2,None (inter-epidemic or post-peak),,False
+6,2024-W31,2024-W33,3,None (inter-epidemic or post-peak),,False
+7,2024-W46,2024-W47,2,Wave 3 (2024-W52),6.0,False
+8,2025-W03,2025-W05,3,None (inter-epidemic or post-peak),,False
+9,2025-W12,2025-W14,3,None (inter-epidemic or post-peak),,False
+10,2025-W22,2025-W23,2,None (inter-epidemic or post-peak),,False
+11,2025-W28,2025-W30,3,Wave 4 (2025-W40),12.0,False
+12,2025-W32,2025-W33,2,Wave 4 (2025-W40),8.0,False
+13,2025-W37,2025-W47,11,Wave 4 (2025-W40),3.0,True
+14,2025-W49,2025-W50,2,None (inter-epidemic or post-peak),,False

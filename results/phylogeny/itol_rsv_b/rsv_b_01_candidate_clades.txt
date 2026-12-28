@@ -1,0 +1,11 @@
+TREE_COLORS
+SEPARATOR TAB
+DATA
+# Preliminary local conservative candidate clades (3A + 2B = 5 clades; full 264-tip ML tree).
+# Computational screening candidates only; not formally assigned RGCC lineage names.
+23-2-415_B|23-2-1014_B	range	#DDF1FA	B-C1
+23-2-415_B|23-2-1014_B	clade	#0072B2	normal	1.5
+23-2-415_B|23-2-1014_B	branch	#0072B2	normal	3
+23-2-744_B|24-2-761_B	range	#F7E6F0	B-C2
+23-2-744_B|24-2-761_B	clade	#CC79A7	normal	1.5
+23-2-744_B|24-2-761_B	branch	#CC79A7	normal	3

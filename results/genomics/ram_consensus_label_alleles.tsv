@@ -1,0 +1,895 @@
+sample	subtype	collection_date	year	season	clade	setting	age_group	local_mutation	site	alt_aa	antibodies	rule_ids	rule_names	statuses	af	dp	risk_flags	consensus_AF_review
+23-S-132	A	2023-03-27			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-375	A	2023-04-17			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-423	A	2023-05-01			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-418	A	2023-05-01			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-668	A	2023-07-10			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-570	A	2023-06-11			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-771	A	2023-08-07			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-376	A	2023-04-17			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-55	A	2023-01-19			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-1-409	A	2023-04-13			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-424	A	2023-05-01			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-718	A	2023-07-24			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-691	A	2023-07-12			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-644	A	2023-07-03			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-687	A	2023-07-12			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-773	A	2023-08-07			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-774	A	2023-08-07			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-620	A	2023-06-26			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-S-263	A	2023-06-02			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-S-184	A	2023-04-20			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-810	A	2023-08-16			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-783	A	2023-08-09			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-784	A	2023-08-09			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-778	A	2023-08-07			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-AS-342	A	2023-08-16			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-S-421	A	2023-08-28			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-1-962	A	2023-08-24			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-1-801	A	2023-07-20			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-S-402	A	2023-08-17			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-1-984	A	2023-09-04			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-798	A	2023-08-14			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-815	A	2023-08-16			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-S-205	A	2023-05-04			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-720	A	2023-07-24			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-S-431	A	2023-08-30			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-888	A	2023-09-06			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-905	A	2023-09-11			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-S-449	A	2023-09-07			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-1007	A	2023-10-09			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-925	A	2023-09-20			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+24-2-291	A	2024-03-20			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-S-546	A	2023-11-14			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-AS-417	A	2023-10-06			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-776	A	2023-08-07			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+24-S-147	A	2024-04-05			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-836	A	2024-08-14			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-825	A	2024-08-12			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+24-2-1207	A	2024-11-27			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+24-2-1279	A	2024-12-18			A.D.5.1	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-160	A	2025-04-09			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-193	A	2025-04-30			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-2	A	2024-12-27			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-107	A	2025-03-03			A.D	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-99	A	2025-01-22			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-308	A	2025-03-24			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-117	A	2025-01-26			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-271	A	2025-06-18			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-306	A	2025-07-09			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-735	A	2025-07-14			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-242	A	2025-03-03			A.D.1.4	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-612	A	2025-06-11			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-344	A	2025-07-31			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-614	A	2025-06-11			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-304	A	2025-07-09			A.D.1.5	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-329	A	2025-07-24			A.D.1.5	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-352	A	2025-08-07			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-2-823	A	2024-08-12			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-794	A	2025-07-30			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-328	A	2025-07-24			A.D.1.10	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-97	A	2025-02-26			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-865	A	2025-08-18			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-660	A	2025-06-23			A.D.3.7	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-514	A	2025-05-19			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-206	A	2025-05-07			A.D.1.4	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-822	A	2025-08-05			A.D.1.5	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-978	A	2025-09-15			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-357	A	2025-08-08			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-811	A	2025-07-27			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-970	A	2025-09-15			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-404	A	2025-09-15			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-405	A	2025-09-16			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1024	A	2025-09-23			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-413	A	2025-09-17			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-414	A	2025-09-18			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1001	A	2025-09-22			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-406	A	2025-09-16			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1002	A	2025-09-22			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1011	A	2025-09-22			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-409	A	2025-09-17			A.D.1.4	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-AS-461	A	2025-09-29			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-1-1063	A	2025-09-24			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1021	A	2025-09-23			A.D.1.5	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1007	A	2025-09-22			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1020	A	2025-09-23			A.D.1.4	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1019	A	2025-09-23			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-984	A	2025-09-16			A.D.1.4	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-433	A	2025-09-30			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1027	A	2025-09-29			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-427	A	2025-09-29			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1056	A	2025-10-07			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1062	A	2025-10-07			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1043	A	2025-09-30			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1100	A	2025-10-15			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1103	A	2025-10-15			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1090	A	2025-10-14			A.D.1.4	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1097	A	2025-10-15			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1063	A	2025-10-07			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1060	A	2025-10-07			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1160	A	2025-10-29			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-460	A	2025-10-20			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-480	A	2025-11-03			A.D.1.10	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-457	A	2025-10-20			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1111	A	2025-10-20			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-AS-514	A	2025-11-03			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1180	A	2025-11-05			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-467	A	2025-10-22			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-472	A	2025-10-24			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-486	A	2025-11-05			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-439	A	2025-10-07			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1131	A	2025-10-22			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-488	A	2025-11-05			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1067	A	2025-10-07			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1204	A	2025-11-12			A.D.3	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-1-1239	A	2025-11-09			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1202	A	2025-11-12			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1197	A	2025-11-12			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-490	A	2025-11-05			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-446	A	2025-10-08			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-442	A	2025-10-07			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-454	A	2025-10-13			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1205	A	2025-11-12			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1214	A	2025-11-12			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-508	A	2025-11-19			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1216	A	2025-11-12			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-496	A	2025-11-17			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-525	A	2025-12-04			A.D.3	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-515	A	2025-11-21			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-522	A	2025-12-04			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-2-1209	A	2025-11-12			A.D.1.10	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-1-1295	A	2025-11-23			A.D.5.2	门诊		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+25-S-516	A	2025-11-24			A.D.5.2	住院		S276S	276	S	Palivizumab	R071	N276S	retains_susceptibility				
+23-1-1040	B	2023-09-17			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-1-1040	B	2023-09-17			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-1-1040	B	2023-09-17			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-1-1040	B	2023-09-17			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-1-1040	B	2023-09-17			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.999783992767334	18554.0	OK	
+23-2-908	B	2023-09-11			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-908	B	2023-09-11			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-908	B	2023-09-11			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-908	B	2023-09-11			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-802	B	2023-08-14			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-802	B	2023-08-14			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-802	B	2023-08-14			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-802	B	2023-08-14			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-1-1105	B	2023-10-01			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-1-1105	B	2023-10-01			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-1-1105	B	2023-10-01			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-1-1105	B	2023-10-01			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-1-1105	B	2023-10-01			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9992750287055968	19310.0	OK	
+23-2-805	B	2023-08-14			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-805	B	2023-08-14			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-805	B	2023-08-14			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-805	B	2023-08-14			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9996129870414734	18098.0	OK	
+23-2-415	B	2023-04-27			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-415	B	2023-04-27			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-415	B	2023-04-27			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-415	B	2023-04-27			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-423	B	2023-05-01			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-423	B	2023-05-01			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-423	B	2023-05-01			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-423	B	2023-05-01			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-423	B	2023-05-01			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.999908983707428	10940.0	OK	
+23-2-794	B	2023-08-14			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-794	B	2023-08-14			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-794	B	2023-08-14			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-794	B	2023-08-14			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-794	B	2023-08-14			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9998379945755004	18551.0	OK	
+23-2-554	B	2023-06-08			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-554	B	2023-06-08			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-554	B	2023-06-08			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-554	B	2023-06-08			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-759	B	2023-08-02			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-759	B	2023-08-02			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-759	B	2023-08-02			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-759	B	2023-08-02			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-685	B	2023-07-12			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-685	B	2023-07-12			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-685	B	2023-07-12			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-685	B	2023-07-12			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-685	B	2023-07-12			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9997379779815674	19075.0	OK	
+23-2-744	B	2023-07-31			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-744	B	2023-07-31			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-744	B	2023-07-31			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-744	B	2023-07-31			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-744	B	2023-07-31			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9995869994163512	19371.0	OK	
+23-AS-348	B	2023-08-16			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-AS-348	B	2023-08-16			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-AS-348	B	2023-08-16			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-AS-348	B	2023-08-16			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-AS-348	B	2023-08-16			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.999032974243164	18623.0	OK	
+23-S-469	B	2023-09-18			B.D.4.1.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-469	B	2023-09-18			B.D.4.1.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-469	B	2023-09-18			B.D.4.1.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-469	B	2023-09-18			B.D.4.1.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-431	B	2023-05-04			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-431	B	2023-05-04			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-431	B	2023-05-04			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-431	B	2023-05-04			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-906	B	2023-09-11			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-906	B	2023-09-11			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-906	B	2023-09-11			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-840	B	2023-08-23			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-840	B	2023-08-23			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-840	B	2023-08-23			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-840	B	2023-08-23			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-840	B	2023-08-23			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9990540146827698	19028.0	OK	
+23-2-900	B	2023-09-13			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-900	B	2023-09-13			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-900	B	2023-09-13			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-900	B	2023-09-13			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-460	B	2023-09-18			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-460	B	2023-09-18			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-460	B	2023-09-18			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-460	B	2023-09-18			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-460	B	2023-09-18			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9996880292892456	19239.0	OK	
+23-2-859	B	2023-08-30			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-859	B	2023-08-30			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-859	B	2023-08-30			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-859	B	2023-08-30			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-891	B	2023-09-06			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-891	B	2023-09-06			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-891	B	2023-09-06			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-891	B	2023-09-06			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-748	B	2023-07-31			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-748	B	2023-07-31			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-748	B	2023-07-31			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-748	B	2023-07-31			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-464	B	2023-09-18			B.D.E.1.2	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-464	B	2023-09-18			B.D.E.1.2	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-464	B	2023-09-18			B.D.E.1.2	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-464	B	2023-09-18			B.D.E.1.2	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-464	B	2023-09-18			B.D.E.1.2	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9998729825019836	7863.0	OK	
+23-2-793	B	2023-08-14			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-793	B	2023-08-14			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-793	B	2023-08-14			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-793	B	2023-08-14			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-204	B	2023-05-03			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-204	B	2023-05-03			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-204	B	2023-05-03			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-204	B	2023-05-03			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-204	B	2023-05-03			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-868	B	2023-09-04			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-868	B	2023-09-04			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-868	B	2023-09-04			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-868	B	2023-09-04			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-514	B	2023-05-24			B.D.E.2	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-514	B	2023-05-24			B.D.E.2	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-514	B	2023-05-24			B.D.E.2	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-514	B	2023-05-24			B.D.E.2	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-257	B	2023-05-30			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-257	B	2023-05-30			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-257	B	2023-05-30			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-257	B	2023-05-30			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-S-257	B	2023-05-30			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.999226987361908	19413.0	OK	
+23-S-314	B	2023-07-03			B.D.4.1.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-314	B	2023-07-03			B.D.4.1.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-S-314	B	2023-07-03			B.D.4.1.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-940	B	2023-09-18			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-940	B	2023-09-18			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-940	B	2023-09-18			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-940	B	2023-09-18			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-940	B	2023-09-18			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9987990260124208	19989.0	OK	
+24-1-59	B	2024-01-17			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-59	B	2024-01-17			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-59	B	2024-01-17			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-59	B	2024-01-17			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-59	B	2024-01-17			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9996359944343568	19241.0	OK	
+23-2-1013	B	2023-10-11			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-1013	B	2023-10-11			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-1013	B	2023-10-11			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-1013	B	2023-10-11			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-1013	B	2023-10-11			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.99938702583313	19584.0	OK	
+23-2-1212	B	2023-11-29			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-1212	B	2023-11-29			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-1212	B	2023-11-29			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-1212	B	2023-11-29			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-1212	B	2023-11-29			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.999787986278534	18893.0	OK	
+23-2-1014	B	2023-10-11			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-1014	B	2023-10-11			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-1014	B	2023-10-11			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-1014	B	2023-10-11			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-47	B	2024-01-10			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-47	B	2024-01-10			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-47	B	2024-01-10			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-47	B	2024-01-10			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-63	B	2024-02-02			B.D.E.1.2	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-63	B	2024-02-02			B.D.E.1.2	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-63	B	2024-02-02			B.D.E.1.2	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-63	B	2024-02-02			B.D.E.1.2	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-63	B	2024-02-02			B.D.E.1.2	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9970980286598206	19987.0	OK	
+24-2-175	B	2024-02-15			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-175	B	2024-02-15			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-175	B	2024-02-15			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-175	B	2024-02-15			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-175	B	2024-02-15			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9993500113487244	19995.0	OK	
+24-2-164	B	2024-02-15			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-164	B	2024-02-15			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-164	B	2024-02-15			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-164	B	2024-02-15			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-164	B	2024-02-15			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9989500045776368	19993.0	OK	
+24-S-68	B	2024-02-21			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-68	B	2024-02-21			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-68	B	2024-02-21			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-68	B	2024-02-21			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-68	B	2024-02-21			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9967470169067384	19982.0	OK	
+24-2-161	B	2024-02-15			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-161	B	2024-02-15			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-161	B	2024-02-15			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-161	B	2024-02-15			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-161	B	2024-02-15			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9997699856758118	17384.0	OK	
+24-1-100	B	2024-01-22			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-100	B	2024-01-22			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-100	B	2024-01-22			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-100	B	2024-01-22			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-100	B	2024-01-22			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9995219707489014	18819.0	OK	
+24-S-78	B	2024-02-21			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-78	B	2024-02-21			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-78	B	2024-02-21			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-78	B	2024-02-21			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-78	B	2024-02-21			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.999369978904724	17452.0	OK	
+24-2-167	B	2024-02-15			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-167	B	2024-02-15			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-167	B	2024-02-15			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-167	B	2024-02-15			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-167	B	2024-02-15			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9992499947547911	19996.0	OK	
+24-2-118	B	2024-01-23			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-118	B	2024-01-23			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-118	B	2024-01-23			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-118	B	2024-01-23			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-677	B	2023-07-12			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-677	B	2023-07-12			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-677	B	2023-07-12			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-677	B	2023-07-12			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-36	B	2024-01-17			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-36	B	2024-01-17			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-36	B	2024-01-17			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-36	B	2024-01-17			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-36	B	2024-01-17			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991999864578248	19997.0	OK	
+24-S-31	B	2024-01-15			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-31	B	2024-01-15			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-31	B	2024-01-15			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-31	B	2024-01-15			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-31	B	2024-01-15			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.999571979045868	18684.0	OK	
+24-2-222	B	2024-02-28			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-222	B	2024-02-28			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-222	B	2024-02-28			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-222	B	2024-02-28			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-222	B	2024-02-28			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9987990260124208	19991.0	OK	
+24-S-92	B	2024-02-26			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-92	B	2024-02-26			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-92	B	2024-02-26			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-92	B	2024-02-26			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-92	B	2024-02-26			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9995999932289124	19995.0	OK	
+23-2-571	B	2023-06-11			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-571	B	2023-06-11			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+23-2-571	B	2023-06-11			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+23-2-571	B	2023-06-11			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-234	B	2024-02-28			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-234	B	2024-02-28			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-234	B	2024-02-28			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-234	B	2024-02-28			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-234	B	2024-02-28			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9993000030517578	19992.0	OK	
+24-S-74	B	2024-02-28			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-74	B	2024-02-28			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-74	B	2024-02-28			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-74	B	2024-02-28			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-74	B	2024-02-28			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.998898983001709	19990.0	OK	
+24-AS-120	B	2024-03-05			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-AS-120	B	2024-03-05			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-AS-120	B	2024-03-05			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-AS-120	B	2024-03-05			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-AS-120	B	2024-03-05			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9975489974021912	19992.0	OK	
+24-1-282	B	2024-03-14			B.D.4.1.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-282	B	2024-03-14			B.D.4.1.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-282	B	2024-03-14			B.D.4.1.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-282	B	2024-03-14			B.D.4.1.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-86	B	2024-02-29			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-86	B	2024-02-29			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-86	B	2024-02-29			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-86	B	2024-02-29			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-86	B	2024-02-29			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9990000128746032	19992.0	OK	
+24-S-100	B	2024-03-01			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-100	B	2024-03-01			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-100	B	2024-03-01			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-100	B	2024-03-01			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-100	B	2024-03-01			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9983389973640442	19865.0	OK	
+24-2-274	B	2024-03-13			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-274	B	2024-03-13			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-274	B	2024-03-13			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-274	B	2024-03-13			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-274	B	2024-03-13			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9992300271987916	18187.0	OK	
+24-1-337	B	2024-03-27			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-337	B	2024-03-27			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-337	B	2024-03-27			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-337	B	2024-03-27			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-337	B	2024-03-27			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991999864578248	19996.0	OK	
+24-1-286	B	2024-03-14			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-286	B	2024-03-14			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-286	B	2024-03-14			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-286	B	2024-03-14			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-286	B	2024-03-14			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9989500045776368	19996.0	OK	
+24-2-373	B	2024-04-03			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-373	B	2024-04-03			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-373	B	2024-04-03			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-373	B	2024-04-03			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-373	B	2024-04-03			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991999864578248	19992.0	OK	
+24-2-338	B	2024-04-03			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-338	B	2024-04-03			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-338	B	2024-04-03			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-338	B	2024-04-03			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-338	B	2024-04-03			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9992499947547911	19991.0	OK	
+24-1-290	B	2024-03-14			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-290	B	2024-03-14			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-290	B	2024-03-14			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-290	B	2024-03-14			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-290	B	2024-03-14			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9990500211715698	19997.0	OK	
+24-1-355	B	2024-03-27			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-355	B	2024-03-27			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-355	B	2024-03-27			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-355	B	2024-03-27			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-355	B	2024-03-27			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9994000196456908	19995.0	OK	
+24-S-138	B	2024-03-28			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-138	B	2024-03-28			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-138	B	2024-03-28			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-138	B	2024-03-28			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-138	B	2024-03-28			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9994000196456908	19987.0	OK	
+24-2-433	B	2024-04-24			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-433	B	2024-04-24			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-433	B	2024-04-24			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-433	B	2024-04-24			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-433	B	2024-04-24			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9985949993133544	19936.0	OK	
+24-1-450	B	2024-04-24			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-450	B	2024-04-24			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-450	B	2024-04-24			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-450	B	2024-04-24			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-450	B	2024-04-24			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9992499947547911	19992.0	OK	
+24-S-338	B	2024-08-14			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-338	B	2024-08-14			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-338	B	2024-08-14			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-338	B	2024-08-14			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-338	B	2024-08-14			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9901480078697203	19995.0	OK	
+24-S-145	B	2024-04-05			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-145	B	2024-04-05			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-145	B	2024-04-05			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-145	B	2024-04-05			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-145	B	2024-04-05			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9990500211715698	19994.0	OK	
+24-1-394	B	2024-04-10			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-394	B	2024-04-10			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-394	B	2024-04-10			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-394	B	2024-04-10			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-394	B	2024-04-10			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9990000128746032	19991.0	OK	
+24-S-148	B	2024-04-05			B.D.4.1.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-148	B	2024-04-05			B.D.4.1.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-148	B	2024-04-05			B.D.4.1.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-148	B	2024-04-05			B.D.4.1.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-AS-130	B	2024-03-14			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-AS-130	B	2024-03-14			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-AS-130	B	2024-03-14			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-AS-130	B	2024-03-14			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-AS-130	B	2024-03-14			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991999864578248	19989.0	OK	
+24-S-192	B	2024-05-02			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-192	B	2024-05-02			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-192	B	2024-05-02			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-192	B	2024-05-02			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-192	B	2024-05-02			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9993500113487244	19993.0	OK	
+24-2-761	B	2024-07-24			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-761	B	2024-07-24			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-761	B	2024-07-24			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-761	B	2024-07-24			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-761	B	2024-07-24			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9992499947547911	19987.0	OK	
+24-2-1238	B	2024-12-04			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1238	B	2024-12-04			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1238	B	2024-12-04			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1238	B	2024-12-04			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1238	B	2024-12-04			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.998998999595642	19990.0	OK	
+24-1-309	B	2024-03-20			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-309	B	2024-03-20			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-1-309	B	2024-03-20			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-309	B	2024-03-20			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-1-309	B	2024-03-20			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991499781608582	19998.0	OK	
+24-2-392	B	2024-04-17			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-392	B	2024-04-17			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-392	B	2024-04-17			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-392	B	2024-04-17			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-392	B	2024-04-17			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9986500144004822	19993.0	OK	
+24-S-384	B	2024-09-14			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-384	B	2024-09-14			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-384	B	2024-09-14			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-384	B	2024-09-14			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-384	B	2024-09-14			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9987800121307372	17220.0	OK	
+24-S-359	B	2024-08-28			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-359	B	2024-08-28			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-359	B	2024-08-28			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-359	B	2024-08-28			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-359	B	2024-08-28			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991999864578248	19989.0	OK	
+24-2-1208	B	2024-11-27			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1208	B	2024-11-27			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1208	B	2024-11-27			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1208	B	2024-11-27			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1208	B	2024-11-27			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9985989928245544	19987.0	OK	
+24-S-460	B	2024-11-06			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-460	B	2024-11-06			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-460	B	2024-11-06			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-460	B	2024-11-06			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-460	B	2024-11-06			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9980980157852172	19982.0	OK	
+24-S-154	B	2024-04-05			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-154	B	2024-04-05			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-S-154	B	2024-04-05			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-154	B	2024-04-05			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-S-154	B	2024-04-05			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991999864578248	19992.0	OK	
+24-2-1243	B	2024-12-09			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1243	B	2024-12-09			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1243	B	2024-12-09			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1243	B	2024-12-09			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1243	B	2024-12-09			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9986990094184875	19989.0	OK	
+24-AS-149	B	2024-03-26			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-AS-149	B	2024-03-26			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-AS-149	B	2024-03-26			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-AS-149	B	2024-03-26			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-AS-149	B	2024-03-26			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9987999796867372	19995.0	OK	
+24-2-1253	B	2024-12-09			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1253	B	2024-12-09			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1253	B	2024-12-09			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1253	B	2024-12-09			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1253	B	2024-12-09			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.998998999595642	19989.0	OK	
+24-2-811	B	2024-08-07			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-811	B	2024-08-07			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-811	B	2024-08-07			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-811	B	2024-08-07			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-811	B	2024-08-07			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9992499947547911	19991.0	OK	
+24-2-1272	B	2024-12-16			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1272	B	2024-12-16			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1272	B	2024-12-16			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1272	B	2024-12-16			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1272	B	2024-12-16			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991499781608582	19995.0	OK	
+24-2-1177	B	2024-11-18			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1177	B	2024-11-18			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1177	B	2024-11-18			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1177	B	2024-11-18			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1177	B	2024-11-18			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991000294685364	19994.0	OK	
+24-2-1299	B	2024-12-23			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1299	B	2024-12-23			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1299	B	2024-12-23			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1299	B	2024-12-23			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1299	B	2024-12-23			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991000294685364	19991.0	OK	
+25-2-237	B	2025-03-03			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-237	B	2025-03-03			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-237	B	2025-03-03			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-237	B	2025-03-03			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-237	B	2025-03-03			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9994500279426576	19992.0	OK	
+25-S-97	B	2025-02-26			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-97	B	2025-02-26			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-97	B	2025-02-26			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-97	B	2025-02-26			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-97	B	2025-02-26			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9997000098228456	19998.0	OK	
+25-2-205	B	2025-02-24			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-205	B	2025-02-24			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-205	B	2025-02-24			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-205	B	2025-02-24			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-205	B	2025-02-24			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9990490078926086	19989.0	OK	
+25-2-217	B	2025-02-26			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-217	B	2025-02-26			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-217	B	2025-02-26			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-217	B	2025-02-26			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-217	B	2025-02-26			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9986990094184875	19992.0	OK	
+25-2-94	B	2025-01-22			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-94	B	2025-01-22			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-94	B	2025-01-22			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-94	B	2025-01-22			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-94	B	2025-01-22			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.998749017715454	19985.0	OK	
+25-2-64	B	2025-01-15			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-64	B	2025-01-15			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-64	B	2025-01-15			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-64	B	2025-01-15			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-64	B	2025-01-15			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.998998999595642	19990.0	OK	
+25-2-69	B	2025-01-15			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-69	B	2025-01-15			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-69	B	2025-01-15			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-69	B	2025-01-15			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-69	B	2025-01-15			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9984490275382996	19990.0	OK	
+25-2-360	B	2025-04-07			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-360	B	2025-04-07			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-360	B	2025-04-07			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-360	B	2025-04-07			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-360	B	2025-04-07			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991989731788636	19983.0	OK	
+25-S-61	B	2025-02-03			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-61	B	2025-02-03			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-61	B	2025-02-03			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-61	B	2025-02-03			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-61	B	2025-02-03			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.998749017715454	19988.0	OK	
+25-S-135	B	2025-03-19			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-135	B	2025-03-19			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-135	B	2025-03-19			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-135	B	2025-03-19			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-135	B	2025-03-19			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9124959707260132	19999.0	READ_END_BIAS	
+25-AS-126	B	2025-03-19			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-AS-126	B	2025-03-19			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-AS-126	B	2025-03-19			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-AS-126	B	2025-03-19			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-AS-126	B	2025-03-19			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991999864578248	19995.0	OK	
+25-1-225	B	2025-02-24			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-225	B	2025-02-24			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-225	B	2025-02-24			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-225	B	2025-02-24			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-225	B	2025-02-24			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-136	B	2025-02-03			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-136	B	2025-02-03			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-136	B	2025-02-03			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-136	B	2025-02-03			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-136	B	2025-02-03			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9988499879837036	19993.0	OK	
+25-2-332	B	2025-03-31			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-332	B	2025-03-31			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-332	B	2025-03-31			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-332	B	2025-03-31			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-332	B	2025-03-31			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9990500211715698	19990.0	OK	
+25-2-316	B	2025-03-24			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-316	B	2025-03-24			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-316	B	2025-03-24			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-316	B	2025-03-24			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-316	B	2025-03-24			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.99924498796463	19857.0	OK	
+25-2-456	B	2025-05-05			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-456	B	2025-05-05			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-456	B	2025-05-05			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-456	B	2025-05-05			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-456	B	2025-05-05			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.999118983745575	18164.0	OK	
+25-S-158	B	2025-04-09			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-158	B	2025-04-09			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-158	B	2025-04-09			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-158	B	2025-04-09			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-158	B	2025-04-09			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9998000264167786	19999.0	OK	
+25-S-145	B	2025-03-31			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-145	B	2025-03-31			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-145	B	2025-03-31			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-145	B	2025-03-31			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-145	B	2025-03-31			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9990500211715698	19994.0	OK	
+24-2-1285	B	2024-12-18			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1285	B	2024-12-18			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1285	B	2024-12-18			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1285	B	2024-12-18			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1285	B	2024-12-18			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9993500113487244	19992.0	OK	
+24-2-1284	B	2024-12-18			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1284	B	2024-12-18			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+24-2-1284	B	2024-12-18			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1284	B	2024-12-18			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+24-2-1284	B	2024-12-18			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9983490109443665	19984.0	OK	
+25-S-211	B	2025-05-09			B.D.4.1.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-211	B	2025-05-09			B.D.4.1.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-211	B	2025-05-09			B.D.4.1.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-211	B	2025-05-09			B.D.4.1.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9998999834060668	19999.0	OK	
+25-S-150	B	2025-04-07			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-150	B	2025-04-07			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-150	B	2025-04-07			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-150	B	2025-04-07			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-150	B	2025-04-07			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9969549775123596	17732.0	OK	
+25-1-62	B	2025-01-12			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-62	B	2025-01-12			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-62	B	2025-01-12			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-62	B	2025-01-12			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-62	B	2025-01-12			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9982830286026	17475.0	OK	
+25-2-88	B	2025-01-22			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-88	B	2025-01-22			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-88	B	2025-01-22			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-88	B	2025-01-22			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-88	B	2025-01-22			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.998399019241333	19994.0	OK	
+25-S-123	B	2025-03-12			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-123	B	2025-03-12			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-123	B	2025-03-12			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-123	B	2025-03-12			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-123	B	2025-03-12			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9995499849319458	19999.0	OK	
+25-S-324	B	2025-07-17			B.D.4.1.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-324	B	2025-07-17			B.D.4.1.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-324	B	2025-07-17			B.D.4.1.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-324	B	2025-07-17			B.D.4.1.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-324	B	2025-07-17			B.D.4.1.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9994999766349792	19997.0	OK	
+25-2-322	B	2025-03-25			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-322	B	2025-03-25			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-322	B	2025-03-25			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-322	B	2025-03-25			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-322	B	2025-03-25			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9988499879837036	19992.0	OK	
+25-2-817	B	2025-08-05			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-817	B	2025-08-05			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-817	B	2025-08-05			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-817	B	2025-08-05			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-817	B	2025-08-05			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9988369941711426	19783.0	OK	
+25-S-282	B	2025-06-30			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-282	B	2025-06-30			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-282	B	2025-06-30			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-282	B	2025-06-30			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-282	B	2025-06-30			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9995999932289124	19994.0	OK	
+25-2-873	B	2025-08-18			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-873	B	2025-08-18			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-873	B	2025-08-18			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-873	B	2025-08-18			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9992470145225524	18599.0	OK	
+25-1-1074	B	2025-09-28			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-1074	B	2025-09-28			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-1074	B	2025-09-28			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-1074	B	2025-09-28			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-1074	B	2025-09-28			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9990500211715698	19990.0	OK	
+25-2-1038	B	2025-09-29			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1038	B	2025-09-29			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1038	B	2025-09-29			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1038	B	2025-09-29			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1038	B	2025-09-29			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9987990260124208	19982.0	OK	
+25-S-400	B	2025-09-04			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-400	B	2025-09-04			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-400	B	2025-09-04			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-400	B	2025-09-04			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-400	B	2025-09-04			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9982500076293944	19999.0	OK	
+25-S-382	B	2025-09-03			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-382	B	2025-09-03			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-382	B	2025-09-03			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-382	B	2025-09-03			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-382	B	2025-09-03			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9998999834060668	20000.0	OK	
+25-2-791	B	2025-07-28			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-791	B	2025-07-28			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-791	B	2025-07-28			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-791	B	2025-07-28			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-791	B	2025-07-28			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9990500211715698	19990.0	OK	
+25-1-1067	B	2025-09-28			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-1067	B	2025-09-28			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-1067	B	2025-09-28			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-1067	B	2025-09-28			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-1067	B	2025-09-28			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9992690086364746	19142.0	OK	
+25-2-1006	B	2025-09-22			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1006	B	2025-09-22			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1006	B	2025-09-22			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1006	B	2025-09-22			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1006	B	2025-09-22			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9998999834060668	19978.0	OK	
+25-S-410	B	2025-09-17			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-410	B	2025-09-17			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-410	B	2025-09-17			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-410	B	2025-09-17			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-410	B	2025-09-17			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.999750018119812	19992.0	OK	
+25-S-425	B	2025-09-29			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-425	B	2025-09-29			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-425	B	2025-09-29			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-425	B	2025-09-29			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-425	B	2025-09-29			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9982500076293944	19999.0	OK	
+25-2-1018	B	2025-09-23			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1018	B	2025-09-23			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1018	B	2025-09-23			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1018	B	2025-09-23			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1018	B	2025-09-23			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9995999932289124	19988.0	OK	
+25-2-973	B	2025-09-15			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-973	B	2025-09-15			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-973	B	2025-09-15			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-973	B	2025-09-15			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-973	B	2025-09-15			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9994000196456908	19996.0	OK	
+25-S-423	B	2025-09-29			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-423	B	2025-09-29			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-423	B	2025-09-29			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-423	B	2025-09-29			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-423	B	2025-09-29			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9995589852333068	18143.0	OK	
+25-1-1082	B	2025-10-01			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-1082	B	2025-10-01			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-1082	B	2025-10-01			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-1082	B	2025-10-01			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-1082	B	2025-10-01			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9989789724349976	18614.0	OK	
+25-2-1039	B	2025-09-29			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1039	B	2025-09-29			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1039	B	2025-09-29			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1039	B	2025-09-29			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1039	B	2025-09-29			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9994999766349792	19986.0	OK	
+25-2-1064	B	2025-10-07			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1064	B	2025-10-07			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1064	B	2025-10-07			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1064	B	2025-10-07			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1064	B	2025-10-07			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9988499879837036	19991.0	OK	
+25-2-866	B	2025-08-18			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-866	B	2025-08-18			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-866	B	2025-08-18			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-866	B	2025-08-18			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-866	B	2025-08-18			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991000294685364	19990.0	OK	
+25-2-1045	B	2025-09-30			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1045	B	2025-09-30			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1045	B	2025-09-30			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1045	B	2025-09-30			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1045	B	2025-09-30			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991999864578248	19996.0	OK	
+25-2-1054	B	2025-10-07			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1054	B	2025-10-07			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1054	B	2025-10-07			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1054	B	2025-10-07			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1054	B	2025-10-07			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9977989792823792	19989.0	OK	
+25-S-436	B	2025-10-04			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-436	B	2025-10-04			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-436	B	2025-10-04			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-436	B	2025-10-04			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-436	B	2025-10-04			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9993000030517578	19992.0	OK	
+25-2-1074	B	2025-10-08			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1074	B	2025-10-08			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1074	B	2025-10-08			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1074	B	2025-10-08			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1074	B	2025-10-08			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991499781608582	19995.0	OK	
+25-1-1130	B	2025-10-12			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-1130	B	2025-10-12			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-1-1130	B	2025-10-12			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-1130	B	2025-10-12			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-1-1130	B	2025-10-12			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9995629787445068	16017.0	OK	
+25-AS-482	B	2025-10-13			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-AS-482	B	2025-10-13			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-AS-482	B	2025-10-13			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-AS-482	B	2025-10-13			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-AS-482	B	2025-10-13			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9994879961013794	19517.0	OK	
+25-S-448	B	2025-10-09			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-448	B	2025-10-09			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-448	B	2025-10-09			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-448	B	2025-10-09			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-448	B	2025-10-09			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9993829727172852	19442.0	OK	
+25-S-449	B	2025-10-09			B.D.E.1	住院		K65Q	65	Q	Nirsevimab	R006;R007	K65Q+K68N;K65Q+S211N	validated_RAM				
+25-S-449	B	2025-10-09			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-449	B	2025-10-09			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-449	B	2025-10-09			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-449	B	2025-10-09			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-449	B	2025-10-09			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9987670183181764	18658.0	OK	
+25-2-1109	B	2025-10-20			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1109	B	2025-10-20			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1109	B	2025-10-20			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1109	B	2025-10-20			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1109	B	2025-10-20			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9991000294685364	19997.0	OK	
+25-2-1095	B	2025-10-14			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1095	B	2025-10-14			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1095	B	2025-10-14			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1095	B	2025-10-14			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1095	B	2025-10-14			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9996500015258788	19999.0	OK	
+25-S-459	B	2025-10-20			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-459	B	2025-10-20			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-459	B	2025-10-20			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-459	B	2025-10-20			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-459	B	2025-10-20			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9988999962806702	19999.0	OK	
+25-S-463	B	2025-10-21			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-463	B	2025-10-21			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-463	B	2025-10-21			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-463	B	2025-10-21			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-463	B	2025-10-21			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9987000226974488	19999.0	OK	
+25-2-1191	B	2025-11-12			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1191	B	2025-11-12			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1191	B	2025-11-12			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1191	B	2025-11-12			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1191	B	2025-11-12			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.999144971370697	19878.0	OK	
+25-2-1108	B	2025-10-20			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1108	B	2025-10-20			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1108	B	2025-10-20			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1108	B	2025-10-20			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1108	B	2025-10-20			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9995499849319458	19996.0	OK	
+25-2-1106	B	2025-10-20			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1106	B	2025-10-20			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1106	B	2025-10-20			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1106	B	2025-10-20			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1106	B	2025-10-20			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9998499751091005	19999.0	OK	
+25-2-1148	B	2025-10-27			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1148	B	2025-10-27			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1148	B	2025-10-27			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1148	B	2025-10-27			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1148	B	2025-10-27			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9987000226974488	19997.0	OK	
+25-2-1335	B	2025-12-10			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1335	B	2025-12-10			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1335	B	2025-12-10			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1335	B	2025-12-10			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1335	B	2025-12-10			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9987999796867372	19997.0	OK	
+25-S-517	B	2025-11-24			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-517	B	2025-11-24			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-517	B	2025-11-24			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-517	B	2025-11-24			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-517	B	2025-11-24			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9993829727172852	17828.0	OK	
+25-S-476	B	2025-10-27			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-476	B	2025-10-27			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-476	B	2025-10-27			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-476	B	2025-10-27			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-476	B	2025-10-27			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9990389943122864	19779.0	OK	
+25-AS-496	B	2025-10-20			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-AS-496	B	2025-10-20			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-AS-496	B	2025-10-20			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-AS-496	B	2025-10-20			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-AS-496	B	2025-10-20			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9996839761734008	15845.0	OK	
+25-2-1120	B	2025-10-21			B.D.E.1	门诊		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1120	B	2025-10-21			B.D.E.1	门诊		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-2-1120	B	2025-10-21			B.D.E.1	门诊		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1120	B	2025-10-21			B.D.E.1	门诊		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-2-1120	B	2025-10-21			B.D.E.1	门诊		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.9998000264167786	19998.0	OK	
+25-S-527	B	2025-12-04			B.D.E.1	住院		Q172Q	172	Q	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-527	B	2025-12-04			B.D.E.1	住院		L173L	173	L	Suptavumab	R075	L172Q+S173L	research_antibody_validated				
+25-S-527	B	2025-12-04			B.D.E.1	住院		M206M	206	M	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-527	B	2025-12-04			B.D.E.1	住院		R209R	209	R	Nirsevimab	R011;R013;R015;R023;R026;R028	N201T+I206M+Q209R;K68Q+I206M+Q209R;N201S+I206M+Q209R;I64T+K68E+I206M+Q209R;I206M+Q209R;S211N+I206M+Q209R	retains_susceptibility;validated_RAM				
+25-S-527	B	2025-12-04			B.D.E.1	住院		S211N	211	N	Nirsevimab	R007;R027;R028	K65Q+S211N;S211N;S211N+I206M+Q209R	retains_susceptibility;validated_RAM	0.999550998210907	2229.0	OK	

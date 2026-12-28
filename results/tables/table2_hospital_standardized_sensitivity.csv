@@ -1,0 +1,5 @@
+wave,age_setting_std_pct,age_setting_hospital_std_pct,hospital_std_week_boot95_lo,hospital_std_week_boot95_hi,nonempty_strata
+Wave 1,6.68,6.61,5.26,7.94,15/19
+Wave 2,6.27,6.44,4.59,8.29,16/19
+Wave 3,3.72,3.68,2.31,5.3,16/19
+Wave 4,9.55,9.59,7.4,11.71,16/19

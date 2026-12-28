@@ -1,0 +1,22 @@
+taxon,sample_id,subtype,sampling_date,wave,clade,candidate_clade,rsv_ct,qc_notes
+23-2-486_A,23-2-486,RSV-A,2023-05-18,Wave 1,A.D.3,,22.0,
+23-AS-280_A,23-AS-280,RSV-A,2023-07-11,Wave 1,A.D.3,,23.0,
+23-2-724_A,23-2-724,RSV-A,2023-07-24,Wave 1,A.D.3,,16.0,
+23-2-749_A,23-2-749,RSV-A,2023-07-31,Wave 1,A.D.3,,19.0,
+23-S-428_A,23-S-428,RSV-A,2023-08-29,Wave 1,A.D.3,,24.0,
+23-S-546_A,23-S-546,RSV-A,2023-11-14,Wave 1,A.D.3,A-C1,22.0,
+24-S-38_A,24-S-38,RSV-A,2024-01-24,Wave 2,A.D.3,,24.0,
+23-2-823_A,23-2-823,RSV-A,2023-08-23,Wave 1,A.D.3,,Not recorded,Date corrected to 2023-08-23 (resolved 2024 year typo); Qualitative RSV-positive specimen without recorded numeric Ct
+25-2-117_A,25-2-117,RSV-A,2025-01-26,Wave 3,A.D.5.2,A-C3,24.0,
+25-S-97_A,25-S-97,RSV-A,2025-02-26,Wave 3,A.D.5.2,A-C3,31.0,Dual RSV-A/RSV-B complete genome co-detection
+25-2-984_A,25-2-984,RSV-A,2025-09-16,Wave 4,A.D.1.4,,24.0,
+25-S-409_A,25-S-409,RSV-A,2025-09-17,Wave 4,A.D.1.4,,30.0,
+25-2-1020_A,25-2-1020,RSV-A,2025-09-23,Wave 4,A.D.1.4,,25.0,
+25-1-1063_A,25-1-1063,RSV-A,2025-09-24,Wave 4,A.D.5.2,A-C3,Not recorded,Qualitative RSV-positive specimen without recorded numeric Ct
+25-2-1090_A,25-2-1090,RSV-A,2025-10-14,Wave 4,A.D.1.4,,24.0,
+24-S-31_B,24-S-31,RSV-B,2024-01-15,Wave 2,B.D.E.1,,28.0,
+24-2-161_B,24-2-161,RSV-B,2024-02-15,Wave 2,B.D.E.1,,32.0,Ct corrected from 34 to 32.0 (OCR misread of handwritten 32)
+25-1-62_B,25-1-62,RSV-B,2025-01-12,Wave 3,B.D.E.1,,22.0,
+25-1-225_B,25-1-225,RSV-B,2025-02-24,Wave 3,B.D.E.1,,32.0,Ct corrected from 34 to 32.0 (OCR misread of handwritten 32)
+25-2-873_B,25-2-873,RSV-B,2025-08-18,Wave 4,B.D.E.1,,32.0,Ct corrected from 34 to 32.0 (OCR misread of handwritten 32)
+25-S-527_B,25-S-527,RSV-B,2025-12-04,Wave 4,B.D.E.1,,Not recorded,Qualitative RSV-positive specimen without recorded numeric Ct

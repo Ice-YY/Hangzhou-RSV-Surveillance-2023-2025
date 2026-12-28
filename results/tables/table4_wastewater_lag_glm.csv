@@ -1,0 +1,19 @@
+threshold,lag_weeks,lag_interpretation,n_paired_weeks,aOR,CI95_lo,CI95_hi,raw_p,BH_p
+10x_NTC_RPM,-4,Clinical leads WW by 4w,151,1.715,1.236,2.379,0.00124,0.00279
+10x_NTC_RPM,-3,Clinical leads WW by 3w,152,1.97,1.373,2.827,0.00023,0.00069
+10x_NTC_RPM,-2,Clinical leads WW by 2w,153,1.397,0.931,2.095,0.10593,0.10593
+10x_NTC_RPM,-1,Clinical leads WW by 1w,153,2.304,1.527,3.478,7e-05,0.00031
+10x_NTC_RPM,0,Same week,153,1.629,1.126,2.355,0.00955,0.01228
+10x_NTC_RPM,1,WW leads clinical by 1w,152,2.386,1.618,3.518,1e-05,9e-05
+10x_NTC_RPM,2,WW leads clinical by 2w,151,1.846,1.225,2.782,0.00337,0.00607
+10x_NTC_RPM,3,WW leads clinical by 3w,150,1.689,1.106,2.58,0.01533,0.01725
+10x_NTC_RPM,4,WW leads clinical by 4w,149,1.697,1.172,2.457,0.00512,0.00768
+100x_NTC_RPM,-4,Clinical leads WW by 4w,151,1.565,1.162,2.108,0.00321,0.00482
+100x_NTC_RPM,-3,Clinical leads WW by 3w,152,1.696,1.22,2.358,0.00166,0.00383
+100x_NTC_RPM,-2,Clinical leads WW by 2w,153,1.389,0.936,2.061,0.10298,0.10298
+100x_NTC_RPM,-1,Clinical leads WW by 1w,153,2.211,1.54,3.174,2e-05,0.00018
+100x_NTC_RPM,0,Same week,153,1.745,1.223,2.489,0.00213,0.00383
+100x_NTC_RPM,1,WW leads clinical by 1w,152,2.0,1.319,3.032,0.0011,0.00383
+100x_NTC_RPM,2,WW leads clinical by 2w,151,1.95,1.279,2.972,0.00191,0.00383
+100x_NTC_RPM,3,WW leads clinical by 3w,150,1.478,0.941,2.321,0.09008,0.10134
+100x_NTC_RPM,4,WW leads clinical by 4w,149,1.525,0.99,2.351,0.05574,0.07167

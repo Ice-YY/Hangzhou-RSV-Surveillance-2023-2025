@@ -1,0 +1,10 @@
+model,horizon_weeks,target_iso_week,target_week_start,assumed_tested_N,predicted_positivity_pct,predicted_cases,lo95,hi95,selected_alpha
+Penalized_Poisson_DLNM_full,1,2026-W01,2025-12-29,79.5,3.49,2.78,0.0,6.27,0.003
+Penalized_Poisson_DLNM_full,2,2026-W02,2026-01-05,79.5,3.99,3.17,0.0,7.37,0.03
+Penalized_Poisson_DLNM_full,4,2026-W04,2026-01-19,79.5,4.4,3.5,0.0,8.31,0.03
+Rt_ClinicalOnly_Median,1,2026-W01,2025-12-29,79.5,2.04,1.62,0.0,8.0,
+Rt_ClinicalOnly_Median,2,2026-W02,2026-01-05,79.5,1.9,1.51,0.0,8.0,
+Rt_ClinicalOnly_Median,4,2026-W04,2026-01-19,79.5,1.8,1.43,0.0,11.0,
+Rt_Dual_RPM_Median,1,2026-W01,2025-12-29,79.5,2.78,2.21,0.0,10.0,
+Rt_Dual_RPM_Median,2,2026-W02,2026-01-05,79.5,2.56,2.04,0.0,11.0,
+Rt_Dual_RPM_Median,4,2026-W04,2026-01-19,79.5,2.4,1.91,0.0,14.0,

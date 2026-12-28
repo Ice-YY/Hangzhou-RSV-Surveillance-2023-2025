@@ -1,0 +1,372 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+DATASET_LABEL	Age group (unified 6 groups)
+COLOR	#333333
+COLOR_BRANCHES	0
+SHOW_INTERNAL	0
+SHOW_STRIP_LABELS	0
+STRIP_WIDTH	35
+MARGIN	2
+BORDER_WIDTH	0
+LEGEND_TITLE	Age group (years)
+LEGEND_POSITION_X	-1
+LEGEND_POSITION_Y	-1
+LEGEND_HORIZONTAL	0
+LEGEND_SHAPES	1	1	1	1	1	1	1
+LEGEND_COLORS	#F0F9E8	#BAE4BC	#7BCCC4	#43A2CA	#0868AC	#54278F	#F0F0F0
+LEGEND_LABELS	0-1 years	2-5 years	6-17 years	18-59 years	60-74 years	>=75 years	Reference/Outgroup
+DATA
+23-1-409_A	#7BCCC4	6-17 years
+23-1-801_A	#54278F	>=75 years
+23-1-962_A	#0868AC	60-74 years
+23-1-984_A	#0868AC	60-74 years
+23-2-1007_A	#BAE4BC	2-5 years
+23-2-369_A	#BAE4BC	2-5 years
+23-2-375_A	#BAE4BC	2-5 years
+23-2-376_A	#BAE4BC	2-5 years
+23-2-418_A	#F0F9E8	0-1 years
+23-2-420_A	#F0F9E8	0-1 years
+23-2-423_A	#BAE4BC	2-5 years
+23-2-424_A	#F0F9E8	0-1 years
+23-2-486_A	#7BCCC4	6-17 years
+23-2-55_A	#BAE4BC	2-5 years
+23-2-570_A	#BAE4BC	2-5 years
+23-2-620_A	#7BCCC4	6-17 years
+23-2-644_A	#BAE4BC	2-5 years
+23-2-656_A	#BAE4BC	2-5 years
+23-2-668_A	#BAE4BC	2-5 years
+23-2-687_A	#F0F9E8	0-1 years
+23-2-691_A	#BAE4BC	2-5 years
+23-2-718_A	#BAE4BC	2-5 years
+23-2-720_A	#F0F9E8	0-1 years
+23-2-724_A	#BAE4BC	2-5 years
+23-2-727_A	#F0F9E8	0-1 years
+23-2-749_A	#BAE4BC	2-5 years
+23-2-771_A	#F0F9E8	0-1 years
+23-2-773_A	#BAE4BC	2-5 years
+23-2-774_A	#BAE4BC	2-5 years
+23-2-776_A	#F0F9E8	0-1 years
+23-2-778_A	#BAE4BC	2-5 years
+23-2-783_A	#BAE4BC	2-5 years
+23-2-784_A	#BAE4BC	2-5 years
+23-2-798_A	#BAE4BC	2-5 years
+23-2-810_A	#BAE4BC	2-5 years
+23-2-815_A	#F0F9E8	0-1 years
+23-2-823_A	#7BCCC4	6-17 years
+23-2-825_A	#7BCCC4	6-17 years
+23-2-836_A	#7BCCC4	6-17 years
+23-2-888_A	#BAE4BC	2-5 years
+23-2-905_A	#BAE4BC	2-5 years
+23-2-925_A	#BAE4BC	2-5 years
+23-AS-280_A	#54278F	>=75 years
+23-AS-342_A	#54278F	>=75 years
+23-AS-417_A	#0868AC	60-74 years
+23-S-132_A	#BAE4BC	2-5 years
+23-S-184_A	#BAE4BC	2-5 years
+23-S-205_A	#F0F9E8	0-1 years
+23-S-263_A	#BAE4BC	2-5 years
+23-S-402_A	#BAE4BC	2-5 years
+23-S-421_A	#F0F9E8	0-1 years
+23-S-428_A	#BAE4BC	2-5 years
+23-S-431_A	#BAE4BC	2-5 years
+23-S-449_A	#BAE4BC	2-5 years
+23-S-546_A	#F0F9E8	0-1 years
+24-2-1207_A	#BAE4BC	2-5 years
+24-2-1279_A	#BAE4BC	2-5 years
+24-2-291_A	#7BCCC4	6-17 years
+24-AS-111_A	#0868AC	60-74 years
+24-S-147_A	#F0F9E8	0-1 years
+24-S-38_A	#BAE4BC	2-5 years
+25-1-1063_A	#43A2CA	18-59 years
+25-1-1239_A	#7BCCC4	6-17 years
+25-1-1295_A	#43A2CA	18-59 years
+25-2-1001_A	#BAE4BC	2-5 years
+25-2-1002_A	#BAE4BC	2-5 years
+25-2-1007_A	#BAE4BC	2-5 years
+25-2-1011_A	#BAE4BC	2-5 years
+25-2-1019_A	#BAE4BC	2-5 years
+25-2-1020_A	#BAE4BC	2-5 years
+25-2-1021_A	#BAE4BC	2-5 years
+25-2-1024_A	#BAE4BC	2-5 years
+25-2-1027_A	#7BCCC4	6-17 years
+25-2-1043_A	#BAE4BC	2-5 years
+25-2-1056_A	#BAE4BC	2-5 years
+25-2-1060_A	#BAE4BC	2-5 years
+25-2-1062_A	#BAE4BC	2-5 years
+25-2-1063_A	#BAE4BC	2-5 years
+25-2-1067_A	#BAE4BC	2-5 years
+25-2-1090_A	#BAE4BC	2-5 years
+25-2-1097_A	#BAE4BC	2-5 years
+25-2-1100_A	#BAE4BC	2-5 years
+25-2-1103_A	#BAE4BC	2-5 years
+25-2-1111_A	#7BCCC4	6-17 years
+25-2-1131_A	#BAE4BC	2-5 years
+25-2-1135_A	#BAE4BC	2-5 years
+25-2-1160_A	#BAE4BC	2-5 years
+25-2-117_A	#BAE4BC	2-5 years
+25-2-1180_A	#BAE4BC	2-5 years
+25-2-1197_A	#BAE4BC	2-5 years
+25-2-1202_A	#BAE4BC	2-5 years
+25-2-1204_A	#BAE4BC	2-5 years
+25-2-1205_A	#BAE4BC	2-5 years
+25-2-1209_A	#BAE4BC	2-5 years
+25-2-1214_A	#7BCCC4	6-17 years
+25-2-1216_A	#BAE4BC	2-5 years
+25-2-242_A	#BAE4BC	2-5 years
+25-2-2_A	#7BCCC4	6-17 years
+25-2-308_A	#BAE4BC	2-5 years
+25-2-514_A	#BAE4BC	2-5 years
+25-2-612_A	#BAE4BC	2-5 years
+25-2-614_A	#BAE4BC	2-5 years
+25-2-660_A	#BAE4BC	2-5 years
+25-2-735_A	#BAE4BC	2-5 years
+25-2-794_A	#BAE4BC	2-5 years
+25-2-811_A	#BAE4BC	2-5 years
+25-2-822_A	#BAE4BC	2-5 years
+25-2-865_A	#BAE4BC	2-5 years
+25-2-970_A	#BAE4BC	2-5 years
+25-2-978_A	#7BCCC4	6-17 years
+25-2-984_A	#BAE4BC	2-5 years
+25-2-99_A	#7BCCC4	6-17 years
+25-AS-461_A	#7BCCC4	6-17 years
+25-AS-514_A	#0868AC	60-74 years
+25-S-107_A	#BAE4BC	2-5 years
+25-S-160_A	#BAE4BC	2-5 years
+25-S-193_A	#BAE4BC	2-5 years
+25-S-206_A	#BAE4BC	2-5 years
+25-S-271_A	#F0F9E8	0-1 years
+25-S-304_A	#BAE4BC	2-5 years
+25-S-306_A	#BAE4BC	2-5 years
+25-S-328_A	#BAE4BC	2-5 years
+25-S-329_A	#BAE4BC	2-5 years
+25-S-344_A	#BAE4BC	2-5 years
+25-S-352_A	#BAE4BC	2-5 years
+25-S-357_A	#F0F9E8	0-1 years
+25-S-404_A	#BAE4BC	2-5 years
+25-S-405_A	#BAE4BC	2-5 years
+25-S-406_A	#BAE4BC	2-5 years
+25-S-409_A	#BAE4BC	2-5 years
+25-S-413_A	#7BCCC4	6-17 years
+25-S-414_A	#BAE4BC	2-5 years
+25-S-427_A	#BAE4BC	2-5 years
+25-S-433_A	#BAE4BC	2-5 years
+25-S-439_A	#BAE4BC	2-5 years
+25-S-442_A	#BAE4BC	2-5 years
+25-S-443_A	#BAE4BC	2-5 years
+25-S-446_A	#BAE4BC	2-5 years
+25-S-454_A	#F0F9E8	0-1 years
+25-S-457_A	#F0F9E8	0-1 years
+25-S-460_A	#BAE4BC	2-5 years
+25-S-467_A	#F0F9E8	0-1 years
+25-S-472_A	#BAE4BC	2-5 years
+25-S-480_A	#F0F9E8	0-1 years
+25-S-486_A	#BAE4BC	2-5 years
+25-S-488_A	#F0F9E8	0-1 years
+25-S-490_A	#BAE4BC	2-5 years
+25-S-496_A	#BAE4BC	2-5 years
+25-S-508_A	#F0F9E8	0-1 years
+25-S-515_A	#F0F9E8	0-1 years
+25-S-516_A	#F0F9E8	0-1 years
+25-S-522_A	#BAE4BC	2-5 years
+25-S-525_A	#BAE4BC	2-5 years
+25-S-97_A	#F0F9E8	0-1 years
+A.1_MG642060_USA_1980	#F0F0F0	Reference/Outgroup
+A.1_MG642067_USA_1987	#F0F0F0	Reference/Outgroup
+A.1_MG642075_USA_1986	#F0F0F0	Reference/Outgroup
+A.1_OK649589_USA_1994	#F0F0F0	Reference/Outgroup
+A.1_OK649593_USA_1995	#F0F0F0	Reference/Outgroup
+A.2.1.1_KF973325_USA_2002	#F0F0F0	Reference/Outgroup
+A.2.1.1_KJ627716_USA_2003	#F0F0F0	Reference/Outgroup
+A.2.1.1_KJ627721_USA_2004	#F0F0F0	Reference/Outgroup
+A.2.1.1_OK649606_Brazil_2008	#F0F0F0	Reference/Outgroup
+A.2.1.1_OK649637_Brazil_2009	#F0F0F0	Reference/Outgroup
+A.2.1.1_OK649646_Brazil_2010	#F0F0F0	Reference/Outgroup
+A.2.1_KJ627657_USA_2003	#F0F0F0	Reference/Outgroup
+A.2.1_KJ627671_USA_2003	#F0F0F0	Reference/Outgroup
+A.2.1_KJ627673_USA_2001	#F0F0F0	Reference/Outgroup
+A.2.1_KJ627705_USA_2001	#F0F0F0	Reference/Outgroup
+A.2.1_KJ627710_USA_2001	#F0F0F0	Reference/Outgroup
+A.2.1_KJ627733_USA_2003	#F0F0F0	Reference/Outgroup
+A.2_MG642028_USA_1980	#F0F0F0	Reference/Outgroup
+A.2_MG642052_USA_1994	#F0F0F0	Reference/Outgroup
+A.2_MG642055_USA_1990	#F0F0F0	Reference/Outgroup
+A.2_MG642058_USA_1980	#F0F0F0	Reference/Outgroup
+A.2_MG642079_USA_1982	#F0F0F0	Reference/Outgroup
+A.3.1.1_KJ627738_USA_2013	#F0F0F0	Reference/Outgroup
+A.3.1.1_KY654506_Philippines_2012	#F0F0F0	Reference/Outgroup
+A.3.1.1_MF001043_USA_2015	#F0F0F0	Reference/Outgroup
+A.3.1.1_OK649647_Brazil_2010	#F0F0F0	Reference/Outgroup
+A.3.1.1_ON237251_Argentina_2015	#F0F0F0	Reference/Outgroup
+A.3.1.1_ON237255_Argentina_2015	#F0F0F0	Reference/Outgroup
+A.3.1_MF001041_USA_2015	#F0F0F0	Reference/Outgroup
+A.3.1_MH181883_Kenya_2012	#F0F0F0	Reference/Outgroup
+A.3.1_MK109777_Jordan_2011	#F0F0F0	Reference/Outgroup
+A.3.1_OK649604_Brazil_2008	#F0F0F0	Reference/Outgroup
+A.3.1_OK649633_Brazil_2008	#F0F0F0	Reference/Outgroup
+A.3.1_OK649645_Brazil_2010	#F0F0F0	Reference/Outgroup
+A.3_KJ627647_USA_2001	#F0F0F0	Reference/Outgroup
+A.3_MG642026_USA_1982	#F0F0F0	Reference/Outgroup
+A.3_MG642034_USA_1985	#F0F0F0	Reference/Outgroup
+A.3_MG642035_USA_1984	#F0F0F0	Reference/Outgroup
+A.3_MG642070_USA_1986	#F0F0F0	Reference/Outgroup
+A.3_OK649627_Brazil_2008	#F0F0F0	Reference/Outgroup
+A.D.1.10_OZ280232.1_Spain_2024	#F0F0F0	Reference/Outgroup
+A.D.1.10_OZ280498.1_Spain_2024	#F0F0F0	Reference/Outgroup
+A.D.1.10_PQ762941.1_France_2023	#F0F0F0	Reference/Outgroup
+A.D.1.11_OR162268.2_Kenya_2022	#F0F0F0	Reference/Outgroup
+A.D.1.11_OZ262247.1_Ireland_2024	#F0F0F0	Reference/Outgroup
+A.D.1.11_PQ349026.1_Scotland_2023	#F0F0F0	Reference/Outgroup
+A.D.1.1_OR287843.1_USA_2019	#F0F0F0	Reference/Outgroup
+A.D.1.1_PP495899.1_USA_2019	#F0F0F0	Reference/Outgroup
+A.D.1.1_PP495919.1_USA_2020	#F0F0F0	Reference/Outgroup
+A.D.1.2_OM857140_Australia_2021	#F0F0F0	Reference/Outgroup
+A.D.1.2_OM857152_Australia_2020	#F0F0F0	Reference/Outgroup
+A.D.1.2_OM857155_Australia_2020	#F0F0F0	Reference/Outgroup
+A.D.1.2_OM857177_Australia_2021	#F0F0F0	Reference/Outgroup
+A.D.1.2_OM857180_Australia_2020	#F0F0F0	Reference/Outgroup
+A.D.1.2_OM857200_Australia_2020	#F0F0F0	Reference/Outgroup
+A.D.1.3_OM857216_Australia_2020	#F0F0F0	Reference/Outgroup
+A.D.1.3_OM857267_Australia_2021	#F0F0F0	Reference/Outgroup
+A.D.1.3_OM857282_Australia_2020	#F0F0F0	Reference/Outgroup
+A.D.1.3_OM857283_Australia_2020	#F0F0F0	Reference/Outgroup
+A.D.1.3_OM857320_Australia_2020	#F0F0F0	Reference/Outgroup
+A.D.1.3_OM857360_Australia_2021	#F0F0F0	Reference/Outgroup
+A.D.1.4_OQ024155_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.1.4_OR143137_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.1.4_OY757595_Australia_2022	#F0F0F0	Reference/Outgroup
+A.D.1.4_PP352344_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.1.4_PP681283_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.1.4_PP770472_USA_2024	#F0F0F0	Reference/Outgroup
+A.D.1.5_OQ171906.1_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.1.5_OR143171.1_USA_2023	#F0F0F0	Reference/Outgroup
+A.D.1.5_OR883018.1_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.1.5_PP352349.1_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.1.6_PP135017.1_USA_2023	#F0F0F0	Reference/Outgroup
+A.D.1.6_PP352345.1_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.1.7_OQ171911.1_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.1.7_OR872616.1_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.1.8_OR287988.1_USA_2021	#F0F0F0	Reference/Outgroup
+A.D.1.8_PP352324.1_USA_2021	#F0F0F0	Reference/Outgroup
+A.D.1.8_PP973760.1_USA_2024	#F0F0F0	Reference/Outgroup
+A.D.1.9_OR162252.2_Kenya_2022	#F0F0F0	Reference/Outgroup
+A.D.1.9_OZ277680.1_Switzerland_2024	#F0F0F0	Reference/Outgroup
+A.D.1.9_PV535391.1_USA_2025	#F0F0F0	Reference/Outgroup
+A.D.1_KY967363.2_USA_2015	#F0F0F0	Reference/Outgroup
+A.D.1_MZ221198_China_2018	#F0F0F0	Reference/Outgroup
+A.D.1_MZ516008.1_United-Kingdom_2018	#F0F0F0	Reference/Outgroup
+A.D.1_MZ516058_Netherlands_2017	#F0F0F0	Reference/Outgroup
+A.D.1_MZ516073_United-Kingdom_2019	#F0F0F0	Reference/Outgroup
+A.D.1_ON237343.1_Argentina_2017	#F0F0F0	Reference/Outgroup
+A.D.1_ON237349.1_Argentina_2017	#F0F0F0	Reference/Outgroup
+A.D.2.1_MZ515701_Netherlands_2019	#F0F0F0	Reference/Outgroup
+A.D.2.1_MZ515859_Netherlands_2019	#F0F0F0	Reference/Outgroup
+A.D.2.1_MZ515877_Netherlands_2019	#F0F0F0	Reference/Outgroup
+A.D.2.1_MZ516038_Netherlands_2019	#F0F0F0	Reference/Outgroup
+A.D.2.2.1_LR699737_United-Kingdom_2017	#F0F0F0	Reference/Outgroup
+A.D.2.2.1_MZ515575_United-Kingdom_2018	#F0F0F0	Reference/Outgroup
+A.D.2.2.1_MZ515609_Spain_2019	#F0F0F0	Reference/Outgroup
+A.D.2.2.1_MZ515850_United-Kingdom_2018	#F0F0F0	Reference/Outgroup
+A.D.2.2.1_MZ515851_Spain_2018	#F0F0F0	Reference/Outgroup
+A.D.2.2.1_MZ515956_Spain_2019	#F0F0F0	Reference/Outgroup
+A.D.2.2.1_MZ516026_Netherlands_2019	#F0F0F0	Reference/Outgroup
+A.D.2.2.1_ON237289_Argentina_2016	#F0F0F0	Reference/Outgroup
+A.D.2.2_MK749893_Nicaragua_2016	#F0F0F0	Reference/Outgroup
+A.D.2.2_MN630100_USA_2016	#F0F0F0	Reference/Outgroup
+A.D.2.2_MZ515939_Netherlands_2017	#F0F0F0	Reference/Outgroup
+A.D.2.2_ON237253_Argentina_2015	#F0F0F0	Reference/Outgroup
+A.D.2.2_ON237273_Argentina_2015	#F0F0F0	Reference/Outgroup
+A.D.2_MK749912_Nicaragua_2015	#F0F0F0	Reference/Outgroup
+A.D.2_MK749913_Nicaragua_2016	#F0F0F0	Reference/Outgroup
+A.D.2_MZ515901_Netherlands_2019	#F0F0F0	Reference/Outgroup
+A.D.2_ON237272_Argentina_2015	#F0F0F0	Reference/Outgroup
+A.D.3.10_OZ279503_Spain_2023	#F0F0F0	Reference/Outgroup
+A.D.3.10_OZ280214_Spain_2024	#F0F0F0	Reference/Outgroup
+A.D.3.10_PP781410_USA_2024	#F0F0F0	Reference/Outgroup
+A.D.3.11_OZ262277_Ireland_2025	#F0F0F0	Reference/Outgroup
+A.D.3.11_PV246650_USA_2025	#F0F0F0	Reference/Outgroup
+A.D.3.11_PV535382_USA_2025	#F0F0F0	Reference/Outgroup
+A.D.3.12_LC862018_Japan_2024	#F0F0F0	Reference/Outgroup
+A.D.3.12_OZ262330_Ireland_2024	#F0F0F0	Reference/Outgroup
+A.D.3.12_OZ279736_Spain_2025	#F0F0F0	Reference/Outgroup
+A.D.3.1_OR522470.1_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.3.1_OR795445.1_Germany_2021	#F0F0F0	Reference/Outgroup
+A.D.3.1_PP376548.1_South-Korea_2020	#F0F0F0	Reference/Outgroup
+A.D.3.2_OR143195.1_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.3.2_PP135024.1_USA_2023	#F0F0F0	Reference/Outgroup
+A.D.3.2_PP508181.1_Peru_2022-05-30	#F0F0F0	Reference/Outgroup
+A.D.3.3_PP530269.1_USA_2024	#F0F0F0	Reference/Outgroup
+A.D.3.3_PP748752.1_USA_2021	#F0F0F0	Reference/Outgroup
+A.D.3.4_OQ024115.1_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.3.4_OQ261753.1_Austria_2022	#F0F0F0	Reference/Outgroup
+A.D.3.4_OR143204.1_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.3.5_OR795475.1_Germany_2022	#F0F0F0	Reference/Outgroup
+A.D.3.5_PP709453.1_USA_2024	#F0F0F0	Reference/Outgroup
+A.D.3.5_PP781414.1_USA_2024	#F0F0F0	Reference/Outgroup
+A.D.3.6_PP237786.1_USA_2023	#F0F0F0	Reference/Outgroup
+A.D.3.6_PP401817.1_USA_2023	#F0F0F0	Reference/Outgroup
+A.D.3.6_PP504647.1_USA_2023	#F0F0F0	Reference/Outgroup
+A.D.3.7_LC862029.1_Japan_2024	#F0F0F0	Reference/Outgroup
+A.D.3.7_OZ279094.1_Spain_2025	#F0F0F0	Reference/Outgroup
+A.D.3.7_OZ279430.1_Spain_2024	#F0F0F0	Reference/Outgroup
+A.D.3.8_OZ279708.1_Spain_2024	#F0F0F0	Reference/Outgroup
+A.D.3.8_OZ280181.1_Spain_2025	#F0F0F0	Reference/Outgroup
+A.D.3.8_PQ762826.1_France_2023	#F0F0F0	Reference/Outgroup
+A.D.3.8_PQ762983.1_France_2024	#F0F0F0	Reference/Outgroup
+A.D.3.9_OZ280361.1_Spain_2023	#F0F0F0	Reference/Outgroup
+A.D.3.9_OZ280549.1_Spain_2024	#F0F0F0	Reference/Outgroup
+A.D.3.9_PQ788218.1_USA_2024	#F0F0F0	Reference/Outgroup
+A.D.3_MN306029_USA_2019	#F0F0F0	Reference/Outgroup
+A.D.3_MT422270_Russia_2019	#F0F0F0	Reference/Outgroup
+A.D.3_MZ515619_Spain_2019	#F0F0F0	Reference/Outgroup
+A.D.3_MZ515679_United-Kingdom_2020	#F0F0F0	Reference/Outgroup
+A.D.3_MZ515731_Netherlands_2018	#F0F0F0	Reference/Outgroup
+A.D.3_OK500256_France_2021	#F0F0F0	Reference/Outgroup
+A.D.4.1_EPI-ISL-11055718_South-Africa_2022	#F0F0F0	Reference/Outgroup
+A.D.4.1_EPI-ISL-12529643_South-Africa_2021	#F0F0F0	Reference/Outgroup
+A.D.4.1_MZ515682_United-Kingdom_2019	#F0F0F0	Reference/Outgroup
+A.D.4_MH181991_Kenya_2013	#F0F0F0	Reference/Outgroup
+A.D.4_MH182010_Kenya_2014	#F0F0F0	Reference/Outgroup
+A.D.4_MH182018_Kenya_2014	#F0F0F0	Reference/Outgroup
+A.D.4_MH182019_Kenya_2014	#F0F0F0	Reference/Outgroup
+A.D.4_MH182036_Kenya_2015	#F0F0F0	Reference/Outgroup
+A.D.4_MH182049_Kenya_2015	#F0F0F0	Reference/Outgroup
+A.D.5.1_MZ515567.1_United-Kingdom_2019	#F0F0F0	Reference/Outgroup
+A.D.5.1_MZ515749_United-Kingdom_2019	#F0F0F0	Reference/Outgroup
+A.D.5.1_MZ516012.1_United-Kingdom_2019	#F0F0F0	Reference/Outgroup
+A.D.5.2_OK500258_France_2021	#F0F0F0	Reference/Outgroup
+A.D.5.2_OP890318_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.5.2_OP890321_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.5.2_OQ171903_USA_2022	#F0F0F0	Reference/Outgroup
+A.D.5.3_OP320399.1_Philippines_2020	#F0F0F0	Reference/Outgroup
+A.D.5.3_OR601480.1_USA_2023	#F0F0F0	Reference/Outgroup
+A.D.5.3_PP495913.1_USA_2020	#F0F0F0	Reference/Outgroup
+A.D.5.4_PP135013.1_USA_2023	#F0F0F0	Reference/Outgroup
+A.D.5.4_PP237781.1_USA_2023	#F0F0F0	Reference/Outgroup
+A.D.5_MZ515782_United-Kingdom_2018	#F0F0F0	Reference/Outgroup
+A.D.5_MZ515884_Netherlands_2019	#F0F0F0	Reference/Outgroup
+A.D.5_ON237271_Argentina_2015	#F0F0F0	Reference/Outgroup
+A.D.5_ON237320_Argentina_2017	#F0F0F0	Reference/Outgroup
+A.D.5_OP320383_Philippines_2019	#F0F0F0	Reference/Outgroup
+A.D.5_OP320385_Philippines_2019	#F0F0F0	Reference/Outgroup
+A.D_KY654513_Philippines_2013	#F0F0F0	Reference/Outgroup
+A.D_KY654515_Philippines_2012	#F0F0F0	Reference/Outgroup
+A.D_KY982516_USA_2013	#F0F0F0	Reference/Outgroup
+A.D_MF614946_China_2012	#F0F0F0	Reference/Outgroup
+A.D_MH181948_Kenya_2012	#F0F0F0	Reference/Outgroup
+A.D_MH447956_Thailand_2014	#F0F0F0	Reference/Outgroup
+A.D_MH447957_Thailand_2016	#F0F0F0	Reference/Outgroup
+A.D_MN630090_USA_2016	#F0F0F0	Reference/Outgroup
+A.D_MN630106_USA_2016	#F0F0F0	Reference/Outgroup
+A.D_MW020598_Australia_2017	#F0F0F0	Reference/Outgroup
+A.D_MZ221197_China_2018	#F0F0F0	Reference/Outgroup
+A.D_MZ221199_China_2018	#F0F0F0	Reference/Outgroup
+A.D_MZ515600_United-Kingdom_2018	#F0F0F0	Reference/Outgroup
+A.D_MZ515802_United-Kingdom_2019	#F0F0F0	Reference/Outgroup
+A.D_MZ515913_Netherlands_2019	#F0F0F0	Reference/Outgroup
+A.D_MZ516057_Netherlands_2019	#F0F0F0	Reference/Outgroup
+A.D_MZ516076_United-Kingdom_2018	#F0F0F0	Reference/Outgroup
+A.D_ON237225_Argentina_2014	#F0F0F0	Reference/Outgroup
+A.D_ON237254_Argentina_2015	#F0F0F0	Reference/Outgroup
+A.D_ON237276_Argentina_2016	#F0F0F0	Reference/Outgroup
+A.D_ON237298_Argentina_2017	#F0F0F0	Reference/Outgroup
+AY353550	#F0F0F0	Reference/Outgroup

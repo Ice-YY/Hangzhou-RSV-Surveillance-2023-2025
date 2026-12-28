@@ -1,0 +1,4 @@
+year,calendar_year_tested,calendar_year_rsv_pos,calendar_year_positivity_pct,iso_week_year_tested,iso_week_year_rsv_pos,iso_week_year_positivity_pct,delta_calendar_minus_iso_tested,delta_calendar_minus_iso_pos
+2023,3882,144,3.71,3882,144,3.71,0,0
+2024,3971,119,3.0,3935,114,2.9,36,5
+2025,3932,231,5.87,3968,236,5.95,-36,-5

@@ -1,0 +1,598 @@
+IQ-TREE version 3.1.2 for Linux x86 64-bit built May 17 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    cdcserver (AVX2, FMA3, 94 GB RAM)
+Command: iqtree3 -s A_set.fasta -B 10000 -alrt 1000 --safe -o AY353550 --threads 8
+Seed:    106054 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Dec  7 14:24:04 2026
+Kernel:  Safe AVX+FMA - 8 threads (36 CPU cores detected)
+
+Reading alignment file A_set.fasta ... Fasta format detected
+Reading fasta file: done in 0.0977659 secs using 83.85% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.0579429 secs using 707.9% CPU
+Alignment has 354 sequences with 15386 columns, 5820 distinct patterns
+3913 parsimony-informative, 2067 singleton sites, 9406 constant sites
+                                            Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00448322 secs using 751.6% CPU
+   1  23-2-55_A                                     2.16%    passed     99.75%
+   2  23-S-132_A                                    2.42%    passed     99.91%
+   3  23-1-409_A                                    2.01%    passed     99.36%
+   4  23-2-369_A                                    2.00%    passed     99.56%
+   5  23-2-375_A                                    1.99%    passed     99.31%
+   6  23-2-376_A                                    2.04%    passed     99.87%
+   7  23-S-184_A                                    2.29%    passed     99.97%
+   8  23-2-418_A                                    1.99%    passed     99.90%
+   9  23-2-420_A                                    1.99%    passed     97.48%
+  10  23-2-423_A                                    2.00%    passed     95.79%
+  11  23-2-424_A                                    2.00%    passed     99.84%
+  12  23-S-205_A                                    2.42%    passed     99.36%
+  13  23-2-486_A                                    5.80%    passed     97.77%
+  14  23-S-263_A                                    2.37%    passed     99.99%
+  15  23-2-570_A                                    2.00%    passed     99.90%
+  16  23-2-620_A                                    2.01%    passed     99.31%
+  17  23-2-644_A                                    2.00%    passed     99.93%
+  18  23-2-656_A                                    2.00%    passed     99.36%
+  19  23-2-668_A                                    2.00%    passed     99.97%
+  20  23-AS-280_A                                   5.82%    passed     96.86%
+  21  23-2-687_A                                    2.00%    passed     99.99%
+  22  23-2-691_A                                    2.16%    passed     98.96%
+  23  23-1-801_A                                    2.00%    passed     93.71%
+  24  23-2-718_A                                    2.00%    passed     98.37%
+  25  23-2-720_A                                    1.99%    passed     99.78%
+  26  23-2-724_A                                    4.11%    passed     99.40%
+  27  23-2-727_A                                    1.98%    passed     98.43%
+  28  23-2-749_A                                    5.71%    passed     95.86%
+  29  23-2-771_A                                    1.97%    passed     99.88%
+  30  23-2-773_A                                    1.99%    passed     99.97%
+  31  23-2-774_A                                    1.99%    passed     99.90%
+  32  23-2-776_A                                    2.00%    passed     99.67%
+  33  23-2-778_A                                    2.01%    passed     99.65%
+  34  23-2-783_A                                    1.99%    passed     99.97%
+  35  23-2-784_A                                    1.99%    passed     99.81%
+  36  23-2-798_A                                    2.05%    passed     99.99%
+  37  23-2-810_A                                    1.99%    passed     99.85%
+  38  23-2-815_A                                    2.01%    passed     99.73%
+  39  23-AS-342_A                                   2.16%    passed     99.87%
+  40  23-S-402_A                                    2.44%    passed     99.68%
+  41  23-1-962_A                                    2.06%    passed     99.92%
+  42  23-S-421_A                                    2.43%    passed     99.75%
+  43  23-S-428_A                                    5.08%    passed     30.77%
+  44  23-S-431_A                                    2.43%    passed     99.67%
+  45  23-1-984_A                                    2.05%    passed     99.79%
+  46  23-2-888_A                                    2.00%    passed     99.92%
+  47  23-S-449_A                                    2.43%    passed     99.99%
+  48  23-2-905_A                                    1.99%    passed     99.89%
+  49  23-2-925_A                                    2.00%    passed     99.40%
+  50  23-AS-417_A                                   2.03%    passed     99.58%
+  51  23-2-1007_A                                   2.00%    passed     99.97%
+  52  23-S-546_A                                    5.80%    passed     95.61%
+  53  24-S-38_A                                     5.04%    passed     99.15%
+  54  24-AS-111_A                                   2.16%    passed     98.80%
+  55  24-2-291_A                                    2.00%    passed     99.81%
+  56  24-S-147_A                                    2.22%    passed     99.63%
+  57  23-2-823_A                                    2.23%    passed     99.40%
+  58  23-2-825_A                                    2.00%    passed     99.67%
+  59  23-2-836_A                                    2.10%    passed     99.78%
+  60  24-2-1207_A                                   2.01%    passed     99.89%
+  61  24-2-1279_A                                   2.01%    passed     99.23%
+  62  25-2-2_A                                      2.02%    passed     98.99%
+  63  25-2-99_A                                     2.00%    passed     99.49%
+  64  25-2-117_A                                    5.84%    passed     79.43%
+  65  25-S-97_A                                     2.70%    passed     99.75%
+  66  25-2-242_A                                    1.98%    passed     99.60%
+  67  25-S-107_A                                    1.99%    passed     98.23%
+  68  25-2-308_A                                    2.01%    passed     99.67%
+  69  25-S-160_A                                    2.18%    passed     99.69%
+  70  25-S-193_A                                    2.16%    passed     99.44%
+  71  25-S-206_A                                    2.00%    passed     99.45%
+  72  25-2-514_A                                    2.01%    passed     99.89%
+  73  25-2-612_A                                    2.01%    passed     99.87%
+  74  25-2-614_A                                    2.01%    passed     99.87%
+  75  25-S-271_A                                    2.01%    passed     99.97%
+  76  25-2-660_A                                    2.00%    passed     90.60%
+  77  25-S-304_A                                    2.00%    passed     99.89%
+  78  25-S-306_A                                    2.16%    passed     99.69%
+  79  25-2-735_A                                    2.00%    passed     99.40%
+  80  25-S-328_A                                    2.17%    passed     99.67%
+  81  25-S-329_A                                    2.17%    passed     99.77%
+  82  25-2-811_A                                    2.01%    passed     99.75%
+  83  25-2-794_A                                    2.01%    passed     99.35%
+  84  25-S-344_A                                    2.16%    passed     99.56%
+  85  25-2-822_A                                    2.00%    passed     99.90%
+  86  25-S-352_A                                    2.00%    passed     99.31%
+  87  25-S-357_A                                    2.18%    passed     99.91%
+  88  25-2-865_A                                    2.01%    passed     99.41%
+  89  25-2-970_A                                    2.01%    passed     98.97%
+  90  25-2-978_A                                    1.99%    passed     99.87%
+  91  25-S-404_A                                    2.18%    passed     99.83%
+  92  25-2-984_A                                    4.02%    passed     94.06%
+  93  25-S-405_A                                    2.01%    passed     99.58%
+  94  25-S-406_A                                    2.01%    passed     99.98%
+  95  25-S-409_A                                    2.02%    passed     98.85%
+  96  25-S-413_A                                    2.44%    passed     99.98%
+  97  25-S-414_A                                    2.17%    passed     99.42%
+  98  25-2-1001_A                                   2.01%    passed     99.75%
+  99  25-2-1002_A                                   2.01%    passed     99.99%
+ 100  25-2-1007_A                                   2.01%    passed     99.75%
+ 101  25-2-1011_A                                   2.00%    passed     99.60%
+ 102  25-2-1019_A                                   2.00%    passed     99.83%
+ 103  25-2-1020_A                                   5.15%    passed     92.97%
+ 104  25-2-1021_A                                   2.00%    passed     99.87%
+ 105  25-2-1024_A                                   1.99%    passed     99.96%
+ 106  25-1-1063_A                                   5.84%    passed     78.09%
+ 107  25-2-1027_A                                   2.01%    passed     97.86%
+ 108  25-AS-461_A                                   2.01%    passed     99.66%
+ 109  25-S-427_A                                    2.01%    passed     99.45%
+ 110  25-2-1043_A                                   2.00%    passed     99.72%
+ 111  25-S-433_A                                    2.01%    passed     99.72%
+ 112  25-2-1056_A                                   2.01%    passed     99.09%
+ 113  25-2-1060_A                                   2.01%    passed     99.47%
+ 114  25-2-1062_A                                   1.99%    passed     97.53%
+ 115  25-2-1063_A                                   2.01%    passed     99.63%
+ 116  25-2-1067_A                                   2.01%    passed     99.76%
+ 117  25-S-439_A                                    1.99%    passed     99.76%
+ 118  25-S-442_A                                    2.18%    passed     99.87%
+ 119  25-S-443_A                                    2.00%    passed     99.52%
+ 120  25-S-446_A                                    2.16%    passed     99.17%
+ 121  25-S-454_A                                    2.03%    passed    100.00%
+ 122  25-2-1090_A                                   4.09%    passed     95.31%
+ 123  25-2-1097_A                                   2.02%    passed     99.56%
+ 124  25-2-1100_A                                   2.03%    passed     99.73%
+ 125  25-2-1103_A                                   2.00%    passed     99.28%
+ 126  25-2-1111_A                                   2.28%    passed     99.78%
+ 127  25-S-457_A                                    2.00%    passed     99.98%
+ 128  25-S-460_A                                    2.01%    passed     99.82%
+ 129  25-2-1131_A                                   2.01%    passed     99.63%
+ 130  25-S-467_A                                    2.03%    passed     99.92%
+ 131  25-S-472_A                                    2.18%    passed     98.90%
+ 132  25-2-1135_A                                   2.00%    passed     99.86%
+ 133  25-2-1160_A                                   2.01%    passed     99.91%
+ 134  25-AS-514_A                                   2.17%    passed    100.00%
+ 135  25-S-480_A                                    2.16%    passed     98.94%
+ 136  25-2-1180_A                                   2.01%    passed     99.80%
+ 137  25-S-486_A                                    2.18%    passed     99.18%
+ 138  25-S-488_A                                    2.01%    passed     99.58%
+ 139  25-S-490_A                                    2.18%    passed     99.86%
+ 140  25-1-1239_A                                   2.03%    passed     99.97%
+ 141  25-2-1197_A                                   2.01%    passed     99.92%
+ 142  25-2-1202_A                                   2.28%    passed     98.39%
+ 143  25-2-1204_A                                   2.16%    passed     99.98%
+ 144  25-2-1205_A                                   2.14%    passed     99.99%
+ 145  25-2-1209_A                                   2.00%    passed     99.09%
+ 146  25-2-1214_A                                   2.03%    passed     99.98%
+ 147  25-2-1216_A                                   2.01%    passed     99.95%
+ 148  25-S-496_A                                    2.45%    passed     99.58%
+ 149  25-S-508_A                                    2.00%    passed     99.43%
+ 150  25-S-515_A                                    2.01%    passed     99.84%
+ 151  25-1-1295_A                                   2.18%    passed     99.92%
+ 152  25-S-516_A                                    2.01%    passed     99.70%
+ 153  25-S-522_A                                    2.45%    passed     98.01%
+ 154  25-S-525_A                                    2.16%    passed     99.43%
+ 155  A.1_MG642060_USA_1980                         3.25%    passed     98.45%
+ 156  A.1_MG642067_USA_1987                         3.27%    passed     92.84%
+ 157  A.1_MG642075_USA_1986                         3.26%    passed     94.64%
+ 158  A.1_OK649589_USA_1994                         3.27%    passed     93.94%
+ 159  A.1_OK649593_USA_1995                         3.27%    passed     93.04%
+ 160  A.2.1.1_KF973325_USA_2002                     3.24%    passed     93.48%
+ 161  A.2.1.1_KJ627716_USA_2003                     3.25%    passed     97.74%
+ 162  A.2.1.1_KJ627721_USA_2004                     3.24%    passed     96.00%
+ 163  A.2.1.1_OK649606_Brazil_2008                  3.25%    passed     99.41%
+ 164  A.2.1.1_OK649637_Brazil_2009                  3.25%    passed     98.53%
+ 165  A.2.1.1_OK649646_Brazil_2010                  3.25%    passed     96.62%
+ 166  A.2.1_KJ627657_USA_2003                       3.25%    passed     97.68%
+ 167  A.2.1_KJ627671_USA_2003                       3.25%    passed     98.53%
+ 168  A.2.1_KJ627673_USA_2001                       3.57%    passed     98.44%
+ 169  A.2.1_KJ627705_USA_2001                       3.24%    passed     95.32%
+ 170  A.2.1_KJ627710_USA_2001                       3.29%    passed     97.66%
+ 171  A.2.1_KJ627733_USA_2003                       3.25%    passed     98.27%
+ 172  A.2_MG642028_USA_1980                         3.24%    passed     96.43%
+ 173  A.2_MG642052_USA_1994                         3.24%    passed     97.58%
+ 174  A.2_MG642055_USA_1990                         3.24%    passed     96.97%
+ 175  A.2_MG642058_USA_1980                         3.24%    passed     96.25%
+ 176  A.2_MG642079_USA_1982                         3.24%    passed     99.64%
+ 177  A.3.1.1_KJ627738_USA_2013                     3.24%    passed     97.99%
+ 178  A.3.1.1_KY654506_Philippines_2012             3.24%    passed     98.73%
+ 179  A.3.1.1_MF001043_USA_2015                     3.24%    passed     97.93%
+ 180  A.3.1.1_OK649647_Brazil_2010                  3.24%    passed     97.92%
+ 181  A.3.1.1_ON237251_Argentina_2015               3.26%    passed     94.43%
+ 182  A.3.1.1_ON237255_Argentina_2015               3.26%    passed     93.05%
+ 183  A.3.1_MF001041_USA_2015                       3.24%    passed     96.25%
+ 184  A.3.1_MH181883_Kenya_2012                     3.37%    passed     99.91%
+ 185  A.3.1_MK109777_Jordan_2011                    3.24%    passed     99.99%
+ 186  A.3.1_OK649604_Brazil_2008                    3.24%    passed     97.67%
+ 187  A.3.1_OK649633_Brazil_2008                    3.25%    passed     93.94%
+ 188  A.3.1_OK649645_Brazil_2010                    3.24%    passed     99.88%
+ 189  A.3_KJ627647_USA_2001                         3.25%    passed     95.91%
+ 190  A.3_MG642026_USA_1982                         3.24%    passed     99.89%
+ 191  A.3_MG642034_USA_1985                         3.24%    passed     98.35%
+ 192  A.3_MG642035_USA_1984                         3.24%    passed     98.16%
+ 193  A.3_MG642070_USA_1986                         3.25%    passed     99.16%
+ 194  A.3_OK649627_Brazil_2008                      3.24%    passed     98.67%
+ 195  A.D.1.10_OZ280232.1_Spain_2024                5.56%    passed     98.70%
+ 196  A.D.1.10_OZ280498.1_Spain_2024                2.78%    passed     99.61%
+ 197  A.D.1.10_PQ762941.1_France_2023               2.83%    passed     98.14%
+ 198  A.D.1.11_OR162268.2_Kenya_2022                4.10%    passed     98.61%
+ 199  A.D.1.11_OZ262247.1_Ireland_2024              4.87%    passed     96.72%
+ 200  A.D.1.11_PQ349026.1_Scotland_2023             4.45%    passed     94.86%
+ 201  A.D.1.1_OR287843.1_USA_2019                   2.79%    passed     99.26%
+ 202  A.D.1.1_PP495899.1_USA_2019                   2.79%    passed     98.75%
+ 203  A.D.1.1_PP495919.1_USA_2020                   3.80%    passed     99.28%
+ 204  A.D.1.2_OM857140_Australia_2021               2.78%    passed     99.95%
+ 205  A.D.1.2_OM857152_Australia_2020               2.78%    passed     99.89%
+ 206  A.D.1.2_OM857155_Australia_2020               2.78%    passed     99.91%
+ 207  A.D.1.2_OM857177_Australia_2021               2.78%    passed     99.94%
+ 208  A.D.1.2_OM857180_Australia_2020               2.78%    passed     99.94%
+ 209  A.D.1.2_OM857200_Australia_2020               2.79%    passed     99.99%
+ 210  A.D.1.3_OM857216_Australia_2020               2.78%    passed     97.43%
+ 211  A.D.1.3_OM857267_Australia_2021               2.78%    passed     97.91%
+ 212  A.D.1.3_OM857282_Australia_2020               2.78%    passed     99.33%
+ 213  A.D.1.3_OM857283_Australia_2020               2.78%    passed     98.67%
+ 214  A.D.1.3_OM857320_Australia_2020               2.78%    passed     97.82%
+ 215  A.D.1.3_OM857360_Australia_2021               2.78%    passed     97.52%
+ 216  A.D.1.4_OQ024155_USA_2022                     2.78%    passed     99.55%
+ 217  A.D.1.4_OR143137_USA_2022                     2.78%    passed     99.41%
+ 218  A.D.1.4_OY757595_Australia_2022               2.79%    passed     98.33%
+ 219  A.D.1.4_PP352344_USA_2022                     2.77%    passed     98.88%
+ 220  A.D.1.4_PP681283_USA_2022                     2.78%    passed     99.33%
+ 221  A.D.1.4_PP770472_USA_2024                     2.79%    passed     98.82%
+ 222  A.D.1.5_OQ171906.1_USA_2022                   2.79%    passed     99.82%
+ 223  A.D.1.5_OR143171.1_USA_2023                   2.78%    passed     99.26%
+ 224  A.D.1.5_OR883018.1_USA_2022                  10.22%    passed     70.16%
+ 225  A.D.1.5_PP352349.1_USA_2022                   5.25%    passed     83.33%
+ 226  A.D.1.6_PP135017.1_USA_2023                   2.87%    passed     99.90%
+ 227  A.D.1.6_PP352345.1_USA_2022                   3.60%    passed     98.49%
+ 228  A.D.1.7_OQ171911.1_USA_2022                   2.78%    passed     96.19%
+ 229  A.D.1.7_OR872616.1_USA_2022                   9.97%    passed     64.26%
+ 230  A.D.1.8_OR287988.1_USA_2021                   2.78%    passed     99.89%
+ 231  A.D.1.8_PP352324.1_USA_2021                   2.77%    passed     99.95%
+ 232  A.D.1.8_PP973760.1_USA_2024                   4.14%    passed     97.51%
+ 233  A.D.1.9_OR162252.2_Kenya_2022                 4.09%    passed     88.30%
+ 234  A.D.1.9_OZ277680.1_Switzerland_2024           2.78%    passed     96.64%
+ 235  A.D.1.9_PV535391.1_USA_2025                   3.54%    passed     97.19%
+ 236  A.D.1_KY967363.2_USA_2015                     2.78%    passed     99.65%
+ 237  A.D.1_MZ221198_China_2018                     2.78%    passed     99.99%
+ 238  A.D.1_MZ516008.1_United-Kingdom_2018          2.78%    passed     98.73%
+ 239  A.D.1_MZ516058_Netherlands_2017               2.78%    passed    100.00%
+ 240  A.D.1_MZ516073_United-Kingdom_2019            2.78%    passed     99.97%
+ 241  A.D.1_ON237343.1_Argentina_2017               2.78%    passed     99.30%
+ 242  A.D.1_ON237349.1_Argentina_2017               2.78%    passed     98.62%
+ 243  A.D.2.1_MZ515701_Netherlands_2019             2.77%    passed     99.58%
+ 244  A.D.2.1_MZ515859_Netherlands_2019             2.77%    passed     99.59%
+ 245  A.D.2.1_MZ515877_Netherlands_2019             2.77%    passed     99.53%
+ 246  A.D.2.1_MZ516038_Netherlands_2019             2.77%    passed     99.59%
+ 247  A.D.2.2.1_LR699737_United-Kingdom_2017        2.77%    passed     99.87%
+ 248  A.D.2.2.1_MZ515575_United-Kingdom_2018        2.77%    passed     99.77%
+ 249  A.D.2.2.1_MZ515609_Spain_2019                 2.77%    passed     99.87%
+ 250  A.D.2.2.1_MZ515850_United-Kingdom_2018        2.77%    passed     99.67%
+ 251  A.D.2.2.1_MZ515851_Spain_2018                 2.77%    passed     99.89%
+ 252  A.D.2.2.1_MZ515956_Spain_2019                 2.77%    passed     99.87%
+ 253  A.D.2.2.1_MZ516026_Netherlands_2019           2.77%    passed     99.85%
+ 254  A.D.2.2.1_ON237289_Argentina_2016             2.77%    passed     99.98%
+ 255  A.D.2.2_MK749893_Nicaragua_2016               2.77%    passed     99.91%
+ 256  A.D.2.2_MN630100_USA_2016                     2.77%    passed     99.95%
+ 257  A.D.2.2_MZ515939_Netherlands_2017             2.78%    passed     99.90%
+ 258  A.D.2.2_ON237253_Argentina_2015               2.77%    passed     99.87%
+ 259  A.D.2.2_ON237273_Argentina_2015               2.78%    passed     99.82%
+ 260  A.D.2_MK749912_Nicaragua_2015                 2.77%    passed     99.97%
+ 261  A.D.2_MK749913_Nicaragua_2016                 2.77%    passed     99.99%
+ 262  A.D.2_MZ515901_Netherlands_2019               2.77%    passed     99.69%
+ 263  A.D.2_ON237272_Argentina_2015                 2.77%    passed     99.94%
+ 264  A.D.3.10_OZ279503_Spain_2023                  1.22%    passed     96.74%
+ 265  A.D.3.10_OZ280214_Spain_2024                  1.22%    passed     96.07%
+ 266  A.D.3.10_PP781410_USA_2024                    7.26%    passed     98.10%
+ 267  A.D.3.11_OZ262277_Ireland_2025                3.28%    passed     99.16%
+ 268  A.D.3.11_PV246650_USA_2025                    8.68%    passed     80.51%
+ 269  A.D.3.11_PV535382_USA_2025                    6.14%    passed     89.79%
+ 270  A.D.3.12_LC862018_Japan_2024                  1.05%    passed     82.47%
+ 271  A.D.3.12_OZ262330_Ireland_2024                2.21%    passed     95.58%
+ 272  A.D.3.12_OZ279736_Spain_2025                  1.22%    passed     95.22%
+ 273  A.D.3.1_OR522470.1_USA_2022                   4.37%    passed     92.18%
+ 274  A.D.3.1_OR795445.1_Germany_2021               2.78%    passed     97.95%
+ 275  A.D.3.1_PP376548.1_South-Korea_2020           2.78%    passed     99.26%
+ 276  A.D.3.2_OR143195.1_USA_2022                   2.78%    passed     99.61%
+ 277  A.D.3.2_PP135024.1_USA_2023                   9.37%    passed     69.43%
+ 278  A.D.3.2_PP508181.1_Peru_2022-05-30            7.35%    passed     76.67%
+ 279  A.D.3.3_PP530269.1_USA_2024                   2.78%    passed     98.63%
+ 280  A.D.3.3_PP748752.1_USA_2021                   4.11%    passed     99.35%
+ 281  A.D.3.4_OQ024115.1_USA_2022                   3.08%    passed     99.94%
+ 282  A.D.3.4_OQ261753.1_Austria_2022              13.54%    passed     98.82%
+ 283  A.D.3.4_OR143204.1_USA_2022                   2.77%    passed     99.77%
+ 284  A.D.3.5_OR795475.1_Germany_2022               2.77%    passed     99.46%
+ 285  A.D.3.5_PP709453.1_USA_2024                   3.00%    passed     97.96%
+ 286  A.D.3.5_PP781414.1_USA_2024                  15.03%    passed     63.98%
+ 287  A.D.3.6_PP237786.1_USA_2023                  10.36%    passed     92.98%
+ 288  A.D.3.6_PP401817.1_USA_2023                   9.09%    passed     97.36%
+ 289  A.D.3.6_PP504647.1_USA_2023                   9.09%    passed     97.80%
+ 290  A.D.3.7_LC862029.1_Japan_2024                 2.78%    passed     97.12%
+ 291  A.D.3.7_OZ279094.1_Spain_2025                 2.90%    passed     94.15%
+ 292  A.D.3.7_OZ279430.1_Spain_2024                 2.78%    passed     96.46%
+ 293  A.D.3.8_OZ279708.1_Spain_2024                 2.77%    passed     99.47%
+ 294  A.D.3.8_OZ280181.1_Spain_2025                 2.77%    passed     99.45%
+ 295  A.D.3.8_PQ762826.1_France_2023                3.41%    passed     98.21%
+ 296  A.D.3.8_PQ762983.1_France_2024                2.79%    passed     99.05%
+ 297  A.D.3.9_OZ280361.1_Spain_2023                 2.81%    passed     99.85%
+ 298  A.D.3.9_OZ280549.1_Spain_2024                 2.81%    passed     99.71%
+ 299  A.D.3.9_PQ788218.1_USA_2024                   6.79%    passed     98.56%
+ 300  A.D.3_MN306029_USA_2019                       2.77%    passed     99.99%
+ 301  A.D.3_MT422270_Russia_2019                    2.77%    passed     97.39%
+ 302  A.D.3_MZ515619_Spain_2019                     2.77%    passed     99.70%
+ 303  A.D.3_MZ515679_United-Kingdom_2020            2.77%    passed     99.28%
+ 304  A.D.3_MZ515731_Netherlands_2018               2.77%    passed     99.56%
+ 305  A.D.3_OK500256_France_2021                    2.80%    passed     99.86%
+ 306  A.D.4.1_EPI-ISL-11055718_South-Africa_2022    2.78%    passed     99.46%
+ 307  A.D.4.1_EPI-ISL-12529643_South-Africa_2021    2.79%    passed     99.81%
+ 308  A.D.4.1_MZ515682_United-Kingdom_2019          2.78%    passed     99.98%
+ 309  A.D.4_MH181991_Kenya_2013                     2.78%    passed     99.71%
+ 310  A.D.4_MH182010_Kenya_2014                     2.78%    passed     99.41%
+ 311  A.D.4_MH182018_Kenya_2014                     2.78%    passed     99.92%
+ 312  A.D.4_MH182019_Kenya_2014                     2.78%    passed     99.87%
+ 313  A.D.4_MH182036_Kenya_2015                     2.78%    passed     99.87%
+ 314  A.D.4_MH182049_Kenya_2015                     2.78%    passed     99.95%
+ 315  A.D.5.1_MZ515567.1_United-Kingdom_2019        2.79%    passed     98.89%
+ 316  A.D.5.1_MZ515749_United-Kingdom_2019          2.79%    passed     98.31%
+ 317  A.D.5.1_MZ516012.1_United-Kingdom_2019        2.79%    passed     98.86%
+ 318  A.D.5.2_OK500258_France_2021                  2.79%    passed     99.40%
+ 319  A.D.5.2_OP890318_USA_2022                     2.79%    passed     99.86%
+ 320  A.D.5.2_OP890321_USA_2022                     2.79%    passed     99.79%
+ 321  A.D.5.2_OQ171903_USA_2022                     2.79%    passed     99.66%
+ 322  A.D.5.3_OP320399.1_Philippines_2020           2.78%    passed     99.80%
+ 323  A.D.5.3_OR601480.1_USA_2023                   2.81%    passed     99.97%
+ 324  A.D.5.3_PP495913.1_USA_2020                   2.78%    passed     99.34%
+ 325  A.D.5.4_PP135013.1_USA_2023                   4.41%    passed     95.97%
+ 326  A.D.5.4_PP237781.1_USA_2023                   9.99%    passed     89.53%
+ 327  A.D.5_MZ515782_United-Kingdom_2018            2.78%    passed     98.49%
+ 328  A.D.5_MZ515884_Netherlands_2019               2.78%    passed     99.99%
+ 329  A.D.5_ON237271_Argentina_2015                 2.79%    passed     99.92%
+ 330  A.D.5_ON237320_Argentina_2017                 2.78%    passed     96.15%
+ 331  A.D.5_OP320383_Philippines_2019               2.79%    passed     99.19%
+ 332  A.D.5_OP320385_Philippines_2019               2.79%    passed     99.34%
+ 333  A.D_KY654513_Philippines_2013                 2.77%    passed     99.99%
+ 334  A.D_KY654515_Philippines_2012                 2.77%    passed     99.90%
+ 335  A.D_KY982516_USA_2013                         2.78%    passed     99.97%
+ 336  A.D_MF614946_China_2012                       2.78%    passed     99.65%
+ 337  A.D_MH181948_Kenya_2012                       2.77%    passed     99.94%
+ 338  A.D_MH447956_Thailand_2014                    2.77%    passed     98.88%
+ 339  A.D_MH447957_Thailand_2016                    2.78%    passed     99.96%
+ 340  A.D_MN630090_USA_2016                         2.79%    passed     99.63%
+ 341  A.D_MN630106_USA_2016                         2.79%    passed     99.78%
+ 342  A.D_MW020598_Australia_2017                   2.78%    passed     99.96%
+ 343  A.D_MZ221197_China_2018                       2.77%    passed     99.71%
+ 344  A.D_MZ221199_China_2018                       2.77%    passed     99.85%
+ 345  A.D_MZ515600_United-Kingdom_2018              2.77%    passed     99.86%
+ 346  A.D_MZ515802_United-Kingdom_2019              2.79%    passed     99.83%
+ 347  A.D_MZ515913_Netherlands_2019                 2.78%    passed     99.21%
+ 348  A.D_MZ516057_Netherlands_2019                 2.78%    passed     99.41%
+ 349  A.D_MZ516076_United-Kingdom_2018              2.77%    passed     99.99%
+ 350  A.D_ON237225_Argentina_2014                   2.77%    passed     99.53%
+ 351  A.D_ON237254_Argentina_2015                   2.77%    passed     99.98%
+ 352  A.D_ON237276_Argentina_2016                   2.79%    passed     99.98%
+ 353  A.D_ON237298_Argentina_2017                   2.78%    passed     99.29%
+ 354  AY353550                                      1.05%    passed     91.79%
+****  TOTAL                                         2.94%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: 23-2-825_A is identical to 23-2-776_A but kept for subsequent analysis
+NOTE: 25-2-614_A is identical to 25-2-612_A but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.00907302 secs using 744.3% CPU
+
+NOTE: Restoring information from model checkpoint file A_set.fasta.model.gz
+
+CHECKPOINT: Initial tree restored
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -114607.938
+2. Current log-likelihood: -114606.150
+3. Current log-likelihood: -114604.535
+4. Current log-likelihood: -114602.956
+5. Current log-likelihood: -114601.422
+6. Current log-likelihood: -114599.961
+7. Current log-likelihood: -114598.579
+8. Current log-likelihood: -114597.275
+9. Current log-likelihood: -114596.058
+10. Current log-likelihood: -114594.927
+11. Current log-likelihood: -114593.875
+Optimal log-likelihood: -114592.720
+Rate parameters:  A-C: 1.85642  A-G: 10.45275  A-T: 1.44893  C-G: 0.04627  C-T: 20.19321  G-T: 1.00000
+Base frequencies:  A: 0.389  C: 0.178  G: 0.157  T: 0.276
+Proportion of invariable sites: 0.370
+Gamma shape alpha: 0.961
+Parameters optimization took 11 rounds (26.572 sec)
+Time for fast ML tree search: 70.566 seconds
+
+NOTE: ModelFinder requires 890 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 15386 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  JC            129246.769   705 259903.538   259971.349   265290.594
+  2  JC+I          124909.894   706 251231.788   251299.795   256626.484
+  3  JC+G4         124216.742   706 249845.485   249913.492   255240.181
+  4  JC+I+G4       124054.238   707 249522.475   249590.680   254924.813
+  5  JC+R2         124270.072   707 249954.145   250022.350   255356.483
+  6  JC+R3         123654.401   709 248726.803   248795.403   254144.423
+  7  JC+R4         123570.164   711 248562.327   248631.324   253995.230
+  8  JC+R5         123565.266   713 248556.532   248625.927   254004.717
+ 14  JC+I+R2       123782.584   708 248981.169   249049.571   254391.148
+ 15  JC+I+R3       123578.517   710 248577.034   248645.833   254002.296
+ 16  JC+I+R4       123555.626   712 248535.251   248604.447   253975.795
+ 17  JC+I+R5       123555.032   714 248538.064   248607.659   253993.891
+ 38  JC+I+R4       123555.626   712 248535.251   248604.447   253975.795
+ 60  F81+I+R4      123555.593   712 248535.187   248604.383   253975.730
+ 82  F81+F+I+R4    122625.632   715 246681.263   246751.058   252144.731
+104  K2P+I+R4      116558.906   713 234543.811   234613.207   239991.997
+126  K2P+I+R4      116558.906   713 234543.811   234613.206   239991.996
+148  HKY+I+R4      116558.862   713 234543.723   234613.118   239991.908
+170  HKY+F+I+R4    114648.091   716 230728.181   230798.176   236199.290
+192  TNe+I+R4      116320.660   714 234069.319   234138.914   239525.146
+214  TNe+I+R4      116320.660   714 234069.319   234138.914   239525.145
+236  TN+I+R4       116320.637   714 234069.275   234138.869   239525.101
+258  TN+F+I+R4     114423.944   717 230281.888   230352.082   235760.637
+280  K3P+I+R4      116556.917   714 234541.834   234611.428   239997.660
+302  K3P+I+R4      116556.917   714 234541.834   234611.428   239997.660
+324  K3Pu+I+R4     116556.848   714 234541.696   234611.291   239997.523
+346  K3Pu+F+I+R4   114629.805   717 230693.609   230763.804   236172.359
+368  TPM2+I+R4     116008.662   714 233445.324   233514.918   238901.150
+390  TPM2+I+R4     116008.662   714 233445.324   233514.918   238901.150
+412  TPM2u+I+R4    116008.620   714 233445.239   233514.834   238901.066
+434  TPM2u+F+I+R4  114512.401   717 230458.803   230528.997   235937.553
+456  TPM3+I+R4     116530.055   714 234488.109   234557.704   239943.936
+478  TPM3+I+R4     116530.055   714 234488.109   234557.704   239943.936
+500  TPM3u+I+R4    116530.008   714 234488.016   234557.610   239943.842
+522  TPM3u+F+I+R4  114648.503   717 230731.005   230801.199   236209.755
+544  TIMe+I+R4     116318.753   715 234067.506   234137.300   239530.973
+566  TIMe+I+R4     116318.753   715 234067.506   234137.300   239530.973
+588  TIM+I+R4      116318.726   715 234067.453   234137.247   239530.920
+610  TIM+F+I+R4    114404.878   718 230245.756   230316.151   235732.147
+632  TIM2e+I+R4    115789.135   715 233008.269   233078.064   238471.737
+654  TIM2e+I+R4    115789.135   715 233008.269   233078.064   238471.737
+676  TIM2+I+R4     115789.100   715 233008.201   233077.995   238471.668
+698  TIM2+F+I+R4   114274.821   718 229985.643   230056.038   235472.034
+720  TIM3e+I+R4    116292.719   715 234015.437   234085.232   239478.905
+742  TIM3e+I+R4    116292.719   715 234015.437   234085.232   239478.905
+764  TIM3+I+R4     116292.691   715 234015.383   234085.177   239478.850
+786  TIM3+F+I+R4   114423.731   718 230283.461   230353.856   235769.852
+808  TVMe+I+R4     115876.919   716 233185.838   233255.833   238656.947
+830  TVMe+I+R4     115876.919   716 233185.838   233255.833   238656.947
+852  TVM+I+R4      115876.826   716 233185.653   233255.647   238656.761
+874  TVM+F+I+R4    114406.798   719 230251.597   230322.193   235745.629
+896  SYM+I+R4      115658.686   717 232751.371   232821.566   238230.121
+918  SYM+I+R4      115658.686   717 232751.371   232821.566   238230.121
+940  GTR+I+R4      115658.682   717 232751.365   232821.559   238230.115
+962  GTR+F+I+R4    114170.399   720 229780.798   229851.595   235282.472
+Akaike Information Criterion:           GTR+F+I+R4
+Corrected Akaike Information Criterion: GTR+F+I+R4
+Bayesian Information Criterion:         GTR+F+I+R4
+Best-fit model: GTR+F+I+R4 chosen according to BIC
+
+All model information printed to A_set.fasta.model.gz
+CPU time for ModelFinder: 8102.866 seconds (2h:15m:2s)
+Wall-clock time for ModelFinder: 1024.899 seconds (0h:17m:4s)
+Generating 10000 samples for ultrafast bootstrap (seed: 106054)...
+
+NOTE: 489 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -114170.399
+Optimal log-likelihood: -114170.369
+Rate parameters:  A-C: 1.94717  A-G: 10.86307  A-T: 1.51268  C-G: 0.04548  C-T: 20.33436  G-T: 1.00000
+Base frequencies:  A: 0.389  C: 0.178  G: 0.157  T: 0.276
+Proportion of invariable sites: 0.464
+Site proportion and rates:  (0.334,0.932) (0.185,2.821) (0.015,8.190) (0.002,22.575)
+Parameters optimization took 1 rounds (2.754 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.174552 secs using 799.8% CPU
+Computing ML distances took 0.178663 sec (of wall-clock time) 1.429022 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000533819 secs using 973.2% CPU
+Constructing RapidNJ tree: done in 0.0192971 secs using 841.7% CPU
+Computing RapidNJ tree took 0.019924 sec (of wall-clock time) 0.170473 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -114787.854
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 59.865 second
+Computing log-likelihood of 98 initial trees ... 20.506 seconds
+Current best score: -114164.024
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -114141.680
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -114141.329
+Iteration 10 / LogL: -114144.082 / Time: 0h:25m:4s
+Iteration 20 / LogL: -114158.484 / Time: 0h:31m:49s
+Finish initializing candidate tree set (20)
+Current best tree score: -114141.329 / CPU time: 877.546
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -114161.833 / Time: 0h:33m:35s (0h:41m:33s left)
+Iteration 40 / LogL: -114141.687 / Time: 0h:36m:9s (0h:30m:49s left)
+Iteration 50 / LogL: -114154.746 / Time: 0h:38m:43s (0h:23m:24s left)
+Log-likelihood cutoff on original alignment: -114213.334
+Iteration 60 / LogL: -114146.266 / Time: 0h:41m:28s (0h:17m:46s left)
+Iteration 70 / LogL: -114141.759 / Time: 0h:43m:49s (0h:12m:47s left)
+Iteration 80 / LogL: -114161.241 / Time: 0h:46m:12s (0h:8m:28s left)
+Iteration 90 / LogL: -114168.630 / Time: 0h:48m:27s (0h:4m:34s left)
+Iteration 100 / LogL: -114707.094 / Time: 0h:51m:3s (0h:1m:1s left)
+Log-likelihood cutoff on original alignment: -114213.334
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 104 ITERATIONS / Time: 0h:52m:28s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -114141.329
+2. Current log-likelihood: -114141.298
+3. Current log-likelihood: -114141.266
+4. Current log-likelihood: -114141.237
+5. Current log-likelihood: -114141.211
+6. Current log-likelihood: -114141.185
+7. Current log-likelihood: -114141.161
+8. Current log-likelihood: -114141.134
+9. Current log-likelihood: -114141.107
+10. Current log-likelihood: -114141.086
+11. Current log-likelihood: -114141.060
+12. Current log-likelihood: -114141.040
+13. Current log-likelihood: -114141.019
+14. Current log-likelihood: -114140.999
+15. Current log-likelihood: -114140.983
+16. Current log-likelihood: -114140.961
+17. Current log-likelihood: -114140.943
+18. Current log-likelihood: -114140.927
+19. Current log-likelihood: -114140.908
+20. Current log-likelihood: -114140.891
+21. Current log-likelihood: -114140.876
+22. Current log-likelihood: -114140.860
+23. Current log-likelihood: -114140.842
+24. Current log-likelihood: -114140.826
+25. Current log-likelihood: -114140.811
+26. Current log-likelihood: -114140.798
+27. Current log-likelihood: -114140.781
+28. Current log-likelihood: -114140.768
+29. Current log-likelihood: -114140.756
+30. Current log-likelihood: -114140.743
+31. Current log-likelihood: -114140.731
+32. Current log-likelihood: -114140.719
+33. Current log-likelihood: -114140.706
+Optimal log-likelihood: -114140.697
+Rate parameters:  A-C: 1.94411  A-G: 10.85562  A-T: 1.50846  C-G: 0.04489  C-T: 20.34139  G-T: 1.00000
+Base frequencies:  A: 0.389  C: 0.178  G: 0.157  T: 0.276
+Proportion of invariable sites: 0.458
+Site proportion and rates:  (0.317,0.861) (0.206,2.670) (0.017,7.896) (0.002,22.397)
+Parameters optimization took 33 rounds (124.139 sec)
+BEST SCORE FOUND : -114140.697
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+12.084 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file A_set.fasta.splits.nex
+Total tree length: 1.172
+
+Total number of iterations: 104
+CPU time used for tree search: 16067.381 sec (4h:27m:47s)
+Wall-clock time used for tree search: 2116.959 sec (0h:35m:16s)
+Total CPU time used: 25311.738 sec (7h:1m:51s)
+Total wall-clock time used: 3306.309 sec (0h:55m:6s)
+
+Computing bootstrap consensus tree...
+Reading input file A_set.fasta.splits.nex...
+354 taxa and 1699 splits.
+Consensus tree written to A_set.fasta.contree
+Reading input trees file A_set.fasta.contree
+Log-likelihood of consensus tree: -114141.374
+
+Analysis results written to: 
+  IQ-TREE report:                A_set.fasta.iqtree
+  Maximum-likelihood tree:       A_set.fasta.treefile
+  Likelihood distances:          A_set.fasta.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          A_set.fasta.splits.nex
+  Consensus tree:                A_set.fasta.contree
+  Screen log file:               A_set.fasta.log
+
+Date and Time: Mon Dec  7 15:19:12 2026

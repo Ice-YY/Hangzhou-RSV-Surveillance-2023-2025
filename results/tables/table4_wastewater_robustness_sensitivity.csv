@@ -1,0 +1,15 @@
+category,specification,n_weeks,aOR_or_metric,CI95_lo,CI95_hi,p_value,note
+Influence_leave_top10_RPM,10xNTC_leave_top10_RPM,143,1.394,0.949,2.045,0.0901,Excludes 10 highest rpm_total paired weeks
+Influence_leave_top10_RPM,100xNTC_leave_top10_RPM,143,1.528,1.055,2.213,0.02475,Excludes 10 highest rpm_total paired weeks
+Year_stratified_10xNTC_full_harmonics,Year_2023_adjusted_GLM,49,0.687,0.52,0.908,0.00826,Full 4-harmonic+inpatient-fraction GLM; Crude OR=0.94; WW+=9/49 (18.4%)
+Year_stratified_10xNTC_no_harmonics,Year_2023_adjusted_no_harmonics,49,0.97,0.54,1.742,0.91757,inpatient-fraction only (omitting 4 Fourier harmonics that absorb single-year wave); Crude OR=0.94
+Year_stratified_10xNTC_full_harmonics,Year_2024_adjusted_GLM,52,0.769,0.341,1.732,0.52608,Full 4-harmonic+inpatient-fraction GLM; Crude OR=2.07; WW+=20/52 (38.5%)
+Year_stratified_10xNTC_no_harmonics,Year_2024_adjusted_no_harmonics,52,2.098,0.977,4.507,0.05745,inpatient-fraction only (omitting 4 Fourier harmonics that absorb single-year wave); Crude OR=2.07
+Year_stratified_10xNTC_full_harmonics,Year_2025_adjusted_GLM,52,0.961,0.734,1.259,0.77216,Full 4-harmonic+inpatient-fraction GLM; Crude OR=2.01; WW+=30/52 (57.7%)
+Year_stratified_10xNTC_no_harmonics,Year_2025_adjusted_no_harmonics,52,2.043,1.082,3.856,0.02754,inpatient-fraction only (omitting 4 Fourier harmonics that absorb single-year wave); Crude OR=2.01
+Year_x_exposure_interaction,Interaction_10xNTC_x_2024_vs_2023,153,2.207,0.713,6.832,0.1699,Ratio of ORs relative to 2023 baseline
+Year_x_exposure_interaction,Interaction_10xNTC_x_2025_vs_2023,153,1.311,0.588,2.923,0.5077,Ratio of ORs relative to 2023 baseline
+Tuesday_alignment_sensitivity,10xNTC_2week_union_t_or_tminus1,152,2.573,1.541,4.297,0.0003,Any 10xNTC signal in week t or t-1 bracketing Tuesday sampling vs Mon-Sun ISO week
+HAC_bandwidth_sensitivity,10xNTC_lag0_HAC_maxlags_2,153,1.629,1.154,2.298,0.00548,Newey-West HAC bandwidth = 2 weeks
+HAC_bandwidth_sensitivity,10xNTC_lag0_HAC_maxlags_4,153,1.629,1.126,2.355,0.00955,Newey-West HAC bandwidth = 4 weeks
+HAC_bandwidth_sensitivity,10xNTC_lag0_HAC_maxlags_6,153,1.629,1.114,2.381,0.01186,Newey-West HAC bandwidth = 6 weeks

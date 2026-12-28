@@ -1,0 +1,9 @@
+comparison,group1_label,group1_n,group1_median_y,group1_q25_y,group1_q75_y,group2_label,group2_n,group2_median_y,group2_q25_y,group2_q75_y,mann_whitney_u,p_raw,p_bh_3yr
+Year_2023_ILI_vs_SARI,Outpatient_ILI,97,3.0,2.0,4.0,Inpatient_SARI,47.0,3.0,2.0,4.0,2202.5,0.7407,0.7407
+Year_2024_ILI_vs_SARI,Outpatient_ILI,62,8.5,5.25,22.5,Inpatient_SARI,57.0,4.0,1.0,9.0,2431.5,0.00039919,0.00059879
+Year_2025_ILI_vs_SARI,Outpatient_ILI,122,4.0,3.0,6.75,Inpatient_SARI,109.0,3.0,2.0,4.0,9474.5,1.5921e-08,4.7763e-08
+Waves_2_4_PCR_RSV_A_vs_RSV_B,RSV-A,144,3.0,2.0,5.0,RSV-B,185.0,4.0,2.0,11.0,10188.5,0.00022606,
+Wave 1_All_RSV_Positive_Age,Wave 1,143,3.0,2.0,4.0,,,,,,,,
+Wave 2_All_RSV_Positive_Age,Wave 2,84,9.0,4.0,29.0,,,,,,,,
+Wave 3_All_RSV_Positive_Age,Wave 3,96,3.5,2.75,5.25,,,,,,,,
+Wave 4_All_RSV_Positive_Age,Wave 4,171,3.0,2.0,5.0,,,,,,,,

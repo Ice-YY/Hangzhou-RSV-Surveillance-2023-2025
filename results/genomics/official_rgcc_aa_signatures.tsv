@@ -1,0 +1,404 @@
+subtype	official_clade_id	manuscript_candidate_clade	legacy_pre_rgcc_cluster_id	parent_reference_scope	gene	codon	parent_aa	candidate_aa	substitution	candidate_n	candidate_total	candidate_frequency	parent_n	parent_total	parent_majority_frequency	candidate_aa_in_parent_frequency	reciprocal_90_10
+A	A_official_13_001			exact_parent	G	245	T	A	T245A	12	13	0.9230769230769232	6	6	1.0	0.0	True
+A	A_official_13_001			exact_parent	G	274	L	P	L274P	13	13	1.0	6	6	1.0	0.0	True
+A	A_official_13_001			exact_parent	F	23	A	T	A23T	13	13	1.0	6	6	1.0	0.0	True
+A	A_official_13_001			parent_including_descendants	G	245	T	A	T245A	12	13	0.9230769230769232	25	33	0.7575757575757576	0.0909090909090909	True
+A	A_official_13_001			parent_including_descendants	F	23	A	T	A23T	13	13	1.0	33	33	1.0	0.0	True
+A	A_official_48_002			exact_parent	G	225	V	A	V225A	44	48	0.9166666666666666	6	6	1.0	0.0	True
+A	A_official_48_002			exact_parent	G	274	L	P	L274P	48	48	1.0	6	6	1.0	0.0	True
+A	A_official_48_002			exact_parent	G	298	L	P	L298P	48	48	1.0	5	6	0.8333333333333334	0.1666666666666666	False
+A	A_official_48_002			exact_parent	G	310	L	P	L310P	44	48	0.9166666666666666	6	6	1.0	0.0	True
+A	A_official_48_002			exact_parent	L	1644	D	E	D1644E	45	48	0.9375	6	6	1.0	0.0	True
+A	A_official_48_002			parent_including_descendants	G	225	V	A	V225A	44	48	0.9166666666666666	27	33	0.8181818181818182	0.1818181818181818	False
+A	A_official_48_002			parent_including_descendants	G	298	L	P	L298P	48	48	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_48_002			parent_including_descendants	G	310	L	P	L310P	44	48	0.9166666666666666	33	33	1.0	0.0	True
+A	A_official_48_002			parent_including_descendants	L	1644	D	E	D1644E	45	48	0.9375	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_45_003			exact_parent	G	225	V	A	V225A	44	45	0.9777777777777776	6	6	1.0	0.0	True
+A	A_official_45_003			exact_parent	G	274	L	P	L274P	45	45	1.0	6	6	1.0	0.0	True
+A	A_official_45_003			exact_parent	G	298	L	P	L298P	45	45	1.0	5	6	0.8333333333333334	0.1666666666666666	False
+A	A_official_45_003			exact_parent	G	310	L	P	L310P	44	45	0.9777777777777776	6	6	1.0	0.0	True
+A	A_official_45_003			exact_parent	L	1644	D	E	D1644E	45	45	1.0	6	6	1.0	0.0	True
+A	A_official_45_003			parent_including_descendants	G	225	V	A	V225A	44	45	0.9777777777777776	27	33	0.8181818181818182	0.1818181818181818	False
+A	A_official_45_003			parent_including_descendants	G	298	L	P	L298P	45	45	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_45_003			parent_including_descendants	G	310	L	P	L310P	44	45	0.9777777777777776	33	33	1.0	0.0	True
+A	A_official_45_003			parent_including_descendants	L	1644	D	E	D1644E	45	45	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_31_004		C2	exact_parent	G	225	V	A	V225A	30	31	0.967741935483871	6	6	1.0	0.0	True
+A	A_official_31_004		C2	exact_parent	G	274	L	P	L274P	31	31	1.0	6	6	1.0	0.0	True
+A	A_official_31_004		C2	exact_parent	G	298	L	P	L298P	31	31	1.0	5	6	0.8333333333333334	0.1666666666666666	False
+A	A_official_31_004		C2	exact_parent	G	310	L	P	L310P	31	31	1.0	6	6	1.0	0.0	True
+A	A_official_31_004		C2	exact_parent	L	1644	D	E	D1644E	31	31	1.0	6	6	1.0	0.0	True
+A	A_official_31_004		C2	exact_parent	L	1737	N	T	N1737T	31	31	1.0	6	6	1.0	0.0	True
+A	A_official_31_004		C2	parent_including_descendants	G	225	V	A	V225A	30	31	0.967741935483871	27	33	0.8181818181818182	0.1818181818181818	False
+A	A_official_31_004		C2	parent_including_descendants	G	298	L	P	L298P	31	31	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_31_004		C2	parent_including_descendants	G	310	L	P	L310P	31	31	1.0	33	33	1.0	0.0	True
+A	A_official_31_004		C2	parent_including_descendants	L	1644	D	E	D1644E	31	31	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_31_004		C2	parent_including_descendants	L	1737	N	T	N1737T	31	31	1.0	32	33	0.9696969696969696	0.0	True
+A	A_official_29_005		C2	exact_parent	G	225	V	A	V225A	28	29	0.9655172413793104	6	6	1.0	0.0	True
+A	A_official_29_005		C2	exact_parent	G	274	L	P	L274P	29	29	1.0	6	6	1.0	0.0	True
+A	A_official_29_005		C2	exact_parent	G	298	L	P	L298P	29	29	1.0	5	6	0.8333333333333334	0.1666666666666666	False
+A	A_official_29_005		C2	exact_parent	G	310	L	P	L310P	29	29	1.0	6	6	1.0	0.0	True
+A	A_official_29_005		C2	exact_parent	L	1644	D	E	D1644E	29	29	1.0	6	6	1.0	0.0	True
+A	A_official_29_005		C2	exact_parent	L	1737	N	T	N1737T	29	29	1.0	6	6	1.0	0.0	True
+A	A_official_29_005		C2	parent_including_descendants	G	225	V	A	V225A	28	29	0.9655172413793104	27	33	0.8181818181818182	0.1818181818181818	False
+A	A_official_29_005		C2	parent_including_descendants	G	298	L	P	L298P	29	29	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_29_005		C2	parent_including_descendants	G	310	L	P	L310P	29	29	1.0	33	33	1.0	0.0	True
+A	A_official_29_005		C2	parent_including_descendants	L	1644	D	E	D1644E	29	29	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_29_005		C2	parent_including_descendants	L	1737	N	T	N1737T	29	29	1.0	32	33	0.9696969696969696	0.0	True
+A	A_official_21_006		C2	exact_parent	G	225	V	A	V225A	20	21	0.9523809523809524	6	6	1.0	0.0	True
+A	A_official_21_006		C2	exact_parent	G	274	L	P	L274P	21	21	1.0	6	6	1.0	0.0	True
+A	A_official_21_006		C2	exact_parent	G	298	L	P	L298P	21	21	1.0	5	6	0.8333333333333334	0.1666666666666666	False
+A	A_official_21_006		C2	exact_parent	G	310	L	P	L310P	21	21	1.0	6	6	1.0	0.0	True
+A	A_official_21_006		C2	exact_parent	L	1644	D	E	D1644E	21	21	1.0	6	6	1.0	0.0	True
+A	A_official_21_006		C2	exact_parent	L	1737	N	T	N1737T	21	21	1.0	6	6	1.0	0.0	True
+A	A_official_21_006		C2	parent_including_descendants	G	225	V	A	V225A	20	21	0.9523809523809524	27	33	0.8181818181818182	0.1818181818181818	False
+A	A_official_21_006		C2	parent_including_descendants	G	298	L	P	L298P	21	21	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_21_006		C2	parent_including_descendants	G	310	L	P	L310P	21	21	1.0	33	33	1.0	0.0	True
+A	A_official_21_006		C2	parent_including_descendants	L	1644	D	E	D1644E	21	21	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_21_006		C2	parent_including_descendants	L	1737	N	T	N1737T	21	21	1.0	32	33	0.9696969696969696	0.0	True
+A	A_official_20_007		C2	exact_parent	G	225	V	A	V225A	19	20	0.95	6	6	1.0	0.0	True
+A	A_official_20_007		C2	exact_parent	G	274	L	P	L274P	20	20	1.0	6	6	1.0	0.0	True
+A	A_official_20_007		C2	exact_parent	G	298	L	P	L298P	20	20	1.0	5	6	0.8333333333333334	0.1666666666666666	False
+A	A_official_20_007		C2	exact_parent	G	310	L	P	L310P	20	20	1.0	6	6	1.0	0.0	True
+A	A_official_20_007		C2	exact_parent	L	1644	D	E	D1644E	20	20	1.0	6	6	1.0	0.0	True
+A	A_official_20_007		C2	exact_parent	L	1737	N	T	N1737T	20	20	1.0	6	6	1.0	0.0	True
+A	A_official_20_007		C2	parent_including_descendants	G	225	V	A	V225A	19	20	0.95	27	33	0.8181818181818182	0.1818181818181818	False
+A	A_official_20_007		C2	parent_including_descendants	G	298	L	P	L298P	20	20	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_20_007		C2	parent_including_descendants	G	310	L	P	L310P	20	20	1.0	33	33	1.0	0.0	True
+A	A_official_20_007		C2	parent_including_descendants	L	1644	D	E	D1644E	20	20	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_20_007		C2	parent_including_descendants	L	1737	N	T	N1737T	20	20	1.0	32	33	0.9696969696969696	0.0	True
+A	A_official_14_008		C2	exact_parent	G	225	V	A	V225A	13	14	0.9285714285714286	6	6	1.0	0.0	True
+A	A_official_14_008		C2	exact_parent	G	248	L	F	L248F	13	14	0.9285714285714286	6	6	1.0	0.0	True
+A	A_official_14_008		C2	exact_parent	G	274	L	P	L274P	14	14	1.0	6	6	1.0	0.0	True
+A	A_official_14_008		C2	exact_parent	G	298	L	P	L298P	14	14	1.0	5	6	0.8333333333333334	0.1666666666666666	False
+A	A_official_14_008		C2	exact_parent	G	310	L	P	L310P	14	14	1.0	6	6	1.0	0.0	True
+A	A_official_14_008		C2	exact_parent	L	1644	D	E	D1644E	14	14	1.0	6	6	1.0	0.0	True
+A	A_official_14_008		C2	exact_parent	L	1737	N	T	N1737T	14	14	1.0	6	6	1.0	0.0	True
+A	A_official_14_008		C2	parent_including_descendants	G	225	V	A	V225A	13	14	0.9285714285714286	27	33	0.8181818181818182	0.1818181818181818	False
+A	A_official_14_008		C2	parent_including_descendants	G	248	L	F	L248F	13	14	0.9285714285714286	32	33	0.9696969696969696	0.0	True
+A	A_official_14_008		C2	parent_including_descendants	G	298	L	P	L298P	14	14	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_14_008		C2	parent_including_descendants	G	310	L	P	L310P	14	14	1.0	33	33	1.0	0.0	True
+A	A_official_14_008		C2	parent_including_descendants	L	1644	D	E	D1644E	14	14	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_14_008		C2	parent_including_descendants	L	1737	N	T	N1737T	14	14	1.0	32	33	0.9696969696969696	0.0	True
+A	A_official_13_009	A-C2	C2	exact_parent	G	225	V	A	V225A	12	13	0.9230769230769232	6	6	1.0	0.0	True
+A	A_official_13_009	A-C2	C2	exact_parent	G	248	L	F	L248F	12	13	0.9230769230769232	6	6	1.0	0.0	True
+A	A_official_13_009	A-C2	C2	exact_parent	G	274	L	P	L274P	13	13	1.0	6	6	1.0	0.0	True
+A	A_official_13_009	A-C2	C2	exact_parent	G	298	L	P	L298P	13	13	1.0	5	6	0.8333333333333334	0.1666666666666666	False
+A	A_official_13_009	A-C2	C2	exact_parent	G	310	L	P	L310P	13	13	1.0	6	6	1.0	0.0	True
+A	A_official_13_009	A-C2	C2	exact_parent	L	1644	D	E	D1644E	13	13	1.0	6	6	1.0	0.0	True
+A	A_official_13_009	A-C2	C2	exact_parent	L	1737	N	T	N1737T	13	13	1.0	6	6	1.0	0.0	True
+A	A_official_13_009	A-C2	C2	parent_including_descendants	G	225	V	A	V225A	12	13	0.9230769230769232	27	33	0.8181818181818182	0.1818181818181818	False
+A	A_official_13_009	A-C2	C2	parent_including_descendants	G	248	L	F	L248F	12	13	0.9230769230769232	32	33	0.9696969696969696	0.0	True
+A	A_official_13_009	A-C2	C2	parent_including_descendants	G	298	L	P	L298P	13	13	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_13_009	A-C2	C2	parent_including_descendants	G	310	L	P	L310P	13	13	1.0	33	33	1.0	0.0	True
+A	A_official_13_009	A-C2	C2	parent_including_descendants	L	1644	D	E	D1644E	13	13	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_13_009	A-C2	C2	parent_including_descendants	L	1737	N	T	N1737T	13	13	1.0	32	33	0.9696969696969696	0.0	True
+A	A_official_14_010	A-C1	C1	exact_parent	G	225	V	A	V225A	14	14	1.0	6	6	1.0	0.0	True
+A	A_official_14_010	A-C1	C1	exact_parent	G	273	Y	H	Y273H	14	14	1.0	6	6	1.0	0.0	True
+A	A_official_14_010	A-C1	C1	exact_parent	G	274	L	P	L274P	14	14	1.0	6	6	1.0	0.0	True
+A	A_official_14_010	A-C1	C1	exact_parent	G	298	L	P	L298P	14	14	1.0	5	6	0.8333333333333334	0.1666666666666666	False
+A	A_official_14_010	A-C1	C1	exact_parent	G	310	L	P	L310P	13	14	0.9285714285714286	6	6	1.0	0.0	True
+A	A_official_14_010	A-C1	C1	exact_parent	L	1644	D	E	D1644E	14	14	1.0	6	6	1.0	0.0	True
+A	A_official_14_010	A-C1	C1	exact_parent	L	1780	I	V	I1780V	14	14	1.0	6	6	1.0	0.0	True
+A	A_official_14_010	A-C1	C1	parent_including_descendants	G	225	V	A	V225A	14	14	1.0	27	33	0.8181818181818182	0.1818181818181818	False
+A	A_official_14_010	A-C1	C1	parent_including_descendants	G	273	Y	H	Y273H	14	14	1.0	33	33	1.0	0.0	True
+A	A_official_14_010	A-C1	C1	parent_including_descendants	G	298	L	P	L298P	14	14	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_14_010	A-C1	C1	parent_including_descendants	G	310	L	P	L310P	13	14	0.9285714285714286	33	33	1.0	0.0	True
+A	A_official_14_010	A-C1	C1	parent_including_descendants	L	1644	D	E	D1644E	14	14	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_14_010	A-C1	C1	parent_including_descendants	L	1780	I	V	I1780V	14	14	1.0	33	33	1.0	0.0	True
+A	A_official_11_011		C1	exact_parent	G	225	V	A	V225A	11	11	1.0	6	6	1.0	0.0	True
+A	A_official_11_011		C1	exact_parent	G	273	Y	H	Y273H	11	11	1.0	6	6	1.0	0.0	True
+A	A_official_11_011		C1	exact_parent	G	274	L	P	L274P	11	11	1.0	6	6	1.0	0.0	True
+A	A_official_11_011		C1	exact_parent	G	298	L	P	L298P	11	11	1.0	5	6	0.8333333333333334	0.1666666666666666	False
+A	A_official_11_011		C1	exact_parent	G	310	L	P	L310P	10	11	0.9090909090909092	6	6	1.0	0.0	True
+A	A_official_11_011		C1	exact_parent	L	76	K	R	K76R	11	11	1.0	6	6	1.0	0.0	True
+A	A_official_11_011		C1	exact_parent	L	1644	D	E	D1644E	11	11	1.0	6	6	1.0	0.0	True
+A	A_official_11_011		C1	exact_parent	L	1780	I	V	I1780V	11	11	1.0	6	6	1.0	0.0	True
+A	A_official_11_011		C1	parent_including_descendants	G	225	V	A	V225A	11	11	1.0	27	33	0.8181818181818182	0.1818181818181818	False
+A	A_official_11_011		C1	parent_including_descendants	G	273	Y	H	Y273H	11	11	1.0	33	33	1.0	0.0	True
+A	A_official_11_011		C1	parent_including_descendants	G	298	L	P	L298P	11	11	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_11_011		C1	parent_including_descendants	G	310	L	P	L310P	10	11	0.9090909090909092	33	33	1.0	0.0	True
+A	A_official_11_011		C1	parent_including_descendants	L	76	K	R	K76R	11	11	1.0	31	33	0.9393939393939394	0.0	True
+A	A_official_11_011		C1	parent_including_descendants	L	1644	D	E	D1644E	11	11	1.0	27	33	0.8181818181818182	0.0909090909090909	True
+A	A_official_11_011		C1	parent_including_descendants	L	1780	I	V	I1780V	11	11	1.0	33	33	1.0	0.0	True
+A	A_official_56_012			exact_parent	N	104	I	V	I104V	53	56	0.9464285714285714	4	4	1.0	0.0	True
+A	A_official_56_012			exact_parent	P	239	E	D	E239D	56	56	1.0	4	4	1.0	0.0	True
+A	A_official_56_012			exact_parent	G	140	Q	R	Q140R	54	56	0.9642857142857144	4	4	1.0	0.0	True
+A	A_official_56_012			exact_parent	G	235	I	T	I235T	56	56	1.0	3	4	0.75	0.25	False
+A	A_official_56_012			exact_parent	G	283	S	P	S283P	56	56	1.0	4	4	1.0	0.0	True
+A	A_official_56_012			exact_parent	L	1927	T	A	T1927A	56	56	1.0	3	4	0.75	0.25	False
+A	A_official_56_012			parent_including_descendants	N	104	I	V	I104V	53	56	0.9464285714285714	4	4	1.0	0.0	True
+A	A_official_56_012			parent_including_descendants	P	239	E	D	E239D	56	56	1.0	4	4	1.0	0.0	True
+A	A_official_56_012			parent_including_descendants	G	140	Q	R	Q140R	54	56	0.9642857142857144	4	4	1.0	0.0	True
+A	A_official_56_012			parent_including_descendants	G	235	I	T	I235T	56	56	1.0	3	4	0.75	0.25	False
+A	A_official_56_012			parent_including_descendants	G	283	S	P	S283P	56	56	1.0	4	4	1.0	0.0	True
+A	A_official_56_012			parent_including_descendants	L	1927	T	A	T1927A	56	56	1.0	3	4	0.75	0.25	False
+A	A_official_54_013			exact_parent	N	104	I	V	I104V	53	54	0.9814814814814816	4	4	1.0	0.0	True
+A	A_official_54_013			exact_parent	P	239	E	D	E239D	54	54	1.0	4	4	1.0	0.0	True
+A	A_official_54_013			exact_parent	G	140	Q	R	Q140R	52	54	0.9629629629629628	4	4	1.0	0.0	True
+A	A_official_54_013			exact_parent	G	235	I	T	I235T	54	54	1.0	3	4	0.75	0.25	False
+A	A_official_54_013			exact_parent	G	283	S	P	S283P	54	54	1.0	4	4	1.0	0.0	True
+A	A_official_54_013			exact_parent	L	1927	T	A	T1927A	54	54	1.0	3	4	0.75	0.25	False
+A	A_official_54_013			parent_including_descendants	N	104	I	V	I104V	53	54	0.9814814814814816	4	4	1.0	0.0	True
+A	A_official_54_013			parent_including_descendants	P	239	E	D	E239D	54	54	1.0	4	4	1.0	0.0	True
+A	A_official_54_013			parent_including_descendants	G	140	Q	R	Q140R	52	54	0.9629629629629628	4	4	1.0	0.0	True
+A	A_official_54_013			parent_including_descendants	G	235	I	T	I235T	54	54	1.0	3	4	0.75	0.25	False
+A	A_official_54_013			parent_including_descendants	G	283	S	P	S283P	54	54	1.0	4	4	1.0	0.0	True
+A	A_official_54_013			parent_including_descendants	L	1927	T	A	T1927A	54	54	1.0	3	4	0.75	0.25	False
+A	A_official_42_014			exact_parent	N	104	I	V	I104V	41	42	0.9761904761904762	4	4	1.0	0.0	True
+A	A_official_42_014			exact_parent	P	239	E	D	E239D	42	42	1.0	4	4	1.0	0.0	True
+A	A_official_42_014			exact_parent	G	140	Q	R	Q140R	40	42	0.9523809523809524	4	4	1.0	0.0	True
+A	A_official_42_014			exact_parent	G	235	I	T	I235T	42	42	1.0	3	4	0.75	0.25	False
+A	A_official_42_014			exact_parent	G	283	S	P	S283P	42	42	1.0	4	4	1.0	0.0	True
+A	A_official_42_014			exact_parent	L	1927	T	A	T1927A	42	42	1.0	3	4	0.75	0.25	False
+A	A_official_42_014			exact_parent	L	1942	T	I	T1942I	42	42	1.0	4	4	1.0	0.0	True
+A	A_official_42_014			parent_including_descendants	N	104	I	V	I104V	41	42	0.9761904761904762	4	4	1.0	0.0	True
+A	A_official_42_014			parent_including_descendants	P	239	E	D	E239D	42	42	1.0	4	4	1.0	0.0	True
+A	A_official_42_014			parent_including_descendants	G	140	Q	R	Q140R	40	42	0.9523809523809524	4	4	1.0	0.0	True
+A	A_official_42_014			parent_including_descendants	G	235	I	T	I235T	42	42	1.0	3	4	0.75	0.25	False
+A	A_official_42_014			parent_including_descendants	G	283	S	P	S283P	42	42	1.0	4	4	1.0	0.0	True
+A	A_official_42_014			parent_including_descendants	L	1927	T	A	T1927A	42	42	1.0	3	4	0.75	0.25	False
+A	A_official_42_014			parent_including_descendants	L	1942	T	I	T1942I	42	42	1.0	4	4	1.0	0.0	True
+A	A_official_40_015			exact_parent	N	104	I	V	I104V	39	40	0.975	4	4	1.0	0.0	True
+A	A_official_40_015			exact_parent	P	239	E	D	E239D	40	40	1.0	4	4	1.0	0.0	True
+A	A_official_40_015			exact_parent	G	140	Q	R	Q140R	38	40	0.95	4	4	1.0	0.0	True
+A	A_official_40_015			exact_parent	G	235	I	T	I235T	40	40	1.0	3	4	0.75	0.25	False
+A	A_official_40_015			exact_parent	G	283	S	P	S283P	40	40	1.0	4	4	1.0	0.0	True
+A	A_official_40_015			exact_parent	L	1927	T	A	T1927A	40	40	1.0	3	4	0.75	0.25	False
+A	A_official_40_015			exact_parent	L	1942	T	I	T1942I	40	40	1.0	4	4	1.0	0.0	True
+A	A_official_40_015			parent_including_descendants	N	104	I	V	I104V	39	40	0.975	4	4	1.0	0.0	True
+A	A_official_40_015			parent_including_descendants	P	239	E	D	E239D	40	40	1.0	4	4	1.0	0.0	True
+A	A_official_40_015			parent_including_descendants	G	140	Q	R	Q140R	38	40	0.95	4	4	1.0	0.0	True
+A	A_official_40_015			parent_including_descendants	G	235	I	T	I235T	40	40	1.0	3	4	0.75	0.25	False
+A	A_official_40_015			parent_including_descendants	G	283	S	P	S283P	40	40	1.0	4	4	1.0	0.0	True
+A	A_official_40_015			parent_including_descendants	L	1927	T	A	T1927A	40	40	1.0	3	4	0.75	0.25	False
+A	A_official_40_015			parent_including_descendants	L	1942	T	I	T1942I	40	40	1.0	4	4	1.0	0.0	True
+A	A_official_39_016			exact_parent	N	104	I	V	I104V	38	39	0.9743589743589745	4	4	1.0	0.0	True
+A	A_official_39_016			exact_parent	P	239	E	D	E239D	39	39	1.0	4	4	1.0	0.0	True
+A	A_official_39_016			exact_parent	G	140	Q	R	Q140R	37	39	0.9487179487179488	4	4	1.0	0.0	True
+A	A_official_39_016			exact_parent	G	235	I	T	I235T	39	39	1.0	3	4	0.75	0.25	False
+A	A_official_39_016			exact_parent	G	283	S	P	S283P	39	39	1.0	4	4	1.0	0.0	True
+A	A_official_39_016			exact_parent	L	1927	T	A	T1927A	39	39	1.0	3	4	0.75	0.25	False
+A	A_official_39_016			exact_parent	L	1942	T	I	T1942I	39	39	1.0	4	4	1.0	0.0	True
+A	A_official_39_016			parent_including_descendants	N	104	I	V	I104V	38	39	0.9743589743589745	4	4	1.0	0.0	True
+A	A_official_39_016			parent_including_descendants	P	239	E	D	E239D	39	39	1.0	4	4	1.0	0.0	True
+A	A_official_39_016			parent_including_descendants	G	140	Q	R	Q140R	37	39	0.9487179487179488	4	4	1.0	0.0	True
+A	A_official_39_016			parent_including_descendants	G	235	I	T	I235T	39	39	1.0	3	4	0.75	0.25	False
+A	A_official_39_016			parent_including_descendants	G	283	S	P	S283P	39	39	1.0	4	4	1.0	0.0	True
+A	A_official_39_016			parent_including_descendants	L	1927	T	A	T1927A	39	39	1.0	3	4	0.75	0.25	False
+A	A_official_39_016			parent_including_descendants	L	1942	T	I	T1942I	39	39	1.0	4	4	1.0	0.0	True
+A	A_official_29_017			exact_parent	N	104	I	V	I104V	29	29	1.0	4	4	1.0	0.0	True
+A	A_official_29_017			exact_parent	P	239	E	D	E239D	29	29	1.0	4	4	1.0	0.0	True
+A	A_official_29_017			exact_parent	G	140	Q	R	Q140R	28	29	0.9655172413793104	4	4	1.0	0.0	True
+A	A_official_29_017			exact_parent	G	235	I	T	I235T	29	29	1.0	3	4	0.75	0.25	False
+A	A_official_29_017			exact_parent	G	283	S	P	S283P	29	29	1.0	4	4	1.0	0.0	True
+A	A_official_29_017			exact_parent	L	1927	T	A	T1927A	29	29	1.0	3	4	0.75	0.25	False
+A	A_official_29_017			exact_parent	L	1942	T	I	T1942I	29	29	1.0	4	4	1.0	0.0	True
+A	A_official_29_017			parent_including_descendants	N	104	I	V	I104V	29	29	1.0	4	4	1.0	0.0	True
+A	A_official_29_017			parent_including_descendants	P	239	E	D	E239D	29	29	1.0	4	4	1.0	0.0	True
+A	A_official_29_017			parent_including_descendants	G	140	Q	R	Q140R	28	29	0.9655172413793104	4	4	1.0	0.0	True
+A	A_official_29_017			parent_including_descendants	G	235	I	T	I235T	29	29	1.0	3	4	0.75	0.25	False
+A	A_official_29_017			parent_including_descendants	G	283	S	P	S283P	29	29	1.0	4	4	1.0	0.0	True
+A	A_official_29_017			parent_including_descendants	L	1927	T	A	T1927A	29	29	1.0	3	4	0.75	0.25	False
+A	A_official_29_017			parent_including_descendants	L	1942	T	I	T1942I	29	29	1.0	4	4	1.0	0.0	True
+A	A_official_16_018			exact_parent	N	104	I	V	I104V	16	16	1.0	4	4	1.0	0.0	True
+A	A_official_16_018			exact_parent	P	239	E	D	E239D	16	16	1.0	4	4	1.0	0.0	True
+A	A_official_16_018			exact_parent	G	140	Q	R	Q140R	15	16	0.9375	4	4	1.0	0.0	True
+A	A_official_16_018			exact_parent	G	235	I	T	I235T	16	16	1.0	3	4	0.75	0.25	False
+A	A_official_16_018			exact_parent	G	283	S	P	S283P	16	16	1.0	4	4	1.0	0.0	True
+A	A_official_16_018			exact_parent	L	1927	T	A	T1927A	16	16	1.0	3	4	0.75	0.25	False
+A	A_official_16_018			exact_parent	L	1942	T	I	T1942I	16	16	1.0	4	4	1.0	0.0	True
+A	A_official_16_018			parent_including_descendants	N	104	I	V	I104V	16	16	1.0	4	4	1.0	0.0	True
+A	A_official_16_018			parent_including_descendants	P	239	E	D	E239D	16	16	1.0	4	4	1.0	0.0	True
+A	A_official_16_018			parent_including_descendants	G	140	Q	R	Q140R	15	16	0.9375	4	4	1.0	0.0	True
+A	A_official_16_018			parent_including_descendants	G	235	I	T	I235T	16	16	1.0	3	4	0.75	0.25	False
+A	A_official_16_018			parent_including_descendants	G	283	S	P	S283P	16	16	1.0	4	4	1.0	0.0	True
+A	A_official_16_018			parent_including_descendants	L	1927	T	A	T1927A	16	16	1.0	3	4	0.75	0.25	False
+A	A_official_16_018			parent_including_descendants	L	1942	T	I	T1942I	16	16	1.0	4	4	1.0	0.0	True
+A	A_official_13_019		C3	exact_parent	N	104	I	V	I104V	13	13	1.0	4	4	1.0	0.0	True
+A	A_official_13_019		C3	exact_parent	P	239	E	D	E239D	13	13	1.0	4	4	1.0	0.0	True
+A	A_official_13_019		C3	exact_parent	G	140	Q	R	Q140R	13	13	1.0	4	4	1.0	0.0	True
+A	A_official_13_019		C3	exact_parent	G	235	I	T	I235T	13	13	1.0	3	4	0.75	0.25	False
+A	A_official_13_019		C3	exact_parent	G	283	S	P	S283P	13	13	1.0	4	4	1.0	0.0	True
+A	A_official_13_019		C3	exact_parent	L	1927	T	A	T1927A	13	13	1.0	3	4	0.75	0.25	False
+A	A_official_13_019		C3	exact_parent	L	1942	T	I	T1942I	13	13	1.0	4	4	1.0	0.0	True
+A	A_official_13_019		C3	parent_including_descendants	N	104	I	V	I104V	13	13	1.0	4	4	1.0	0.0	True
+A	A_official_13_019		C3	parent_including_descendants	P	239	E	D	E239D	13	13	1.0	4	4	1.0	0.0	True
+A	A_official_13_019		C3	parent_including_descendants	G	140	Q	R	Q140R	13	13	1.0	4	4	1.0	0.0	True
+A	A_official_13_019		C3	parent_including_descendants	G	235	I	T	I235T	13	13	1.0	3	4	0.75	0.25	False
+A	A_official_13_019		C3	parent_including_descendants	G	283	S	P	S283P	13	13	1.0	4	4	1.0	0.0	True
+A	A_official_13_019		C3	parent_including_descendants	L	1927	T	A	T1927A	13	13	1.0	3	4	0.75	0.25	False
+A	A_official_13_019		C3	parent_including_descendants	L	1942	T	I	T1942I	13	13	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	exact_parent	N	104	I	V	I104V	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	exact_parent	P	239	E	D	E239D	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	exact_parent	G	107	T	I	T107I	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	exact_parent	G	140	Q	R	Q140R	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	exact_parent	G	235	I	T	I235T	11	11	1.0	3	4	0.75	0.25	False
+A	A_official_11_020		C3	exact_parent	G	283	S	P	S283P	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	exact_parent	F	6	L	F	L6F	10	11	0.9090909090909092	4	4	1.0	0.0	True
+A	A_official_11_020		C3	exact_parent	M2-2	22	S	N	S22N	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	exact_parent	L	1927	T	A	T1927A	11	11	1.0	3	4	0.75	0.25	False
+A	A_official_11_020		C3	exact_parent	L	1942	T	I	T1942I	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	parent_including_descendants	N	104	I	V	I104V	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	parent_including_descendants	P	239	E	D	E239D	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	parent_including_descendants	G	107	T	I	T107I	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	parent_including_descendants	G	140	Q	R	Q140R	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	parent_including_descendants	G	235	I	T	I235T	11	11	1.0	3	4	0.75	0.25	False
+A	A_official_11_020		C3	parent_including_descendants	G	283	S	P	S283P	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	parent_including_descendants	F	6	L	F	L6F	10	11	0.9090909090909092	4	4	1.0	0.0	True
+A	A_official_11_020		C3	parent_including_descendants	M2-2	22	S	N	S22N	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_020		C3	parent_including_descendants	L	1927	T	A	T1927A	11	11	1.0	3	4	0.75	0.25	False
+A	A_official_11_020		C3	parent_including_descendants	L	1942	T	I	T1942I	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	exact_parent	N	104	I	V	I104V	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	exact_parent	P	239	E	D	E239D	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	exact_parent	G	107	T	I	T107I	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	exact_parent	G	140	Q	R	Q140R	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	exact_parent	G	235	I	T	I235T	10	10	1.0	3	4	0.75	0.25	False
+A	A_official_10_021		C3	exact_parent	G	283	S	P	S283P	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	exact_parent	F	6	L	F	L6F	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	exact_parent	M2-2	22	S	N	S22N	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	exact_parent	L	1927	T	A	T1927A	10	10	1.0	3	4	0.75	0.25	False
+A	A_official_10_021		C3	exact_parent	L	1942	T	I	T1942I	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	parent_including_descendants	N	104	I	V	I104V	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	parent_including_descendants	P	239	E	D	E239D	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	parent_including_descendants	G	107	T	I	T107I	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	parent_including_descendants	G	140	Q	R	Q140R	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	parent_including_descendants	G	235	I	T	I235T	10	10	1.0	3	4	0.75	0.25	False
+A	A_official_10_021		C3	parent_including_descendants	G	283	S	P	S283P	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	parent_including_descendants	F	6	L	F	L6F	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	parent_including_descendants	M2-2	22	S	N	S22N	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_021		C3	parent_including_descendants	L	1927	T	A	T1927A	10	10	1.0	3	4	0.75	0.25	False
+A	A_official_10_021		C3	parent_including_descendants	L	1942	T	I	T1942I	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_022			exact_parent	N	104	I	V	I104V	9	10	0.9	4	4	1.0	0.0	True
+A	A_official_10_022			exact_parent	P	239	E	D	E239D	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_022			exact_parent	G	140	Q	R	Q140R	9	10	0.9	4	4	1.0	0.0	True
+A	A_official_10_022			exact_parent	G	235	I	T	I235T	10	10	1.0	3	4	0.75	0.25	False
+A	A_official_10_022			exact_parent	G	283	S	P	S283P	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_022			exact_parent	G	316	S	L	S316L	9	10	0.9	4	4	1.0	0.0	True
+A	A_official_10_022			exact_parent	L	1927	T	A	T1927A	10	10	1.0	3	4	0.75	0.25	False
+A	A_official_10_022			exact_parent	L	1942	T	I	T1942I	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_022			parent_including_descendants	N	104	I	V	I104V	9	10	0.9	4	4	1.0	0.0	True
+A	A_official_10_022			parent_including_descendants	P	239	E	D	E239D	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_022			parent_including_descendants	G	140	Q	R	Q140R	9	10	0.9	4	4	1.0	0.0	True
+A	A_official_10_022			parent_including_descendants	G	235	I	T	I235T	10	10	1.0	3	4	0.75	0.25	False
+A	A_official_10_022			parent_including_descendants	G	283	S	P	S283P	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_10_022			parent_including_descendants	G	316	S	L	S316L	9	10	0.9	4	4	1.0	0.0	True
+A	A_official_10_022			parent_including_descendants	L	1927	T	A	T1927A	10	10	1.0	3	4	0.75	0.25	False
+A	A_official_10_022			parent_including_descendants	L	1942	T	I	T1942I	10	10	1.0	4	4	1.0	0.0	True
+A	A_official_12_023			exact_parent	N	104	I	V	I104V	12	12	1.0	4	4	1.0	0.0	True
+A	A_official_12_023			exact_parent	P	239	E	D	E239D	12	12	1.0	4	4	1.0	0.0	True
+A	A_official_12_023			exact_parent	G	140	Q	R	Q140R	12	12	1.0	4	4	1.0	0.0	True
+A	A_official_12_023			exact_parent	G	235	I	T	I235T	12	12	1.0	3	4	0.75	0.25	False
+A	A_official_12_023			exact_parent	G	283	S	P	S283P	12	12	1.0	4	4	1.0	0.0	True
+A	A_official_12_023			exact_parent	L	1927	T	A	T1927A	12	12	1.0	3	4	0.75	0.25	False
+A	A_official_12_023			parent_including_descendants	N	104	I	V	I104V	12	12	1.0	4	4	1.0	0.0	True
+A	A_official_12_023			parent_including_descendants	P	239	E	D	E239D	12	12	1.0	4	4	1.0	0.0	True
+A	A_official_12_023			parent_including_descendants	G	140	Q	R	Q140R	12	12	1.0	4	4	1.0	0.0	True
+A	A_official_12_023			parent_including_descendants	G	235	I	T	I235T	12	12	1.0	3	4	0.75	0.25	False
+A	A_official_12_023			parent_including_descendants	G	283	S	P	S283P	12	12	1.0	4	4	1.0	0.0	True
+A	A_official_12_023			parent_including_descendants	L	1927	T	A	T1927A	12	12	1.0	3	4	0.75	0.25	False
+A	A_official_11_024			exact_parent	N	104	I	V	I104V	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_024			exact_parent	P	239	E	D	E239D	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_024			exact_parent	G	140	Q	R	Q140R	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_024			exact_parent	G	235	I	T	I235T	11	11	1.0	3	4	0.75	0.25	False
+A	A_official_11_024			exact_parent	G	283	S	P	S283P	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_024			exact_parent	L	1927	T	A	T1927A	11	11	1.0	3	4	0.75	0.25	False
+A	A_official_11_024			parent_including_descendants	N	104	I	V	I104V	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_024			parent_including_descendants	P	239	E	D	E239D	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_024			parent_including_descendants	G	140	Q	R	Q140R	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_024			parent_including_descendants	G	235	I	T	I235T	11	11	1.0	3	4	0.75	0.25	False
+A	A_official_11_024			parent_including_descendants	G	283	S	P	S283P	11	11	1.0	4	4	1.0	0.0	True
+A	A_official_11_024			parent_including_descendants	L	1927	T	A	T1927A	11	11	1.0	3	4	0.75	0.25	False
+B	B_official_17_001	B-C1		exact_parent	P	92	T	A	T92A	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		exact_parent	SH	49	I	L	I49L	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		exact_parent	G	45	V	I	V45I	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		exact_parent	G	98	R	M	R98M	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		exact_parent	L	169	S	P	S169P	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		exact_parent	L	177	Y	N	Y177N	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		exact_parent	L	1479	A	V	A1479V	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		exact_parent	L	1646	V	I	V1646I	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		exact_parent	L	1737	T	A	T1737A	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		exact_parent	L	1943	A	T	A1943T	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		parent_including_descendants	P	92	T	A	T92A	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		parent_including_descendants	SH	49	I	L	I49L	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		parent_including_descendants	G	45	V	I	V45I	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		parent_including_descendants	G	98	R	M	R98M	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		parent_including_descendants	L	169	S	P	S169P	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		parent_including_descendants	L	177	Y	N	Y177N	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		parent_including_descendants	L	1479	A	V	A1479V	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		parent_including_descendants	L	1646	V	I	V1646I	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		parent_including_descendants	L	1737	T	A	T1737A	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_17_001	B-C1		parent_including_descendants	L	1943	A	T	A1943T	17	17	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	P	92	T	A	T92A	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	SH	49	I	L	I49L	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	G	45	V	I	V45I	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	G	98	R	M	R98M	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	G	294	N	Y	N294Y	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	G	300	T	I	T300I	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	L	169	S	P	S169P	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	L	177	Y	N	Y177N	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	L	1479	A	V	A1479V	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	L	1646	V	I	V1646I	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	L	1737	T	A	T1737A	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			exact_parent	L	1943	A	T	A1943T	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	P	92	T	A	T92A	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	SH	49	I	L	I49L	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	G	45	V	I	V45I	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	G	98	R	M	R98M	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	G	294	N	Y	N294Y	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	G	300	T	I	T300I	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	L	169	S	P	S169P	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	L	177	Y	N	Y177N	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	L	1479	A	V	A1479V	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	L	1646	V	I	V1646I	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	L	1737	T	A	T1737A	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_13_002			parent_including_descendants	L	1943	A	T	A1943T	13	13	1.0	7	7	1.0	0.0	True
+B	B_official_10_005			exact_parent	N	386	E	D	E386D	9	10	0.9	5	5	1.0	0.0	True
+B	B_official_10_005			parent_including_descendants	N	386	E	D	E386D	9	10	0.9	29	30	0.9666666666666668	0.0	True
+B	B_official_29_006			exact_parent	G	265	S	P	S265P	29	29	1.0	4	5	0.8	0.0	True
+B	B_official_29_006			exact_parent	F	42	R	K	R42K	28	29	0.9655172413793104	3	5	0.6	0.4	False
+B	B_official_29_006			exact_parent	L	1965	V	I	V1965I	29	29	1.0	3	5	0.6	0.4	False
+B	B_official_29_006			parent_including_descendants	G	265	S	P	S265P	29	29	1.0	22	30	0.7333333333333333	0.2333333333333333	False
+B	B_official_29_006			parent_including_descendants	F	42	R	K	R42K	28	29	0.9655172413793104	18	30	0.6	0.4	False
+B	B_official_29_006			parent_including_descendants	L	1965	V	I	V1965I	29	29	1.0	17	30	0.5666666666666667	0.4333333333333333	False
+B	B_official_28_007			exact_parent	G	265	S	P	S265P	28	28	1.0	4	5	0.8	0.0	True
+B	B_official_28_007			exact_parent	F	42	R	K	R42K	27	28	0.9642857142857144	3	5	0.6	0.4	False
+B	B_official_28_007			exact_parent	L	1965	V	I	V1965I	28	28	1.0	3	5	0.6	0.4	False
+B	B_official_28_007			parent_including_descendants	G	265	S	P	S265P	28	28	1.0	22	30	0.7333333333333333	0.2333333333333333	False
+B	B_official_28_007			parent_including_descendants	F	42	R	K	R42K	27	28	0.9642857142857144	18	30	0.6	0.4	False
+B	B_official_28_007			parent_including_descendants	L	1965	V	I	V1965I	28	28	1.0	17	30	0.5666666666666667	0.4333333333333333	False
+B	B_official_21_008			exact_parent	G	265	S	P	S265P	21	21	1.0	4	5	0.8	0.0	True
+B	B_official_21_008			exact_parent	F	42	R	K	R42K	20	21	0.9523809523809524	3	5	0.6	0.4	False
+B	B_official_21_008			exact_parent	L	1965	V	I	V1965I	21	21	1.0	3	5	0.6	0.4	False
+B	B_official_21_008			parent_including_descendants	G	265	S	P	S265P	21	21	1.0	22	30	0.7333333333333333	0.2333333333333333	False
+B	B_official_21_008			parent_including_descendants	F	42	R	K	R42K	20	21	0.9523809523809524	18	30	0.6	0.4	False
+B	B_official_21_008			parent_including_descendants	L	1965	V	I	V1965I	21	21	1.0	17	30	0.5666666666666667	0.4333333333333333	False
+B	B_official_20_009			exact_parent	G	265	S	P	S265P	20	20	1.0	4	5	0.8	0.0	True
+B	B_official_20_009			exact_parent	F	42	R	K	R42K	19	20	0.95	3	5	0.6	0.4	False
+B	B_official_20_009			exact_parent	L	1965	V	I	V1965I	20	20	1.0	3	5	0.6	0.4	False
+B	B_official_20_009			parent_including_descendants	G	265	S	P	S265P	20	20	1.0	22	30	0.7333333333333333	0.2333333333333333	False
+B	B_official_20_009			parent_including_descendants	F	42	R	K	R42K	19	20	0.95	18	30	0.6	0.4	False
+B	B_official_20_009			parent_including_descendants	L	1965	V	I	V1965I	20	20	1.0	17	30	0.5666666666666667	0.4333333333333333	False
+B	B_official_16_010			exact_parent	G	265	S	P	S265P	16	16	1.0	4	5	0.8	0.0	True
+B	B_official_16_010			exact_parent	F	42	R	K	R42K	16	16	1.0	3	5	0.6	0.4	False
+B	B_official_16_010			exact_parent	L	1965	V	I	V1965I	16	16	1.0	3	5	0.6	0.4	False
+B	B_official_16_010			parent_including_descendants	G	265	S	P	S265P	16	16	1.0	22	30	0.7333333333333333	0.2333333333333333	False
+B	B_official_16_010			parent_including_descendants	F	42	R	K	R42K	16	16	1.0	18	30	0.6	0.4	False
+B	B_official_16_010			parent_including_descendants	L	1965	V	I	V1965I	16	16	1.0	17	30	0.5666666666666667	0.4333333333333333	False
+B	B_official_12_011			exact_parent	G	265	S	P	S265P	12	12	1.0	4	5	0.8	0.0	True
+B	B_official_12_011			exact_parent	F	42	R	K	R42K	12	12	1.0	3	5	0.6	0.4	False
+B	B_official_12_011			exact_parent	L	1965	V	I	V1965I	12	12	1.0	3	5	0.6	0.4	False
+B	B_official_12_011			parent_including_descendants	G	265	S	P	S265P	12	12	1.0	22	30	0.7333333333333333	0.2333333333333333	False
+B	B_official_12_011			parent_including_descendants	F	42	R	K	R42K	12	12	1.0	18	30	0.6	0.4	False
+B	B_official_12_011			parent_including_descendants	L	1965	V	I	V1965I	12	12	1.0	17	30	0.5666666666666667	0.4333333333333333	False
+B	B_official_13_012		C4	exact_parent	G	255	S	P	S255P	13	13	1.0	5	5	1.0	0.0	True
+B	B_official_13_012		C4	parent_including_descendants	G	255	S	P	S255P	13	13	1.0	29	30	0.9666666666666668	0.0333333333333333	True
+B	B_official_10_013	B-C2	C4	exact_parent	G	107	A	V	A107V	10	10	1.0	5	5	1.0	0.0	True
+B	B_official_10_013	B-C2	C4	exact_parent	G	140	P	L	P140L	10	10	1.0	5	5	1.0	0.0	True
+B	B_official_10_013	B-C2	C4	exact_parent	G	255	S	P	S255P	10	10	1.0	5	5	1.0	0.0	True
+B	B_official_10_013	B-C2	C4	exact_parent	L	1756	V	A	V1756A	10	10	1.0	5	5	1.0	0.0	True
+B	B_official_10_013	B-C2	C4	exact_parent	L	2111	D	N	D2111N	10	10	1.0	5	5	1.0	0.0	True
+B	B_official_10_013	B-C2	C4	parent_including_descendants	G	107	A	V	A107V	10	10	1.0	30	30	1.0	0.0	True
+B	B_official_10_013	B-C2	C4	parent_including_descendants	G	140	P	L	P140L	10	10	1.0	28	30	0.9333333333333332	0.0	True
+B	B_official_10_013	B-C2	C4	parent_including_descendants	G	255	S	P	S255P	10	10	1.0	29	30	0.9666666666666668	0.0333333333333333	True
+B	B_official_10_013	B-C2	C4	parent_including_descendants	L	1756	V	A	V1756A	10	10	1.0	30	30	1.0	0.0	True
+B	B_official_10_013	B-C2	C4	parent_including_descendants	L	2111	D	N	D2111N	10	10	1.0	30	30	1.0	0.0	True

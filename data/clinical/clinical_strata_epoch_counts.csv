@@ -1,0 +1,5 @@
+wave_epoch,n_tested,n_rsv_pos,n_under6_pos,n_pcr_A,n_pcr_B,n_pcr_AB,n_pcr_untyped
+Wave 1,3664,143,112,3,1,0,139
+Wave 2,1733,84,25,12,62,1,9
+Wave 3,3978,96,72,24,69,0,3
+Wave 4,2410,171,138,108,54,0,9

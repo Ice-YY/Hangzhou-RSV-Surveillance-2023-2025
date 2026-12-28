@@ -1,0 +1,3 @@
+metric,value,detail
+PMMoV_extraction_QC_154w,Positive=154/154 (100.0%); Median Ct=26.30 (IQR 24.72-27.28),"Range=22.04-31.50; standard curve y=-3.25x+48.2, R2=0.998, efficiency=103%"
+Freyja_lineage_concordance_all_36_subtype_weeks_collapsed,"Dominant=26/36 (72.2%, 95% CI 58.3%-85.3%)","Any compatible=32/36 (88.9%, 95% CI 78.9%-97.3%) across 27 distinct weeks; Freyja residual median=5.36 (IQR 3.48-7.43, range 0.07-18.29); 2025-W49/RSVa collapsed to terminal A.D.2.2"

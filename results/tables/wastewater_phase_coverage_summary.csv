@@ -1,0 +1,5 @@
+epidemic_phase,n_tracks,median_fg_cov_10x_pct,iqr_lo_pct,iqr_hi_pct,ge20_n,ge20_pct,mean_clin_pos_rate_pct,spearman_rho_all78,spearman_p_all78
+Early_rising_-8_to_-3w,17,19.49,14.64,56.09,8,47.1,4.28,0.282,0.0124
+Peak_core_-2_to_+2w,17,36.38,13.96,67.42,11,64.7,12.22,0.282,0.0124
+Post_peak_+3_to_+8w,15,15.84,8.88,31.09,6,40.0,8.0,0.282,0.0124
+Inter_epidemic_gt8w,29,20.44,13.34,30.66,16,55.2,2.59,0.282,0.0124
