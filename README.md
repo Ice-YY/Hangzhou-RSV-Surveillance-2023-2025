@@ -5,7 +5,7 @@
 
 Reproducibility repository for the manuscript:
 
-> **Post-Pandemic Multi-Wave Respiratory Syncytial Virus Dynamics, Genomic Evolution, and Wastewater Surveillance Boundaries in Hangzhou, China, 2023–2025**
+> **Post-Pandemic Multi-Wave Respiratory Syncytial Virus Epidemics, Genomic Turnover, and Integrated Wastewater Surveillance in Hangzhou, China, 2023–2025**
 
 This repository provides a **de-identified, one-command deterministic reproduction pipeline** reproducing all primary clinical epidemiology tables (Tables 1–3, S1, and S2), wastewater–clinical concordance regressions and robustness audits (Table 4), strictly causal rolling-origin forecasting benchmarks (Table S5 and Figure S2), and archived upstream genomic, phylogenetic, selection, and wastewater sequence audit tables.
 
